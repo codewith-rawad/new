@@ -1,987 +1,351 @@
 <!DOCTYPE html>
-<html lang="de">
+<html lang="en" dir="ltr">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Deutsch mit Rawad · Lerne Deutsch wie ein Profi</title>
-    
-    <!-- SEO Meta Tags -->
-    <meta name="description" content="Lerne Deutsch mit Rawad - Kostenlose und Premium Übungen für Leseverstehen und Hörverstehen. Interaktive Geschichten mit Sofort-Feedback!">
-    <meta name="keywords" content="Deutsch lernen, Leseverstehen, Hörverstehen, Deutsch Übungen, Rawad, German learning">
-    <meta name="author" content="Rawad">
-    
-    <!-- Open Graph / Social Media -->
-    <meta property="og:title" content="Deutsch mit Rawad">
-    <meta property="og:description" content="Lerne Deutsch mit interaktiven Geschichten">
-    <meta property="og:type" content="website">
-    
-    <!-- Styles & Fonts -->
-   
+    <title>Deutsch mit Rawad · Premium German Practice</title>
+    <meta name="description"
+        content="Premium Lesen & Hören exercises for German learners — bilingual DE/AR, instant feedback, personal login.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="home.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    
-    <!-- Supabase -->
-<script src="/static/api-client.js"></script>
-<link rel="stylesheet" href="/static/style.css">
-    <style>
-        /* تأثيرات إضافية للصفحة الرئيسية */
-        .floating-shapes {
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            pointer-events: none;
-            z-index: -1;
-            overflow: hidden;
-        }
-        
-        .shape {
-            position: absolute;
-            background: linear-gradient(135deg, var(--primary), var(--secondary));
-            border-radius: 50%;
-            filter: blur(60px);
-            opacity: 0.1;
-            animation: floatShape 20s infinite alternate;
-        }
-        
-        .shape-1 {
-            width: 300px;
-            height: 300px;
-            top: 10%;
-            left: 5%;
-            animation-duration: 25s;
-        }
-        
-        .shape-2 {
-            width: 400px;
-            height: 400px;
-            bottom: 10%;
-            right: 5%;
-            background: linear-gradient(135deg, var(--secondary), var(--accent));
-            animation-duration: 30s;
-            animation-delay: -5s;
-        }
-        
-        .shape-3 {
-            width: 200px;
-            height: 200px;
-            top: 40%;
-            right: 30%;
-            background: linear-gradient(135deg, var(--accent), var(--primary));
-            animation-duration: 20s;
-            animation-delay: -10s;
-        }
-        
-        @keyframes floatShape {
-            0% { transform: translate(0, 0) scale(1); }
-            100% { transform: translate(50px, 50px) scale(1.2); }
-        }
-        
-        .visitor-counter {
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
-            background: rgba(139, 92, 246, 0.1);
-            padding: 8px 16px;
-            border-radius: var(--radius-full);
-            border: 1px solid rgba(139, 92, 246, 0.2);
-            font-size: 0.9rem;
-            margin-left: 20px;
-        }
-        
-        .visitor-counter i {
-            color: var(--primary);
-            animation: pulse 2s infinite;
-        }
-        
-        .progress-ring {
-            position: relative;
-            width: 60px;
-            height: 60px;
-        }
-        
-        .progress-ring-circle {
-            transform: rotate(-90deg);
-        }
-        
-        .progress-ring-circle-bg {
-            stroke: rgba(255, 255, 255, 0.1);
-        }
-        
-        .progress-ring-circle-progress {
-            stroke: url(#gradient);
-            stroke-linecap: round;
-            transition: stroke-dashoffset 0.5s ease;
-        }
-    </style>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700&family=Source+Sans+3:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 </head>
-<body>
-    <!-- أشكال عائمة خلفية -->
-    <div class="floating-shapes">
-        <div class="shape shape-1"></div>
-        <div class="shape shape-2"></div>
-        <div class="shape shape-3"></div>
-    </div>
 
-    <!-- شريط التنقل المتطور -->
-    <nav class="navbar">
-        <div class="container">
-            <div class="nav-content">
-                <div class="logo">
-                    <i class="fas fa-gem"></i>
-                    <span>Deutsch mit Rawad</span>
-                </div>
-                
-                <div class="nav-links">
-                    <a href="#free-content" class="nav-link">
-                        <i class="fas fa-book-open"></i>
-                        Kostenlos
-                    </a>
-                    <a href="#premium" class="nav-link">
-                        <i class="fas fa-crown"></i>
-                        Premium
-                    </a>
-                    <a href="login.html" class="btn-login">
-                        <i class="fas fa-user-astronaut"></i>
-                        Login
-                        <span class="visitor-counter">
-                            <i class="fas fa-eye"></i>
-                            <span id="visitorCount">0</span>
-                        </span>
-                    </a>
-                </div>
+<body class="page-home">
+    <div class="home-bg" aria-hidden="true"></div>
+
+    <header class="home-nav">
+        <div class="home-nav-inner">
+            <a href="index.html" class="home-brand">
+                <span class="home-brand-icon"><i class="fas fa-graduation-cap"></i></span>
+                <span data-en="Deutsch mit Rawad" data-ar="تعلّم الألمانية مع رواد">Deutsch mit Rawad</span>
+            </a>
+            <div class="home-nav-actions">
+                <button type="button" class="home-lang-btn" id="langToggle" aria-label="Switch language">
+                    <span>EN</span>
+                </button>
+                <a href="https://t.me/mez123794" target="_blank" class="home-nav-link">
+                    <span data-en="Contact" data-ar="تواصل">Contact</span>
+                </a>
+                <a href="login.html" class="home-btn-gold">
+                    <i class="fas fa-sign-in-alt"></i>
+                    <span data-en="Login" data-ar="دخول">Login</span>
+                </a>
             </div>
         </div>
-    </nav>
+    </header>
 
-    <!-- قسم الترحيب الأسطوري -->
-    <section class="hero">
-        <div class="container">
-            <div class="hero-content">
-                <div class="hero-badge">
-                    <span class="badge-free">
-                        <i class="fas fa-star"></i>
-                        Kostenlos starten
-                    </span>
+    <main>
+        <section class="home-hero">
+            <div class="home-hero-content">
+                <div class="home-hero-tag">
+                    <i class="fas fa-crown"></i>
+                    <span data-en="Premium · Lesen & Hören" data-ar="بريميوم · قراءة وسمع">Premium · Lesen &
+                        Hören</span>
                 </div>
-                
                 <h1>
-                    Deutsch lernen <br>
-                    <span class="glow-text">intelligenter & schneller</span>
+                    <span data-en="Master German exams" data-ar="أتقن امتحانات الألمانية">Master German exams</span><br>
+                    <em data-en="with Rawad" data-ar="مع رواد">with Rawad</em>
                 </h1>
-                
-                <p>
-                    🚀 Mit unseren interaktiven Übungen für Lesen und Hören. 
-                    <br class="mobile-hide">
-                    Sofortiges Feedback & Punkte sammeln!
+                <p class="home-hero-lead">
+                    <span
+                        data-en="9 interactive parts — reading & listening. Questions in German; tap + عربي to add Arabic alongside."
+                        data-ar="٩ أجزاء تفاعلية — قراءة وسمع. الأسئلة بالألمانية؛ اضغط + عربي لإظهار العربية بجانبها.">9
+                        interactive parts — reading & listening. Questions in German; tap + عربي to add Arabic
+                        alongside.</span>
                 </p>
-                
-                <div class="hero-stats">
-                    <div class="stat-item">
-                        <span class="stat-number">50+</span>
-                        <span class="stat-label">Geschichten</span>
-                    </div>
-                    <div class="stat-item">
-                        <span class="stat-number">1000+</span>
-                        <span class="stat-label">Fragen</span>
-                    </div>
-                    <div class="stat-item">
-                        <span class="stat-number">24/7</span>
-                        <span class="stat-label">Verfügbar</span>
-                    </div>
-                </div>
-                
-                <div class="hero-buttons">
-                    <a href="#free-content" class="btn-primary">
-                        <i class="fas fa-rocket"></i>
-                        Jetzt kostenlos starten
+                <div class="home-hero-btns">
+                    <a href="login.html" class="home-btn-gold">
+                        <i class="fas fa-play"></i>
+                        <span data-en="Start practicing" data-ar="ابدأ التمرين">Start practicing</span>
                     </a>
-                    <a href="#premium" class="btn-secondary">
-                        <i class="fas fa-gem"></i>
-                        Premium entdecken
-                    </a>
-                </div>
-                
-                <div class="hero-features">
-                    <div class="feature">
-                        <i class="fas fa-check-circle" style="color: var(--success);"></i>
-                        <span>Sofortiges Feedback</span>
-                    </div>
-                    <div class="feature">
-                        <i class="fas fa-check-circle" style="color: var(--success);"></i>
-                        <span>Punkte & Fortschritt</span>
-                    </div>
-                    <div class="feature">
-                        <i class="fas fa-check-circle" style="color: var(--success);"></i>
-                        <span>Arabische & Deutsche Erklärungen</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- القسم المجاني - Lesen Teil 1 -->
-    <section id="free-content" class="free-section">
-        <div class="container">
-            <div class="section-header">
-                <div class="section-icon">
-                    <i class="fas fa-book-open"></i>
-                </div>
-                <h2>
-                    Leseverstehen Teil 1
-                    <span class="badge-free">
-                        <i class="fas fa-gift"></i>
-                        Kostenlos
-                    </span>
-                </h2>
-                <p>
-                    ✨ Starte mit diesen 6 Geschichten kostenlos. Kein Login nötig!
-                    <br>
-                    <span style="color: var(--gray-400); font-size: 0.9rem;">
-                        <i class="fas fa-info-circle"></i>
-                        Lesen Teile 2-5 und Hören sind Premium
-                    </span>
-                </p>
-            </div>
-
-            <!-- شبكة القصص المجانية -->
-            <div class="stories-grid" id="freeStoriesGrid">
-                <!-- يتم التعبئة عبر JavaScript -->
-            </div>
-
-            <!-- شريط التقدم -->
-            <div class="free-progress">
-                <div class="progress-info">
-                    <span>
-                        <i class="fas fa-flag-checkered"></i>
-                        Dein Fortschritt
-                    </span>
-                    <span id="freeProgressText">0/6 Geschichten</span>
-                </div>
-                <div class="viewer-progress-wrap">
-                    <div class="viewer-progress-fill" id="freeProgressBar" style="width: 0%;"></div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- القسم المدفوع - Premium Showcase -->
-    <section id="premium" class="premium-section">
-        <div class="container">
-            <div class="section-header">
-                <div class="section-icon">
-                    <i class="fas fa-crown" style="color: var(--gold);"></i>
-                </div>
-                <h2 style="background: linear-gradient(135deg, var(--gold), var(--gold-dark)); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">
-                    Premium Bereich
-                </h2>
-                <p>
-                    🌟 Alle Teile 2-5 für Lesen und Hören. Einmalzahlung - lebenslanger Zugang!
-                </p>
-            </div>
-
-            <!-- بطاقات العرض -->
-            <div class="premium-showcase">
-                <!-- Lesen Premium Card -->
-                <div class="premium-card">
-                    <div class="premium-badge">
-                        <i class="fas fa-star"></i>
-                        Beliebt
-                    </div>
-                    <div class="premium-icon">
-                        <i class="fas fa-book"></i>
-                    </div>
-                    <h3>Leseverstehen Teile 2-5</h3>
-                    <p>📚 4 weitere Teile mit über 40 Übungen</p>
-                    
-                    <ul class="premium-features">
-                        <li>
-                            <i class="fas fa-check"></i>
-                            <span>Teil 2: Verständnisübungen</span>
-                        </li>
-                        <li>
-                            <i class="fas fa-check"></i>
-                            <span>Teil 3: Zuordnungsaufgaben</span>
-                        </li>
-                        <li>
-                            <i class="fas fa-check"></i>
-                            <span>Teil 4: Ja/Nein-Fragen</span>
-                        </li>
-                        <li>
-                            <i class="fas fa-check"></i>
-                            <span>Teil 5: Fortgeschrittene Texte</span>
-                        </li>
-                    </ul>
-                    
-                    <div class="premium-price">
-                        <span class="price">Einmalzahlung</span>
-                    </div>
-                    
-                    <div class="premium-lock">
-                        <i class="fas fa-lock"></i>
-                    </div>
-                </div>
-
-                <!-- Hören Premium Card -->
-                <div class="premium-card featured">
-                    <div class="premium-badge">
-                        <i class="fas fa-fire"></i>
-                        NEU
-                    </div>
-                    <div class="premium-icon">
-                        <i class="fas fa-headphones"></i>
-                    </div>
-                    <h3>Hörverstehen Teile 1-4</h3>
-                    <p>🎧 4 Teile mit authentischen Hörtexten</p>
-                    
-                    <ul class="premium-features">
-                        <li>
-                            <i class="fas fa-check"></i>
-                            <span>Teil 1: Alltagsgespräche</span>
-                        </li>
-                        <li>
-                            <i class="fas fa-check"></i>
-                            <span>Teil 2: Telefongespräche</span>
-                        </li>
-                        <li>
-                            <i class="fas fa-check"></i>
-                            <span>Teil 3: Kurzgeschichten</span>
-                        </li>
-                        <li>
-                            <i class="fas fa-check"></i>
-                            <span>Teil 4: Wer sagt was?</span>
-                        </li>
-                    </ul>
-                    
-                    <div class="premium-price">
-                        <span class="price">Einmalzahlung</span>
-                        <span class="old-price">50€</span>
-                        <span class="discount">-40%</span>
-                    </div>
-                    
-                    <div class="premium-lock">
-                        <i class="fas fa-lock"></i>
-                    </div>
-                </div>
-            </div>
-
-            <!-- قسم الاتصال -->
-            <div class="premium-cta">
-                <div class="cta-content">
-                    <h3>
+                    <a href="https://t.me/mez123794" target="_blank" class="home-btn-outline">
                         <i class="fab fa-telegram"></i>
-                        Kontaktiere uns jetzt!
-                    </h3>
-                    <p>Nach der Zahlung erhältst du deine persönlichen Zugangsdaten innerhalb von 24h.</p>
-                    
-                    <div class="cta-buttons">
-                        <a href="https://t.me/mez123794" target="_blank" class="telegram-btn">
-                            <i class="fab fa-telegram"></i>
-                            @mez123794
-                        </a>
-                        <a href="login.html" class="btn-secondary">
-                            <i class="fas fa-sign-in-alt"></i>
-                            Bereits Kunde?
-                        </a>
-                    </div>
-                    
-                    <div class="payment-methods">
-                        <span>Zahlungsmethoden:</span>
-                        <i class="fab fa-cc-paypal"></i>
-                        <i class="fab fa-cc-mastercard"></i>
-                        <i class="fab fa-cc-visa"></i>
-                        <span>🇩🇪 Überweisung</span>
-                    </div>
+                        <span data-en="Get access" data-ar="احصل على حساب">Get access</span>
+                    </a>
                 </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- قسم المميزات الإضافية -->
-    <section class="features-section">
-        <div class="container">
-            <div class="features-grid">
-                <div class="feature-card">
-                    <div class="feature-icon">
-                        <i class="fas fa-bolt"></i>
-                    </div>
-                    <h3>Sofortiges Feedback</h3>
-                    <p>Erfahre direkt nach jeder Antwort, ob du richtig liegst.</p>
-                </div>
-                
-                <div class="feature-card">
-                    <div class="feature-icon">
-                        <i class="fas fa-chart-line"></i>
-                    </div>
-                    <h3>Fortschritt verfolgen</h3>
-                    <p>Sieh deine Punkte und deinen Lernfortschritt.</p>
-                </div>
-                
-                <div class="feature-card">
-                    <div class="feature-icon">
+                <div class="home-trust">
+                    <div class="home-trust-item">
                         <i class="fas fa-language"></i>
+                        <span data-en="DE default · + عربي" data-ar="ألماني افتراضي · + عربي">DE default · + عربي</span>
                     </div>
-                    <h3>Zweisprachig</h3>
-                    <p>Erklärungen auf Deutsch und Arabisch.</p>
-                </div>
-                
-                <div class="feature-card">
-                    <div class="feature-icon">
-                        <i class="fas fa-mobile-alt"></i>
+                    <div class="home-trust-item">
+                        <i class="fas fa-bolt"></i>
+                        <span data-en="Instant feedback" data-ar="نتيجة فورية">Instant feedback</span>
                     </div>
-                    <h3>Responsive Design</h3>
-                    <p>Lerne auf allen Geräten - Handy, Tablet, PC.</p>
+                    <div class="home-trust-item">
+                        <i class="fas fa-lock"></i>
+                        <span data-en="Private login" data-ar="دخول خاص">Private login</span>
+                    </div>
                 </div>
             </div>
-        </div>
-    </section>
 
-    <!-- Footer -->
-    <footer>
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-logo">
-                    <i class="fas fa-gem"></i>
-                    <span>Deutsch mit Rawad</span>
+            <div class="home-hero-visual">
+                <div class="home-hero-slider" aria-label="Germany gallery">
+                    <img src="https://images.unsplash.com/photo-1516550893923-42d28e5677af?w=600&q=80&auto=format&fit=crop"
+                        alt="Berlin Brandenburg Gate" class="home-slide active" width="900" height="600"
+                        loading="eager">
+                    <img src="https://images.unsplash.com/photo-1595867818082-083862f3d630?w=900&q=80&auto=format&fit=crop"
+                        alt="Munich city center" class="home-slide" width="900" height="600" loading="lazy">
+                        <img src="https://images.unsplash.com/photo-1467269204594-9661b134dd2b?w=1200&q=80&auto=format&fit=crop"
+                        alt="Neuschwanstein Castle" class="home-slide" width="900" height="600" loading="lazy">
+                    <div class="home-slider-overlay"></div>
+                    <div class="home-slider-dots" role="tablist" aria-label="Slide navigation">
+                        <button type="button" class="home-slider-dot active" aria-label="Slide 1"
+                            data-slide="0"></button>
+                        <button type="button" class="home-slider-dot" aria-label="Slide 2" data-slide="1"></button>
+                        <button type="button" class="home-slider-dot" aria-label="Slide 3" data-slide="2"></button>
+                    </div>
                 </div>
-                
-                <div class="footer-links">
-                    <a href="#free-content">Kostenlos</a>
-                    <a href="#premium">Premium</a>
-                    <a href="login.html">Login</a>
-                    <a href="#" onclick="showImpressum()">Impressum</a>
-                </div>
-                
-                <div class="footer-social">
-                    <a href="https://t.me/mez123794" target="_blank">
-                        <i class="fab fa-telegram"></i>
-                    </a>
-                    <a href="#" target="_blank">
-                        <i class="fab fa-instagram"></i>
-                    </a>
-                    <a href="#" target="_blank">
-                        <i class="fab fa-youtube"></i>
-                    </a>
-                </div>
-                
-                <div class="footer-copyright">
-                    <p>© 2026 Deutsch mit Rawad · Alle Rechte vorbehalten</p>
-                    <p class="made-with">
-                        Mit <i class="fas fa-heart" style="color: var(--danger);"></i> gemacht für dich
-                    </p>
+                <div class="home-preview-card">
+                    <div class="home-preview-header">
+                        <span class="home-preview-dot"></span>
+                        <span class="home-preview-title" data-en="Live exercise preview" data-ar="معاينة التمرين">Live
+                            exercise preview</span>
+                    </div>
+                    <div class="home-preview-row">
+                        <i class="fas fa-book-open"></i>
+                        <div>
+                            <strong>Leseverstehen Teil 1</strong>
+                            <span>Person A, B, C, D — Zuordnung</span>
+                        </div>
+                    </div>
+                    <div class="home-preview-row">
+                        <i class="fas fa-headphones"></i>
+                        <div>
+                            <strong>Hörverstehen Teil 1–4</strong>
+                            <span>Scroll · all questions visible</span>
+                        </div>
+                    </div>
+                    <div class="home-preview-row">
+                        <i class="fas fa-eye"></i>
+                        <div>
+                            <strong>Show answers</strong>
+                            <span>+ عربي adds Arabic · DE stays visible</span>
+                        </div>
+                    </div>
                 </div>
             </div>
+        </section>
+
+        <section class="home-stats">
+            <div class="home-stat">
+                <span class="home-stat-num">5</span>
+                <span class="home-stat-label" data-en="Reading parts" data-ar="أجزاء قراءة">Reading parts</span>
+            </div>
+            <div class="home-stat">
+                <span class="home-stat-num">4</span>
+                <span class="home-stat-label" data-en="Listening parts" data-ar="أجزاء سمع">Listening parts</span>
+            </div>
+            <div class="home-stat">
+                <span class="home-stat-num">500+</span>
+                <span class="home-stat-label" data-en="Questions" data-ar="سؤال">Questions</span>
+            </div>
+            <div class="home-stat">
+                <span class="home-stat-num">2</span>
+                <span class="home-stat-label" data-en="Languages on demand" data-ar="لغتان عند الطلب">Languages on
+                    demand</span>
+            </div>
+        </section>
+
+        <section class="home-section" id="curriculum">
+            <div class="home-section-head">
+                <h2 data-en="Full curriculum" data-ar="المنهج الكامل">Full curriculum</h2>
+                <p data-en="Everything is behind your personal login — Lesen 1–5 and Hören 1–4. German by default, Arabic when you tap + عربي."
+                    data-ar="كل المحتوى خلف حسابك الشخصي — Lesen ١–٥ و Hören ١–٤. ألماني افتراضياً، والعربية عند الضغط على + عربي.">
+                    Everything is behind
+                    your personal login — Lesen 1–5 and Hören 1–4. German by default, Arabic when you tap + عربي.</p>
+            </div>
+            <div class="home-bento">
+                <article class="home-bento-card lesen">
+                    <div class="home-bento-img">
+                        <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=800&q=80&auto=format&fit=crop"
+                            alt="Reading in a library" width="800" height="480" loading="lazy">
+                    </div>
+                    <div class="home-bento-icon"><i class="fas fa-book-open"></i></div>
+                    <h3>Leseverstehen 1–5</h3>
+                    <p data-en="Matching, multiple choice, word order, opinions — structured like real exams."
+                        data-ar="مطابقة، اختيار، ترتيب كلمات، آراء — بنفس أسلوب الامتحان.">Matching, multiple choice,
+                        word order, opinions — structured like real exams.</p>
+                    <div class="home-bento-tags">
+                        <span>Teil 1–5</span>
+                        <span>+ عربي</span>
+                        <span>Premium</span>
+                    </div>
+                </article>
+                <article class="home-bento-card horen">
+                    <div class="home-bento-img">
+                        <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=800&q=80&auto=format&fit=crop"
+                            alt="Listening with headphones" width="800" height="480" loading="lazy">
+                    </div>
+                    <div class="home-bento-icon"><i class="fas fa-headphones"></i></div>
+                    <h3>Hörverstehen 1–4</h3>
+                    <p data-en="All questions on one scrollable page — solve at your own pace."
+                        data-ar="كل الأسئلة في صفحة واحدة قابلة للتمرير — حلّ براحتك.">All questions on one scrollable
+                        page — solve at your own pace.</p>
+                    <div class="home-bento-tags">
+                        <span>Teil 1–4</span>
+                        <span>Scroll mode</span>
+                        <span>Premium</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+
+        <section class="home-section">
+            <div class="home-section-head">
+                <h2 data-en="How it works" data-ar="كيف يعمل">How it works</h2>
+            </div>
+            <div class="home-steps">
+                <article class="home-step">
+                    <div class="home-step-num">1</div>
+                    <h3 data-en="Get access" data-ar="احصل على وصول">Get access</h3>
+                    <p data-en="Contact us on Telegram for your personal account."
+                        data-ar="تواصل عبر تيليغرام للحصول على حسابك.">Contact us on Telegram for your personal account.
+                    </p>
+                </article>
+                <article class="home-step">
+                    <div class="home-step-num">2</div>
+                    <h3 data-en="Login" data-ar="سجّل الدخول">Login</h3>
+                    <p data-en="Open the dashboard and pick any part to practice."
+                        data-ar="افتح لوحة التحكم واختر أي جزء.">Open the dashboard and pick any part to practice.</p>
+                </article>
+                <article class="home-step">
+                    <div class="home-step-num">3</div>
+                    <h3 data-en="Practice & improve" data-ar="تمرّن وتحسّن">Practice & improve</h3>
+                    <p data-en="German first; tap + عربي to see both languages together."
+                        data-ar="ألماني أولاً؛ اضغط + عربي لرؤية اللغتين معاً.">German first; tap + عربي to see both
+                        languages together.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="home-cta-band">
+            <div class="home-cta-inner">
+                <div class="home-cta-bg" aria-hidden="true">
+                    <img src="https://images.unsplash.com/photo-1524661135-423995f22d0b?w=1400&q=80&auto=format&fit=crop"
+                        alt="" width="1400" height="600" loading="lazy">
+                </div>
+                <h2 data-en="Ready to start?" data-ar="جاهز للبدء؟">Ready to start?</h2>
+                <p data-en="Log in with your premium account and open the dashboard."
+                    data-ar="سجّل دخولك وافتح لوحة التمارين.">Log in with your premium account and open the dashboard.
+                </p>
+                <div class="home-cta-btns">
+                    <a href="login.html" class="home-btn-gold">
+                        <i class="fas fa-sign-in-alt"></i>
+                        <span data-en="Login now" data-ar="دخول الآن">Login now</span>
+                    </a>
+                    <a href="https://t.me/mez123794" target="_blank" class="home-btn-outline">
+                        <i class="fab fa-telegram"></i> @mez123794
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="home-footer">
+        <div class="home-footer-links">
+            <a href="login.html" data-en="Login" data-ar="دخول">Login</a>
+            <a href="https://t.me/mez123794" target="_blank" data-en="Telegram" data-ar="تيليغرام">Telegram</a>
+            <a href="#" onclick="showImpressum(); return false;" data-en="Imprint" data-ar="بيانات الناشر">Imprint</a>
         </div>
+        <p data-en="© 2026 Deutsch mit Rawad · All rights reserved"
+            data-ar="© ٢٠٢٦ تعلّم الألمانية مع رواد · جميع الحقوق محفوظة">© 2026 Deutsch mit Rawad · All rights reserved
+        </p>
     </footer>
 
-    <!-- Toast Notifications -->
     <div id="toastNotification" class="toast-notification">
         <i id="toastIcon" class="fas fa-info-circle"></i>
         <span id="toastMessage"></span>
     </div>
 
-    <!-- JavaScript -->
-
+    <script src="supabase.js"></script>
     <script>
-        document.addEventListener('DOMContentLoaded', async function() {
-            // تهيئة المتغيرات
-            const grid = document.getElementById('freeStoriesGrid');
-            const visitorSpan = document.getElementById('visitorCount');
-            const freeProgressBar = document.getElementById('freeProgressBar');
-            const freeProgressText = document.getElementById('freeProgressText');
-            
-            // إحصائيات الزوار
-            async function updateVisitorCount() {
-                try {
-                    const res = await fetch('https://api.countapi.xyz/hit/deutsch-mit-rawad/visitors');
-                    const data = await res.json();
-                    if (visitorSpan) {
-                        visitorSpan.textContent = data.value.toLocaleString('de-DE');
-                    }
-                } catch (e) {
-                    console.log('Visitor count error:', e);
-                }
-            }
-            
-            // تحميل القصص
-            async function loadFreeStories() {
-                if (!grid) return;
-                
-                // عرض حالة التحميل
-                grid.innerHTML = `
-                    <div style="grid-column: 1/-1; text-align: center; padding: 60px;">
-                        <div class="spinner"></div>
-                        <p style="margin-top: 20px; color: var(--gray-400);">
-                            Lade Geschichten...
-                        </p>
-                    </div>
-                `;
-                
-                const data = await window.loadQuestionsFile('lesen1');
-                
-                if (data && Array.isArray(data)) {
-                    grid.innerHTML = '';
-                    
-                    // تحديث التقدم
-                    updateProgress(data.length);
-                    
-                    data.forEach((story, index) => {
-                        const isCompleted = localStorage.getItem(`story_free_${index}_completed`) === 'true';
-                        const icon = getStoryIcon(story.title);
-                        
-                        const card = document.createElement('div');
-                        card.className = `story-card ${isCompleted ? 'completed' : ''}`;
-                        card.setAttribute('data-index', index);
-                        
-                        card.innerHTML = `
-                            <div class="story-icon">
-                                <i class="fas ${icon}"></i>
-                            </div>
-                            <h3>${story.title || 'Geschichte ' + (index + 1)}</h3>
-                            <p>
-                                <i class="fas fa-question-circle"></i>
-                                ${story.questions ? story.questions.length : 0} Fragen
-                            </p>
-                            <div class="story-footer">
-                                <span class="story-badge">
-                                    <i class="fas fa-star"></i>
-                                    Kostenlos
-                                </span>
-                                <button class="btn-start" data-index="${index}">
-                                    <span>Starten</span>
-                                    <i class="fas fa-arrow-right"></i>
-                                </button>
-                            </div>
-                            ${isCompleted ? '<div class="completed-badge"><i class="fas fa-check-circle"></i></div>' : ''}
-                        `;
-                        
-                        const btn = card.querySelector('.btn-start');
-                        btn.addEventListener('click', (e) => {
-                            e.stopPropagation();
-                            startStory(story, index);
-                        });
-                        
-                        grid.appendChild(card);
-                    });
-                } else {
-                    grid.innerHTML = `
-                        <div class="error-message">
-                            <i class="fas fa-exclamation-triangle"></i>
-                            Die Geschichten konnten nicht geladen werden.
-                            <button onclick="location.reload()" class="btn-secondary" style="margin-top: 15px;">
-                                <i class="fas fa-redo"></i> Neu laden
-                            </button>
-                        </div>
-                    `;
-                }
-            }
-            
-            // أيقونة لكل قصة
-            function getStoryIcon(title) {
-                const icons = {
-                    'Die Nachbarin': 'fa-user-friends',
-                    'Im Wald': 'fa-tree',
-                    'Handy verloren': 'fa-mobile-alt',
-                    'Das Fahrrad': 'fa-bicycle',
-                    'Steffi': 'fa-user-tie',
-                    'Japan': 'fa-flag'
-                };
-                
-                for (let key in icons) {
-                    if (title?.includes(key)) return icons[key];
-                }
-                return 'fa-book-open';
-            }
-            
-            // بدأ القصة
-            function startStory(story, index) {
-                // حفظ التقدم
-                sessionStorage.setItem('currentStory', JSON.stringify(story));
-                window.location.href = `viewer.html?file=lesen1&index=${index}`;
-            }
-            
-            // تحديث شريط التقدم
-            function updateProgress(totalStories) {
-                let completed = 0;
-                for (let i = 0; i < totalStories; i++) {
-                    if (localStorage.getItem(`story_free_${i}_completed`) === 'true') {
-                        completed++;
-                    }
-                }
-                
-                const percentage = (completed / totalStories) * 100;
-                if (freeProgressBar) {
-                    freeProgressBar.style.width = `${percentage}%`;
-                }
-                if (freeProgressText) {
-                    freeProgressText.textContent = `${completed}/${totalStories} Geschichten`;
-                }
-            }
-            
-            // تحديث التقدم عند العودة من المشاهد
-            window.addEventListener('focus', () => {
-                const data = window.loadQuestionsFile('lesen1');
-                if (data && Array.isArray(data)) {
-                    updateProgress(data.length);
-                }
+        window.currentLang = localStorage.getItem('ui_lang') || 'en';
+
+        function applyLanguage(lang) {
+            window.currentLang = lang === 'ar' ? 'ar' : 'en';
+            document.documentElement.lang = window.currentLang === 'ar' ? 'ar' : 'en';
+            document.documentElement.dir = window.currentLang === 'ar' ? 'rtl' : 'ltr';
+            document.querySelectorAll('[data-en][data-ar]').forEach(function (el) {
+                el.textContent = window.currentLang === 'ar'
+                    ? el.getAttribute('data-ar')
+                    : el.getAttribute('data-en');
             });
-            
-            // Toast Nachricht
-            window.showToast = function(message, type = 'info') {
+            const langToggle = document.getElementById('langToggle');
+            if (langToggle) {
+                langToggle.querySelector('span').textContent = window.currentLang === 'ar' ? 'AR' : 'EN';
+            }
+            localStorage.setItem('ui_lang', window.currentLang);
+        }
+
+        window.showImpressum = function () {
+            alert('Deutsch mit Rawad\nKontakt: @mez123794');
+        };
+
+        document.addEventListener('DOMContentLoaded', function () {
+            if (window.checkSession && window.checkSession()) {
+                window.location.href = 'dashboard.html';
+                return;
+            }
+
+            applyLanguage(window.currentLang);
+
+            const langToggle = document.getElementById('langToggle');
+            if (langToggle) {
+                langToggle.addEventListener('click', function () {
+                    applyLanguage(window.currentLang === 'en' ? 'ar' : 'en');
+                });
+            }
+
+            window.showToast = function (message, type) {
                 const toast = document.getElementById('toastNotification');
                 const toastMsg = document.getElementById('toastMessage');
                 const toastIcon = document.getElementById('toastIcon');
-                
                 if (!toast || !toastMsg) return;
-                
                 toastMsg.textContent = message;
-                toast.className = `toast-notification show ${type}`;
-                
-                if (type === 'success') toastIcon.className = 'fas fa-check-circle';
-                else if (type === 'error') toastIcon.className = 'fas fa-exclamation-circle';
-                else toastIcon.className = 'fas fa-info-circle';
-                
-                setTimeout(() => {
-                    toast.classList.remove('show');
-                }, 3000);
+                toast.className = 'toast-notification show ' + (type || 'info');
+                toastIcon.className = type === 'success' ? 'fas fa-check-circle' : 'fas fa-info-circle';
+                setTimeout(function () { toast.classList.remove('show'); }, 3000);
             };
-            
-            // Impressum
-            window.showImpressum = function() {
-                alert('Deutsch mit Rawad\nKontakt: @mez123794\nAlle Rechte vorbehalten.');
-            };
-            
-            // بدأ التحميل
-            await updateVisitorCount();
-            await loadFreeStories();
-            
-            // عرض ترحيب
-            setTimeout(() => {
-                showToast('👋 Willkommen bei Deutsch mit Rawad!', 'info');
-            }, 1000);
+
+            setTimeout(function () {
+                showToast(window.currentLang === 'ar' ? '👋 مرحباً بك' : '👋 Welcome to Deutsch mit Rawad', 'info');
+            }, 800);
+
+            var slides = document.querySelectorAll('.home-slide');
+            var dots = document.querySelectorAll('.home-slider-dot');
+            var slideIdx = 0;
+            var slideTimer;
+
+            function goSlide(i) {
+                if (!slides.length) return;
+                slideIdx = (i + slides.length) % slides.length;
+                slides.forEach(function (s, n) { s.classList.toggle('active', n === slideIdx); });
+                dots.forEach(function (d, n) { d.classList.toggle('active', n === slideIdx); });
+            }
+
+            function startSlider() {
+                if (slideTimer) clearInterval(slideTimer);
+                if (slides.length < 2) return;
+                slideTimer = setInterval(function () { goSlide(slideIdx + 1); }, 5000);
+            }
+
+            dots.forEach(function (dot) {
+                dot.addEventListener('click', function () {
+                    goSlide(parseInt(dot.dataset.slide, 10) || 0);
+                    startSlider();
+                });
+            });
+            startSlider();
         });
     </script>
-    
-    <style>
-        /* تنسيقات إضافية للصفحة الرئيسية */
-        .hero-badge {
-            margin-bottom: 20px;
-        }
-        
-        .hero-stats {
-            display: flex;
-            justify-content: center;
-            gap: 40px;
-            margin: 40px 0;
-        }
-        
-        .stat-item {
-            text-align: center;
-        }
-        
-        .stat-number {
-            display: block;
-            font-family: var(--font-display);
-            font-size: 2rem;
-            font-weight: 800;
-            background: linear-gradient(135deg, var(--primary), var(--secondary));
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-        }
-        
-        .stat-label {
-            color: var(--gray-400);
-            font-size: 0.9rem;
-        }
-        
-        .hero-features {
-            display: flex;
-            justify-content: center;
-            gap: 30px;
-            margin-top: 40px;
-            flex-wrap: wrap;
-        }
-        
-        .feature {
-            display: flex;
-            align-items: center;
-            gap: 8px;
-            color: var(--gray-300);
-        }
-        
-        .free-progress {
-            margin-top: 40px;
-            padding: 20px;
-            background: rgba(255, 255, 255, 0.02);
-            border-radius: var(--radius-lg);
-            border: 1px solid rgba(255, 255, 255, 0.05);
-        }
-        
-        .progress-info {
-            display: flex;
-            justify-content: space-between;
-            margin-bottom: 15px;
-            color: var(--gray-400);
-        }
-        
-        .premium-features {
-            list-style: none;
-            margin: 20px 0;
-            text-align: left;
-        }
-        
-        .premium-features li {
-            display: flex;
-            align-items: center;
-            gap: 10px;
-            margin-bottom: 10px;
-            color: var(--gray-300);
-        }
-        
-        .premium-features li i {
-            color: var(--success);
-        }
-        
-        .premium-price {
-            margin: 20px 0;
-        }
-        
-        .price {
-            font-size: 1.5rem;
-            font-weight: 700;
-            color: var(--gold);
-        }
-        
-        .old-price {
-            text-decoration: line-through;
-            color: var(--gray-500);
-            margin-left: 10px;
-        }
-        
-        .discount {
-            background: var(--danger);
-            color: white;
-            padding: 4px 10px;
-            border-radius: var(--radius-full);
-            font-size: 0.8rem;
-            margin-left: 10px;
-        }
-        
-        .cta-content {
-            text-align: center;
-            max-width: 600px;
-            margin: 0 auto;
-        }
-        
-        .cta-content h3 {
-            font-size: 2rem;
-            margin-bottom: 15px;
-            color: var(--light);
-        }
-        
-        .cta-buttons {
-            display: flex;
-            gap: 20px;
-            justify-content: center;
-            margin: 30px 0;
-            flex-wrap: wrap;
-        }
-        
-        .payment-methods {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 20px;
-            color: var(--gray-500);
-            font-size: 1.5rem;
-        }
-        
-        .payment-methods span {
-            font-size: 0.9rem;
-        }
-        
-        .features-section {
-            padding: 80px 0;
-        }
-        
-        .features-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 30px;
-        }
-        
-        .feature-card {
-            text-align: center;
-            padding: 30px;
-            background: rgba(255, 255, 255, 0.02);
-            border-radius: var(--radius-xl);
-            border: 1px solid rgba(255, 255, 255, 0.05);
-            transition: all var(--transition-normal);
-        }
-        
-        .feature-card:hover {
-            transform: translateY(-10px);
-            border-color: var(--primary);
-            box-shadow: var(--shadow-glow);
-        }
-        
-        .feature-icon {
-            font-size: 2.5rem;
-            margin-bottom: 20px;
-            color: var(--primary);
-        }
-        
-        .feature-card h3 {
-            font-family: var(--font-display);
-            font-size: 1.3rem;
-            margin-bottom: 10px;
-            color: var(--light);
-        }
-        
-        .feature-card p {
-            color: var(--gray-400);
-        }
-        .badge-free{
-        color:black !important;
-       }
-        .footer-content {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            gap: 30px;
-        }
-        
-        .footer-logo {
-            display: flex;
-            align-items: center;
-            gap: 10px;
-            font-family: var(--font-display);
-            font-size: 1.5rem;
-            font-weight: 800;
-        }
-        
-        .footer-logo i {
-            color: var(--primary);
-        }
-        
-        .footer-links {
-            display: flex;
-            gap: 30px;
-            flex-wrap: wrap;
-            justify-content: center;
-        }
-        
-        .footer-links a {
-            color: var(--gray-400);
-            text-decoration: none;
-            transition: color var(--transition-normal);
-        }
-        
-        .footer-links a:hover {
-            color: var(--primary);
-        }
-        
-        .footer-social {
-            display: flex;
-            gap: 20px;
-        }
-        
-        .footer-social a {
-            color: var(--gray-400);
-            font-size: 1.5rem;
-            transition: all var(--transition-normal);
-        }
-        
-        .footer-social a:hover {
-            color: var(--primary);
-            transform: translateY(-3px);
-        }
-        
-        .footer-copyright {
-            text-align: center;
-            color: var(--gray-600);
-        }
-        
-        .made-with {
-            margin-top: 10px;
-            font-size: 0.9rem;
-        }
-        
-        .completed-badge {
-            position: absolute;
-            top: 15px;
-            right: 15px;
-            color: var(--success);
-            font-size: 1.5rem;
-            filter: drop-shadow(0 0 10px rgba(16, 185, 129, 0.5));
-        }
-        
-        .toast-notification {
-            position: fixed;
-            bottom: 30px;
-            right: 30px;
-            background: var(--dark-800);
-            border: 1px solid rgba(139, 92, 246, 0.3);
-            border-radius: var(--radius-full);
-            padding: 15px 25px;
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            color: var(--light);
-            transform: translateX(400px);
-            transition: transform 0.3s ease;
-            z-index: 9999;
-            box-shadow: var(--shadow-lg);
-        }
-        
-        .toast-notification.show {
-            transform: translateX(0);
-        }
-        
-        .toast-notification.success {
-            border-color: var(--success);
-            background: rgba(16, 185, 129, 0.1);
-        }
-        
-        .toast-notification.error {
-            border-color: var(--danger);
-            background: rgba(239, 68, 68, 0.1);
-        }
-        
-        .toast-notification i {
-            font-size: 1.3rem;
-        }
-        
-        @media (max-width: 768px) {
-            .hero-stats {
-                gap: 20px;
-            }
-            
-            .stat-number {
-                font-size: 1.5rem;
-            }
-            
-            .hero-features {
-                flex-direction: column;
-                align-items: center;
-                gap: 15px;
-            }
-            
-            .cta-buttons {
-                flex-direction: column;
-            }
-            
-            .payment-methods {
-                flex-wrap: wrap;
-            }
-            
-            .toast-notification {
-                left: 20px;
-                right: 20px;
-                bottom: 20px;
-            }
-        }
-    </style>
 </body>
+
 </html>

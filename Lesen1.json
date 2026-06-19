@@ -1,0 +1,1122 @@
+{
+  "topics": [
+    {
+      "id": 1,
+      "title": {
+        "ar": "الرضا الوظيفي / Satisfaktion im Job",
+        "de": "Zufriedenheit im Job / Arbeitszufriedenheit"
+      },
+      "persons": [
+        {
+          "id": "A",
+          "arabic_text": "شخص والديه موظفين. يقدر الحرية والفلوس بالنسبة له مش مهمة أوى.",
+          "german_text": "Eine Person, deren Eltern Angestellte sind. Er schätzt Freiheit und Geld ist ihm nicht so wichtig.",
+          "keywords": {
+            "ar": ["والديَّ موظفان"],
+            "de": ["Meine Eltern sind beide Angestellte."]
+          },
+          "questions": [
+            {
+              "ar": "من الذي لا يهتم بالمال كثيرًا؟",
+              "de": "Für wen ist Geld nicht so wichtig?",
+              "variations": {
+                "ar": [
+                  "من لا يعطي المال أهمية كبيرة؟",
+                  "الفلوس مش مهمة بالنسبة لمين؟",
+                  "من الذي لا يولي اهتمامًا كبيرًا للمال؟"
+                ],
+                "de": [
+                  "Für wen spielt Geld keine große Rolle?",
+                  "Wem ist Geld nicht besonders wichtig?",
+                  "Wer legt keinen großen Wert auf Geld?"
+                ]
+              }
+            },
+            {
+              "ar": "من الذي يقدر الحرية؟",
+              "de": "Wer schätzt die Freiheit?",
+              "variations": {
+                "ar": [
+                  "الحرية مهمة بالنسبة لمين؟",
+                  "من يقدّر حريته الشخصية؟",
+                  "من يعتبر الحرية أهم شيء؟"
+                ],
+                "de": [
+                  "Wer schätzt die Freiheit sehr?",
+                  "Für wen ist Freiheit wichtig?",
+                  "Wer legt Wert auf Freiheit?"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "arabic_text": "موظف بنك عمله منظم ودخله جيد لكنه غير سعيد في عمله، فقرر الاستقالة وفتح مشروعه الخاص.",
+          "german_text": "Ein Bankangestellter, dessen Arbeit organisiert ist und der ein gutes Einkommen hat, aber unglücklich in seinem Job ist. Er kündigte und will ein eigenes Geschäft eröffnen.",
+          "keywords": {
+            "ar": ["عملت موظف بنك لمدة سنتين"],
+            "de": ["Ich habe seit zwei Jahren als Bankkaufmann gearbeitet."]
+          },
+          "questions": [
+            {
+              "ar": "من كان غير سعيد في وظيفته السابقة؟",
+              "de": "Wer war in seinem früheren Job unglücklich?",
+              "variations": {
+                "ar": [
+                  "من لم يكن سعيدًا في عمله القديم؟",
+                  "من كان تعيسًا في وظيفته السابقة؟",
+                  "أي شخص كان غير راضٍ عن عمله السابق؟"
+                ],
+                "de": [
+                  "Wer war mit seinem vorherigen Job unzufrieden?",
+                  "Wer fühlte sich in seiner früheren Arbeit nicht glücklich?",
+                  "Bei wem war die vorherige Stelle nicht erfüllend?"
+                ]
+              }
+            },
+            {
+              "ar": "من لديه فكرة مشروع لتحقيق الذات في المستقبل؟",
+              "de": "Wer hat eine Geschäftsidee für seine zukünftige Selbständigkeit?",
+              "variations": {
+                "ar": [
+                  "من يخطط لفتح مشروعه الخاص؟",
+                  "من لديه فكرة لعمل خاص في المستقبل؟",
+                  "من يريد أن يصبح رائد أعمال؟"
+                ],
+                "de": [
+                  "Wer hat eine Idee für ein eigenes Unternehmen?",
+                  "Wer möchte sich in Zukunft selbstständig machen?",
+                  "Wer plant eine eigene Geschäftsgründung?"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "arabic_text": "صحفي لديه مرونة في وظيفته، ورغم ذلك كان يخطط منذ أيام الطالب أن يفتح شركته الخاصة.",
+          "german_text": "Ein Journalist, der Flexibilität in seinem Job hat, aber trotzdem seit seiner Studienzeit plant, seine eigene Firma zu eröffnen.",
+          "keywords": {
+            "ar": ["اليوم أنا صحفي متعاقد ثابت"],
+            "de": ["Heute bin ich fest angestellter Journalist."]
+          },
+          "questions": [
+            {
+              "ar": "من الذي تلعب المتعة في العمل دورًا كبيرًا لديه؟",
+              "de": "Für wen spielt die Freude bei der Arbeit eine große Rolle?",
+              "variations": {
+                "ar": [
+                  "من يهمه أن يكون سعيدًا في عمله؟",
+                  "المرح في الشغل مهم لمين؟",
+                  "من يعتبر الاستمتاع بالعمل أولوية؟"
+                ],
+                "de": [
+                  "Für wen ist Freude an der Arbeit sehr wichtig?",
+                  "Wem bedeutet Spaß bei der Arbeit viel?",
+                  "Wer legt großen Wert auf Arbeitsfreude?"
+                ]
+              }
+            },
+            {
+              "ar": "من الذي تم إقناعه بالعدول عن خطته الأصلية؟",
+              "de": "Wer wurde von seinem ursprünglichen Plan abgebracht?",
+              "variations": {
+                "ar": [
+                  "من غير رأيه في فتح شركة خاصة به؟",
+                  "من الذي تراجع عن فكرته القديمة؟",
+                  "من أقنعه أحدهم بتغيير خطته؟"
+                ],
+                "de": [
+                  "Wer ließ sich von seinem ursprünglichen Plan abbringen?",
+                  "Von wem wurde die eigene Geschäftsidee ausgeredet?",
+                  "Wer hat seinen Plan geändert?"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "arabic_text": "امرأة لديها أوقات عمل غير منتظمة، وترفض تأسيس شركة خاصة لأنها لا تحب أن تكون مقيدة بأوقات محددة.",
+          "german_text": "Eine Frau mit unregelmäßigen Arbeitszeiten, die es ablehnt, eine eigene Firma zu gründen, weil sie nicht an feste Arbeitszeiten gebunden sein möchte.",
+          "keywords": {
+            "ar": ["مبرمجة / دراسة علوم الحاسوب"],
+            "de": ["Programmiererin/Informatikstudium"]
+          },
+          "questions": [
+            {
+              "ar": "من ترفض تأسيس شركة خاصة بها؟",
+              "de": "Wer lehnt die Gründung einer eigenen Firma ab?",
+              "variations": {
+                "ar": [
+                  "من لا يريد إنشاء شركة خاصة؟",
+                  "من الذي يرفض فكرة العمل لحسابه الخاص؟",
+                  "من لا يرغب في تأسيس مشروع خاص؟"
+                ],
+                "de": [
+                  "Wer möchte keine eigene Firma gründen?",
+                  "Für wen kommt eine eigene Selbständigkeit nicht in Frage?",
+                  "Wer lehnt es ab, ein eigenes Unternehmen zu eröffnen?"
+                ]
+              }
+            },
+            {
+              "ar": "من تفضل أوقات العمل غير المنتظمة؟",
+              "de": "Wer bevorzugt unregelmäßige Arbeitszeiten?",
+              "variations": {
+                "ar": [
+                  "من يحب أن يكون وقت عمله متغيرًا؟",
+                  "أي شخص يفضل الدوام المرن؟",
+                  "من لا يريد ساعات عمل ثابتة؟"
+                ],
+                "de": [
+                  "Wer hat lieber unregelmäßige Arbeitszeiten?",
+                  "Für wen sind flexible Arbeitszeiten wichtig?",
+                  "Wer mag keine festen Arbeitszeiten?"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": {
+        "ar": "الهواية: الجمع / التجميع",
+        "de": "Sammeln als Hobby"
+      },
+      "persons": [
+        {
+          "id": "A",
+          "arabic_text": "بنت تهوى جمع الساعات، شجعها صديقها في نفس الهواية. تبحث عن عروض شرائية جديدة وجيدة على الإنترنت بعد ما كانت تبحث في المتاجر الرخيصة وأسواق السلع المستعملة. تجمع ساعات اليد وساعات الجيب.",
+          "german_text": "Ein Mädchen, das Uhren sammelt. Ihr Freund mit derselben Leidenschaft hat sie dazu ermutigt. Sie sucht im Internet nach neuen, guten Angeboten, nachdem sie früher auf Flohmärkten und in günstigen Läden gesucht hat. Sie sammelt Armbanduhren und Taschenuhren.",
+          "keywords": {
+            "ar": ["سوق السلع المستعملة", "ساعات يد", "ساعات جيب"],
+            "de": ["Flohmarkt", "Armbanduhren", "Taschenuhren"]
+          },
+          "questions": [
+            {
+              "ar": "من الذي يبحث كثيرًا على الإنترنت عن عروض جيدة؟",
+              "de": "Wer sucht oft im Internet nach guten Angeboten?",
+              "variations": {
+                "ar": [
+                  "من يفضّل البحث عبر الإنترنت بدل الأسواق التقليدية؟",
+                  "من الذي يجد صفقاته الجديدة على الإنترنت؟",
+                  "من أصبح يبحث على النت بعد ما كان يروح الأسواق؟"
+                ],
+                "de": [
+                  "Wer durchsucht häufig das Internet nach Schnäppchen?",
+                  "Für wen ist das Internet die beste Quelle für neue Sammlerstücke?",
+                  "Wer hat vom Flohmarkt auf Online-Suche umgestellt?"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "arabic_text": "شخص يهتم بجمع أشياء جديدة غير شائعة مثل كروت Hulk و Batman وأجزاء لعب الأطفال. يشاركه أخوه في نفس الهواية. يقوم بتشكيل أجزاء لعب الأطفال بشكل إبداعي من قطع أخرى. يهتم أيضًا بالكوميكس وبطاقات كرة القدم وعلب المشروبات.",
+          "german_text": "Eine Person, die sich für das Sammeln neuer, ungewöhnlicher Dinge interessiert, wie Hulk- und Batman-Karten und Spielzeugteile. Sein Bruder teilt dasselbe Hobby. Er bearbeitet die Spielzeugteile kreativ aus anderen Teilen. Er interessiert sich auch für Comics, Fußballkarten und Getränkedosen.",
+          "keywords": {
+            "ar": ["Hulk و Batman", "كوميكس", "بطاقات كرة القدم", "علب مشروبات"],
+            "de": ["Hulk und Batman", "Comics", "Fußballkarten", "Getränkedosen"]
+          },
+          "questions": [
+            {
+              "ar": "من لديه فرد من العائلة يشاركه نفس الهواية؟",
+              "de": "Wer hat ein Familienmitglied mit dem gleichen Hobby?",
+              "variations": {
+                "ar": [
+                  "من يمارس الهواية مع أخيه؟",
+                  "من الذي يشاركه أحد أفراد أسرته نفس الشغف؟",
+                  "أخو من يشاركه جمع الأشياء النادرة؟"
+                ],
+                "de": [
+                  "Bei wem teilt ein Familienmitglied dieselbe Sammelleidenschaft?",
+                  "Wer sammelt zusammen mit seinem Bruder?",
+                  "Wer hat einen Verwandten, der das gleiche Hobby hat?"
+                ]
+              }
+            },
+            {
+              "ar": "من الذي يعدّل المقتنيات الفردية بشكل إبداعي؟",
+              "de": "Wer bearbeitet die einzelnen Sammlungsstücke kreativ?",
+              "variations": {
+                "ar": [
+                  "من يقوم بإعادة تشكيل قطع المجموعة بطريقة مبتكرة؟",
+                  "من الذي يغير في أجزاء اللعب ليصنع أشياء جديدة؟",
+                  "من يتميز بالإبداع في تعديل مقتنياته؟"
+                ],
+                "de": [
+                  "Wer gestaltet seine Sammlerstücke kreativ um?",
+                  "Für wen ist kreative Bearbeitung der Sammlung wichtig?",
+                  "Wer verändert die gesammelten Teile auf künstlerische Weise?"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "arabic_text": "بنت أخذت فكرة هواية تجميع المرايا من السوشيال ميديا (جروب على الفيس بوك). قررت توقف عن الهواية لأن البيت إمتلأ بالمرايا التي جمعتها.",
+          "german_text": "Ein Mädchen, das die Idee für ihr Hobby, Spiegel zu sammeln, aus den sozialen Medien (einer Facebook-Gruppe) hatte. Sie beschloss, mit dem Hobby aufzuhören, weil das Haus voll mit den gesammelten Spiegeln ist.",
+          "keywords": {
+            "ar": ["تجميع المرايا", "فيسبوك"],
+            "de": ["Spiegelsammlung", "Facebook"]
+          },
+          "questions": [
+            {
+              "ar": "من الذي أخذ فكرة هوايته من وسائل التواصل الاجتماعي؟",
+              "de": "Wer hat die Idee für sein Hobby aus den Medien?",
+              "variations": {
+                "ar": [
+                  "من استوحى هوايته من السوشيال ميديا؟",
+                  "الفيسبوك كان مصدر إلهام هواية مين؟",
+                  "من اكتشف هوايته عبر جروب على الإنترنت؟"
+                ],
+                "de": [
+                  "Von wem stammt die Hobby-Idee aus sozialen Medien?",
+                  "Wer ließ sich durch Facebook zu seinem Hobby inspirieren?",
+                  "Für wen war eine Online-Gruppe die Quelle der Sammelidee?"
+                ]
+              }
+            },
+            {
+              "ar": "من يريد التوقف عن هواية الجمع قريبًا؟",
+              "de": "Wer möchte bald mit der Sammlung aufhören?",
+              "variations": {
+                "ar": [
+                  "من قرر إنهاء هوايته لأن بيته امتلأ؟",
+                  "من الذي ندم على جمع الكثير من الأشياء؟",
+                  "من لم يعد لديه مساحة لمقتنياته؟"
+                ],
+                "de": [
+                  "Wer will mit dem Sammeln aufhören, weil der Platz ausgeht?",
+                  "Bei wem ist die Sammlung zu groß geworden?",
+                  "Wer plant, sein Hobby zu beenden?"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "arabic_text": "رجل مهتم بكرة القدم، يقوم بنشاط غير معتاد وهو جمع التوقيعات من مشاهير كرة القدم وقصاصاتهم. يتواصل مع المشاهير، يلتقط صورًا معهم وينشرها على مدونته.",
+          "german_text": "Ein fußballbegeisterter Mann, der eine ungewöhnliche Aktivität ausübt: Er sammelt Autogramme von Fußballprominenten und ihre Ausschnitte. Er kontaktiert Prominente, macht Fotos mit ihnen und veröffentlicht sie auf seinem Blog.",
+          "keywords": {
+            "ar": ["كرة القدم", "توقيعات مشاهير", "مدونة"],
+            "de": ["Fußball", "Promi-Unterschriften", "Blog"]
+          },
+          "questions": [
+            {
+              "ar": "من الذي ينشط في جمع المقتنيات على الإنترنت أيضًا؟",
+              "de": "Wer stellt Sammelaktivitäten auch ins Netz?",
+              "variations": {
+                "ar": [
+                  "من يشارك مجموعاته عبر مدونته؟",
+                  "من ينشر هوايته على الإنترنت؟",
+                  "الذي يوثق مجموعاته على المدونة من هو؟"
+                ],
+                "de": [
+                  "Wer präsentiert seine Sammlung auch online?",
+                  "Für wen ist der Blog Teil des Sammelns?",
+                  "Wer teilt seine gesammelten Schätze im Internet?"
+                ]
+              }
+            },
+            {
+              "ar": "من الذي يتواصل مع المشاهير من خلال هوايته؟",
+              "de": "Wer kommt durch sein Hobby mit Prominenten in Kontakt?",
+              "variations": {
+                "ar": [
+                  "الهواية جعلت من يتواصل مع النجوم؟",
+                  "من يقابل المشاهير بسبب جمع التوقيعات؟",
+                  "من يستخدم هوايته للقاء لاعبين كرة قدم مشهورين؟"
+                ],
+                "de": [
+                  "Wer hat durch sein Hobby Kontakt zu Berühmtheiten?",
+                  "Für wen ist das Sammeln ein Weg zu Prominenten?",
+                  "Wer trifft Stars dank seiner Sammlung?"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": {
+        "ar": "بداية جديدة كاملة / تغيير المهنة",
+        "de": "Kompletter Neustart / Berufswechsel"
+      },
+      "persons": [
+        {
+          "id": "A",
+          "arabic_text": "طالب هوايته شرب البيرة، فكر أن يحول هوايته إلى وظيفته. قرر فتح بار ويكون مبسوط عندما تعجب الزبائن النبيذ. كان هدفه إرضاء الزبائن. بعد الدراسة عمل في وظيفة مكتبية لكنها أتعبه، فكر يفتح حانة ودعمته زوجته.",
+          "german_text": "Ein Student, dessen Hobby Bier trinken ist, dachte darüber nach, sein Hobby zum Beruf zu machen. Er beschloss, eine Bar zu eröffnen und freut sich, wenn den Kunden der Wein gefällt. Sein Ziel war es, die Kunden zufriedenzustellen. Nach dem Studium arbeitete er im Büro, aber es ermüdete ihn. Er dachte daran, eine Kneipe zu eröffnen, und seine Frau unterstützte ihn.",
+          "keywords": {
+            "ar": ["شرب البيرة كهواية", "فتح بار"],
+            "de": ["Bier trinken als Hobby", "Bar eröffnen"]
+          },
+          "questions": [
+            {
+              "ar": "من يريد أن يحول هوايته إلى مهنة؟",
+              "de": "Wer möchte sein Hobby zum Beruf machen?",
+              "variations": {
+                "ar": [
+                  "من قرر أن يعمل في شيء كان يحبه كهواية؟",
+                  "من حول شغفه إلى مصدر رزق؟",
+                  "الوظيفة عنده لازم تكون مرتبطة بالمتعة مين؟"
+                ],
+                "de": [
+                  "Wer möchte aus seinem Hobby einen Beruf machen?",
+                  "Für wen ist der Traum, die Leidenschaft zum Job zu machen?",
+                  "Wer hat sein Hobby zum Hauptberuf erklärt?"
+                ]
+              }
+            },
+            {
+              "ar": "من يسعد برضا الزبائن؟",
+              "de": "Wer freut sich über zufriedene Kunden?",
+              "variations": {
+                "ar": [
+                  "سعادة من تأتي من رضا العملاء؟",
+                  "من يشعر بالفرح عندما يكون الزبائن مبسوطين؟",
+                  "الزبائن الراضين هم مصدر سعادة لمين؟"
+                ],
+                "de": [
+                  "Für wen ist Kundenzufriedenheit das größte Glück?",
+                  "Wer freut sich, wenn die Gäste zufrieden sind?",
+                  "Wem bereitet die Freude der Kunden am meisten Spaß?"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "arabic_text": "شخص كان يعمل في شركة تأمين وبدأ يعمل كسائق قطار. هو شخص محترم ويقدر زملائه في العمل ويفكر دائماً في أساسيات الحياة المضمونة.",
+          "german_text": "Eine Person, die in einer Versicherungsfirma arbeitete und jetzt als Lokführer/Zugfahrer arbeitet. Er ist eine respektvolle Person, schätzt seine Arbeitskollegen und denkt immer über die Grundlagen eines abgesicherten Lebens nach.",
+          "keywords": {
+            "ar": ["شركة تأمين", "سائق قطار"],
+            "de": ["Versicherungsfirma", "Lokführer", "Zugfahrer"]
+          },
+          "questions": [
+            {
+              "ar": "من يتمنى حياة مستقرة ومضمونة؟",
+              "de": "Wer wünscht sich eine sichere Lebensgrundlage?",
+              "variations": {
+                "ar": [
+                  "من يبحث عن الأمان الوظيفي والاستقرار؟",
+                  "الضمان المعيشي مهم لمين؟",
+                  "من يفكر دائمًا في أساسيات الحياة المضمونة؟"
+                ],
+                "de": [
+                  "Wer sehnt sich nach einer abgesicherten Existenz?",
+                  "Für wen ist finanzielle Sicherheit besonders wichtig?",
+                  "Wer möchte ein sorgenfreies Leben mit festem Einkommen?"
+                ]
+              }
+            },
+            {
+              "ar": "من يقدر زملائه في العمل؟",
+              "de": "Wer schätzt seine Arbeitskollegen?",
+              "variations": {
+                "ar": [
+                  "العلاقة الجيدة مع الزملاء مهمة لمين؟",
+                  "من يحترم ويثمن زملاء العمل؟",
+                  "التقدير لزملاء الشغل صفة مين؟"
+                ],
+                "de": [
+                  "Für wen ist Wertschätzung der Kollegen wichtig?",
+                  "Wer hat Respekt vor seinen Arbeitskollegen?",
+                  "Wer schätzt die Zusammenarbeit im Team?"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "arabic_text": "سيدة تعمل في مكتب وتتلقى 400 يورو، لكنها تريد التغيير. انتقلت إلى تنظيم حفلات الزفاف، فأصبحت تعمل وقت أطول بكثير من السابق حتى في عطلة نهاية الأسبوع والفترات المسائية. بالرغم من ذلك هي فخورة بإنجازاتها. بعد 10 سنوات أصبحت صاحبة أكبر شركة تخطيط زفاف في أوروبا.",
+          "german_text": "Eine Frau, die im Büro arbeitete und 400 Euro verdiente, aber Veränderung wollte. Sie wechselte zur Hochzeitsplanung und arbeitet jetzt viel länger als früher, sogar am Wochenende und am Abend. Trotzdem ist sie stolz auf ihre Erfolge. Nach 10 Jahren ist sie Inhaberin der größten Hochzeitsplanungsfirma in Europa.",
+          "keywords": {
+            "ar": ["400 يورو راتب", "شركة تخطيط زفاف"],
+            "de": ["400 Euro Gehalt", "Hochzeitsplanungsunternehmen"]
+          },
+          "questions": [
+            {
+              "ar": "من تعمل اليوم ساعات أطول من السابق؟",
+              "de": "Wer arbeitet heute länger als früher?",
+              "variations": {
+                "ar": [
+                  "أوقات عمل من زادت عن قبل؟",
+                  "من يشتري النجاح بساعات عمل أكثر؟",
+                  "من تضحي بوقتها عشان تحقق حلمها؟"
+                ],
+                "de": [
+                  "Wer hat heute längere Arbeitszeiten als früher?",
+                  "Für wen hat sich die Arbeitszeit deutlich verlängert?",
+                  "Wer arbeitet jetzt mehr als im alten Job?"
+                ]
+              }
+            },
+            {
+              "ar": "من تعمل غالبًا في المساء وعطلة نهاية الأسبوع؟",
+              "de": "Wer arbeitet meist am Abend und am Wochenende?",
+              "variations": {
+                "ar": [
+                  "شغلها بيمتد لبرا الدوام العادي مين؟",
+                  "من تضطر تشتغل في أوقات راحة الآخرين؟",
+                  "المساء والويك إند مواعيد شغل مين؟"
+                ],
+                "de": [
+                  "Wer arbeitet häufig abends und am Wochenende?",
+                  "Für wen sind Wochenend- und Abendarbeiten normal?",
+                  "Wer opfert seine Freizeit für den Beruf?"
+                ]
+              }
+            },
+            {
+              "ar": "من تفخر بما حققته؟",
+              "de": "Wer ist stolz auf das Erreichte?",
+              "variations": {
+                "ar": [
+                  "الإنجازات الكبيرة مصدر فخر لمين؟",
+                  "من تشعر بالفخر رغم التعب؟",
+                  "النجاح اللي حققته يخليني فخور - مين قالها؟"
+                ],
+                "de": [
+                  "Wer kann stolz auf seine Erfolge sein?",
+                  "Für wen hat sich die harte Arbeit gelohnt?",
+                  "Wer blickt zufrieden auf das Erreichte zurück?"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "arabic_text": "امرأة كانت تعمل موظفة خدمة عملاء في مجال الاتصالات، وقررت العمل في مجال مشابه كمستشارة مستقلة على الهاتف. تريد الزواج وتأسيس عائلة، ولذلك قامت بتغيير وظيفتها بشكل نسبي.",
+          "german_text": "Eine Frau, die als Kundendienstmitarbeiterin im Kommunikationsbereich arbeitete, entschied sich, in einem ähnlichen Bereich als unabhängige Telefonberaterin zu arbeiten. Sie möchte heiraten und eine Familie gründen, daher änderte sie ihren Job relativ geringfügig.",
+          "keywords": {
+            "ar": ["خدمة عملاء", "مركز اتصالات", "اتصالات"],
+            "de": ["Kundenberater", "Callcenter", "Kommunikation"]
+          },
+          "questions": [
+            {
+              "ar": "من تريد تكوين عائلة؟",
+              "de": "Wer möchte eine Familie gründen?",
+              "variations": {
+                "ar": [
+                  "الزواج والأسرة حلم مين؟",
+                  "من تخطط للزواج وإنجاب الأطفال؟",
+                  "تكوين عائلة هو هدف مين؟"
+                ],
+                "de": [
+                  "Wer möchte heiraten und eine Familie gründen?",
+                  "Für wen ist der Wunsch nach einer Familie wichtig?",
+                  "Wer plant den nächsten Schritt im Privatleben?"
+                ]
+              }
+            },
+            {
+              "ar": "من كانت تغييراتها الوظيفية بسيطة نسبيًا؟",
+              "de": "Bei wem waren die Veränderungen relativ gering?",
+              "variations": {
+                "ar": [
+                  "من غير مهنته لكن فضل في نفس المجال؟",
+                  "التغيير الطفيف في الشغل كان عند مين؟",
+                  "من انتقل لشغل مشابه جدًا لشغله القديم؟"
+                ],
+                "de": [
+                  "Wer hat nur einen kleinen beruflichen Wechsel vollzogen?",
+                  "Bei wem ähneln sich alter und neuer Job sehr?",
+                  "Wer hat sich nur minimal verändert beruflich?"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": {
+        "ar": "توفير المال / المال العزيز",
+        "de": "Geld sparen / Das liebe Geld"
+      },
+      "persons": [
+        {
+          "id": "A",
+          "arabic_text": "بعد ولادة ابنته تغيرت نظرته قليلاً؛ فأصبح ينفق أقل ويضع المال في حساب توفير رغم أنه لا يحقق فوائد. وعلى الرغم من نجاح صديقه في الاستثمار بالأسهم ومحاولته إقناعه بذلك؛ إلا أنه لا يجازف بالمخاطرة بأمواله. كان رجل لم يؤمن بأهمية الادخار وكان يتبرع بشكل دوري للأطفال في الدول النامية. لكن عندما علم أن زوجته حامل وستنجب طفل، فكر في مستقبل طفله ولم يعد يريد الإنفاق على المتعة وقرر أن يوفر دخله. كان يجد أن تخزين الأموال فيه خطورة شديدة.",
+          "german_text": "Nach der Geburt seiner Tochter änderte sich seine Sichtweise etwas; er gab weniger aus und legte Geld auf ein Sparkonto, auch wenn es keine Zinsen bringt. Trotz des Erfolgs seines Freundes bei Aktieninvestitionen und dessen Versuchen, ihn zu überzeugen, geht er kein Risiko mit seinem Geld ein. Er war ein Mann, der nicht an die Bedeutung des Sparens glaubte und regelmäßig an Kinder in Entwicklungsländern spendete. Aber als er erfuhr, dass seine Frau schwanger war und ein Kind bekommen würde, dachte er an die Zukunft seines Kindes und wollte nicht mehr für Vergnügungen ausgeben und beschloss, sein Einkommen zu sparen. Er fand, dass das Horten von Geld sehr riskant sei.",
+          "keywords": {
+            "ar": ["أطفال في الدول النامية", "زوجته حامل"],
+            "de": ["Kinder in Entwicklungsländern", "seine Frau ist schwanger"]
+          },
+          "questions": [
+            {
+              "ar": "من يجد أن استثمار الأموال محفوف بالمخاطر؟",
+              "de": "Wer findet Geldanlage riskant?",
+              "variations": {
+                "ar": [
+                  "من يرفض المخاطرة بأمواله في الأسهم؟",
+                  "الاستثمار خطورة عند مين؟",
+                  "من لا يجرؤ على وضع ماله في مشاريع استثمارية؟"
+                ],
+                "de": [
+                  "Für wen ist Geldanlage zu riskant?",
+                  "Wer traut sich nicht, sein Geld zu investieren?",
+                  "Wer hat Angst vor Risiken bei der Geldanlage?"
+                ]
+              }
+            },
+            {
+              "ar": "من يوفر المال على حساب نفقات الخروج والترفيه؟",
+              "de": "Wer spart an den Kosten fürs Ausgehen?",
+              "variations": {
+                "ar": [
+                  "من قلل إنفاقه على المتعة والخروجات؟",
+                  "مين بدأ يوفر فلوسه بدل ما يصرفها على السهر؟",
+                  "من فضل مستقبل طفله على الترفيه؟"
+                ],
+                "de": [
+                  "Wer verzichtet auf Ausgaben für Vergnügungen?",
+                  "Wer spart lieber, anstatt auszugehen?",
+                  "Für wen ist Sparen wichtiger als Spaß?"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "arabic_text": "أم تعلم أولادها التوفير وتشجعهم على الادخار. تحب أن تعيش في رفاهية ولذلك تنفق على الأسعار العالية للسيارات مثل Ferrari و BMW. تنفق المال فقط على ما تراه يستحق؛ مثل العشاء في مطاعم فاخرة أو شراء الملابس الفاخرة. تتربع عمداً عند حدوث كوارث طبيعية لكنها تكون حريصة عندما لا يتناسب السعر مع الجودة.",
+          "german_text": "Eine Mutter, die ihren Kindern das Sparen beibringt und sie zum Sparen ermutigt. Sie liebt es, im Luxus zu leben und gibt daher Geld für teure Autos wie Ferrari und BMW aus. Sie gibt Geld nur für Dinge aus, die es ihrer Meinung nach wert sind, wie Abendessen in noblen Restaurants oder den Kauf von Designerkleidung. Sie spendet bewusst bei Naturkatastrophen, ist aber vorsichtig, wenn Preis und Qualität nicht zusammenpassen.",
+          "keywords": {
+            "ar": ["سيارات فاخرة", "Ferrari", "BMW"],
+            "de": ["Teure Autos", "Ferrari", "BMW"]
+          },
+          "questions": [
+            {
+              "ar": "من تريد تعليم أولادها الادخار؟",
+              "de": "Wer möchte Kinder zum Sparen bringen?",
+              "variations": {
+                "ar": [
+                  "من تشجع أطفالها على التوفير؟",
+                  "الأم التي تعلم أولادها كيف يدخروا مين؟",
+                  "من تريد أن ينشأ أطفالها على عادة الادخار؟"
+                ],
+                "de": [
+                  "Wer möchte, dass die Kinder sparen lernen?",
+                  "Für wen ist Sparen eine wichtige Erziehungsidee?",
+                  "Wer bringt ihren Kindern den Wert des Geldes bei?"
+                ]
+              }
+            },
+            {
+              "ar": "من تسمح لنفسها ببعض الرفاهية؟",
+              "de": "Wer leistet sich etwas Luxus?",
+              "variations": {
+                "ar": [
+                  "من تنفق على السيارات الغالية والمطاعم الفاخرة؟",
+                  "مين تحب تعيش في رفاهية؟",
+                  "من تشتري أشياء غالية لأنها تستحق ذلك؟"
+                ],
+                "de": [
+                  "Wer gönnt sich gelegentlich Luxus?",
+                  "Für wen sind teure Autos und gute Restaurants wichtig?",
+                  "Wer gibt gerne Geld für hochwertige Dinge aus?"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "arabic_text": "سيدة صاحبة هدف محدد وهو شراء منزل من خلال توفير الأموال. تهتم بالاستشارات المالية لمساعدتها في فتح حسابات البنوك وتحقيق هدفها.",
+          "german_text": "Eine Frau mit einem konkreten Ziel: Sie möchte ein Haus kaufen, indem sie Geld spart. Sie interessiert sich für Finanzberatung, um ihr bei der Eröffnung von Bankkonten zu helfen und ihr Ziel zu erreichen.",
+          "keywords": {
+            "ar": ["استشارات مالية", "شراء منزل"],
+            "de": ["Beratung", "Finanzberater", "Wohnungskauf"]
+          },
+          "questions": [
+            {
+              "ar": "من تدخر من أجل هدف محدد؟",
+              "de": "Wer spart für ein konkretes Ziel?",
+              "variations": {
+                "ar": [
+                  "هدفها شراء منزل - مين هي؟",
+                  "من تجمع المال عشان تشتري بيت؟",
+                  "الادخار عندها له غاية واضحة مين؟"
+                ],
+                "de": [
+                  "Wer hat ein bestimmtes Sparziel vor Augen?",
+                  "Für wen ist Sparen der Weg zu einem konkreten Traum?",
+                  "Wer spart gezielt für den Hauskauf?"
+                ]
+              }
+            },
+            {
+              "ar": "من تستشير الخبراء في المسائل المالية؟",
+              "de": "Wer lässt sich in Finanzfragen beraten?",
+              "variations": {
+                "ar": [
+                  "من تطلب المساعدة من مستشارين ماليين؟",
+                  "مين يهتم بالاستشارات المالية لفتح حسابات بنكية؟",
+                  "من تستخدم خبراء لإدارة أموالها؟"
+                ],
+                "de": [
+                  "Wer holt sich professionelle Finanzberatung?",
+                  "Für wen ist Beratung bei Geldangelegenheiten wichtig?",
+                  "Wer lässt sich von Experten zu Bankkonten beraten?"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "arabic_text": "ولد صغير يرفض تماماً التبرع بالأموال لذلك يكره تبرعات جدته للأعمال الخيرية. هو لا يحب التوفير لأنه يفتقد لإمكانيات التوفير.",
+          "german_text": "Ein kleiner Junge, der es völlig ablehnt, Geld zu spenden, und daher hasst er die Spenden seiner Großmutter für wohltätige Zwecke. Er mag kein Sparen, weil ihm die Möglichkeiten zum Sparen fehlen.",
+          "keywords": {
+            "ar": ["يساعد جدته في الأعمال الخيرية"],
+            "de": ["Hilft seiner Großmutter bei Wohltätigkeiten"]
+          },
+          "questions": [
+            {
+              "ar": "من يرفض ادخار المال؟",
+              "de": "Wer lehnt Geldsparen ab?",
+              "variations": {
+                "ar": [
+                  "من لا يحب فكرة التوفير أبداً؟",
+                  "مين يكره الادخار؟",
+                  "الولد الصغير اللي رافض التوفير مين؟"
+                ],
+                "de": [
+                  "Wer ist gegen das Sparen von Geld?",
+                  "Für wen ist Sparen keine Option?",
+                  "Wer mag es gar nicht, Geld zurückzulegen?"
+                ]
+              }
+            },
+            {
+              "ar": "من لا يمتلك الإمكانيات اللازمة للادخار؟",
+              "de": "Wem fehlt die Möglichkeit zu sparen?",
+              "variations": {
+                "ar": [
+                  "الظروف المادية لم تسمح لمين بالادخار؟",
+                  "من لا يستطيع توفير المال لأنه لا يملك ما يكفي؟",
+                  "إمكانيات التوفير غير متوفرة عند مين؟"
+                ],
+                "de": [
+                  "Wer hat nicht die Möglichkeit, Geld zu sparen?",
+                  "Bei wem fehlen die finanziellen Mittel zum Sparen?",
+                  "Wer kann sich Sparen nicht leisten?"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": {
+        "ar": "رحلة الأحلام / العطلة",
+        "de": "Traumreise / Urlaub"
+      },
+      "persons": [
+        {
+          "id": "A",
+          "arabic_text": "شاب جامعي كان شغوفاً بالحياة البرية لكن وضعه المادي لم يكن الأفضل بسبب دراسته. رغم ذلك، عمل بجانب دراسته. لديه حلم السفر إلى إفريقيا بسبب مشاهدته برنامجاً تلفزيونياً عن عالم الحيوان. عندما سافر إلى غابات إفريقيا حصل له إحباط لأنه شاهد الأسود هزيلة وضعيفة ليس كما يشاهدها في التلفزيون.",
+          "german_text": "Ein Student, der sich für das Leben in der Wildnis begeisterte, aber dessen finanzielle Situation aufgrund seines Studiums nicht die beste war. Trotzdem arbeitete er neben seinem Studium. Er träumte davon, nach Afrika zu reisen, weil er eine Fernsehsendung über die Tierwelt gesehen hatte. Als er nach Afrika in die Wälder reiste, wurde er enttäuscht, weil er die Löwen schwach und dürr sah, nicht so wie im Fernsehen.",
+          "keywords": {
+            "ar": ["السفر إلى أفريقيا", "الأسد ضعيف"],
+            "de": ["Reisen nach Afrika", "Löwe ist schwach"]
+          },
+          "questions": [
+            {
+              "ar": "من يحلم بالسفر؟",
+              "de": "Wer hat den Traum der Reise?",
+              "variations": {
+                "ar": [
+                  "من يريد السفر إلى أفريقيا؟",
+                  "الحلم بالسفر عند مين؟",
+                  "من يتمنى رؤية الأسود في أفريقيا؟"
+                ],
+                "de": [
+                  "Wer träumt von einer Reise?",
+                  "Für wen ist eine Reise ein großer Traum?",
+                  "Wer möchte unbedingt nach Afrika reisen?"
+                ]
+              }
+            },
+            {
+              "ar": "من خابت توقعاته؟",
+              "de": "Wessen Erwartungen wurden enttäuscht?",
+              "variations": {
+                "ar": [
+                  "من شعر بالإحباط بعد ما شاف الواقع؟",
+                  "التلفزيون خدع مين؟",
+                  "من كان متحمس لكن انصدم بالواقع؟"
+                ],
+                "de": [
+                  "Bei wem wurden die Erwartungen enttäuscht?",
+                  "Wer war nach der Reise frustriert?",
+                  "Wessen Traum hat sich nicht erfüllt?"
+                ]
+              }
+            },
+            {
+              "ar": "من كان البرنامج التلفزيوني سبباً في رغبته بالسفر؟",
+              "de": "Bei wem war die Fernsehsendung der Grund für den Reisewunsch?",
+              "variations": {
+                "ar": [
+                  "من استوحى فكرة سفره من التلفزيون؟",
+                  "البرنامج التلفزيوني ألهم مين؟",
+                  "مين تأثر ببرنامج الحيوانات وقرر يسافر؟"
+                ],
+                "de": [
+                  "Für wen war eine Fernsehsendung die Reiseinspiration?",
+                  "Wer wurde durch ein TV-Programm zum Reisen motiviert?",
+                  "Bei wem löste eine Sendung den Reisewunsch aus?"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "arabic_text": "شخص عندما كان طفلاً كان مهتماً بالسفر ورؤية أماكن جديدة. هو الآن ينتقل ويسافر عن طريق الكارافان (المنزل المتنقل) ويجد أن هذه التجربة رائعة.",
+          "german_text": "Eine Person, die als Kind daran interessiert war, zu reisen und neue Orte zu sehen. Jetzt reist er mit dem Wohnmobil und findet dieses Erlebnis großartig.",
+          "keywords": {
+            "ar": ["يسافر بالسيارة العائلية إلى مكان ما"],
+            "de": ["Fahre das Familienauto irgendwohin", "Wohnmobil"]
+          },
+          "questions": [
+            {
+              "ar": "من خاض تجربة رائعة؟",
+              "de": "Wer hat ein totales Erlebnis?",
+              "variations": {
+                "ar": [
+                  "من وجد تجربة السفر بالكارافان رائعة؟",
+                  "التجربة المذهلة كانت عند مين؟",
+                  "من استمتع بالسفر في منزل متنقل؟"
+                ],
+                "de": [
+                  "Für wen war die Reise ein tolles Erlebnis?",
+                  "Wer hat eine fantastische Erfahrung gemacht?",
+                  "Wer fand die Wohnmobil-Reise großartig?"
+                ]
+              }
+            },
+            {
+              "ar": "من كان يسافر في منزل متنقل (كارافان)؟",
+              "de": "Wer war im Wohnmobil unterwegs?",
+              "variations": {
+                "ar": [
+                  "من تنقل بالكارافان؟",
+                  "البيت المتحرك كان وسيلة سفر مين؟",
+                  "من سافر وهو في بيته على عجلات؟"
+                ],
+                "de": [
+                  "Wer reiste mit einem Wohnmobil?",
+                  "Für wen war das Wohnmobil das Transportmittel?",
+                  "Wer war mit dem Familienauto auf Reisen?"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "arabic_text": "فتاة أهدتها صديقتها الهندية رحلة إلى الهند للتعرف على معالم الهند. أعجبتها تصرف عائلة صديقتها تجاهها وكانت دائماً مع السكان المحليين في العطلة.",
+          "german_text": "Ein Mädchen, dem ihre indische Freundin eine Reise nach Indien schenkte, um die Sehenswürdigkeiten Indiens kennenzulernen. Sie mochte das Verhalten der Familie ihrer Freundin ihr gegenüber und war im Urlaub immer mit Einheimischen zusammen.",
+          "keywords": {
+            "ar": ["رحلة إلى الهند", "معالم الهند"],
+            "de": ["Eine Reise nach Indien", "Sehenswürdigkeiten in Indien"]
+          },
+          "questions": [
+            {
+              "ar": "من الذي أهديت لها الرحلة؟",
+              "de": "Wem wurde die Reise geschenkt?",
+              "variations": {
+                "ar": [
+                  "من سافرت إلى الهند بهدية من صديقتها؟",
+                  "الرحلة المجانية كانت لمين؟",
+                  "من أخذت رحلة كهدية من صديقتها الهندية؟"
+                ],
+                "de": [
+                  "Wer bekam die Reise geschenkt?",
+                  "Für wen war die Reise ein Geschenk?",
+                  "Wem wurde eine Indienreise von einer Freundin geschenkt?"
+                ]
+              }
+            },
+            {
+              "ar": "من كان في العطلة دائماً مع السكان المحليين؟",
+              "de": "Wer war im Urlaub immer mit Einheimischen zusammen?",
+              "variations": {
+                "ar": [
+                  "من قضت وقتها مع عائلة صديقتها في الهند؟",
+                  "التعامل مع أهل البلد المحليين كان أسلوب مين في السفر؟",
+                  "من اندمج مع السكان المحليين في عطلتها؟"
+                ],
+                "de": [
+                  "Wer war im Urlaub stets unter Einheimischen?",
+                  "Für wen war der Kontakt mit Einheimischen wichtig?",
+                  "Wer verbrachte die Ferien mit der Familie einer Freundin?"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "arabic_text": "رجل يحب السفر لذلك ربط السفر بعمله. استطاع أن يعمل على متن سفينة وكان مهتماً بوسائل النقل.",
+          "german_text": "Ein Mann, der gerne reist und deshalb Reisen mit seiner Arbeit verbunden hat. Er konnte auf einem Schiff arbeiten und interessierte sich für Transportmittel.",
+          "keywords": {
+            "ar": ["يعمل على متن سفينة"],
+            "de": ["Arbeiten auf einem Schiff", "Transportmittel"]
+          },
+          "questions": [
+            {
+              "ar": "من عنده السفر مرتبط بالعمل؟",
+              "de": "Für wen sind Reise und Arbeit verbunden?",
+              "variations": {
+                "ar": [
+                  "من جعل شغله هو سفره؟",
+                  "اللي بيحب السفر وربطه بشغله مين؟",
+                  "من قدر يجمع بين متعة السفر ومتطلبات العمل؟"
+                ],
+                "de": [
+                  "Wer verbindet Reisen mit seiner Arbeit?",
+                  "Für wen ist Arbeiten gleichzeitig Reisen?",
+                  "Wer hat Beruf und Reiseleidenschaft kombiniert?"
+                ]
+              }
+            },
+            {
+              "ar": "من يهتم بوسائل النقل؟",
+              "de": "Wer interessiert sich für Transportmittel?",
+              "variations": {
+                "ar": [
+                  "وسايط النقل شغلت مين؟",
+                  "من يحب يتعرف على طرق التنقل المختلفة؟",
+                  "الاهتمام بوسائل السفر صفة مين؟"
+                ],
+                "de": [
+                  "Für wen sind Verkehrsmittel interessant?",
+                  "Wer hat ein Faible für Transportmittel?",
+                  "Wen faszinieren die verschiedenen Reisemöglichkeiten?"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": {
+        "ar": "استراحة من العمل / إجازة مهنية",
+        "de": "Auszeit (eine Pause vom Job)"
+      },
+      "persons": [
+        {
+          "id": "A",
+          "arabic_text": "امرأة تهتم بمستقبلها الوظيفي لذلك استشارت متخصصين في تطوير وظيفتها. أشاروا عليها بأخذ كورس لغة إسباني خارج البلاد. عندما تقدمت بطلب إجازة حدثت مشاكل بينها وبين اثنين من زملاء العمل. أخذت الإجازة لأن شركتها نقلت شغلها لمركز آخر.",
+          "german_text": "Eine Frau, die sich um ihre berufliche Zukunft kümmert, konsultierte deshalb Spezialisten für ihre berufliche Entwicklung. Sie rieten ihr, einen Spanischkurs im Ausland zu machen. Als sie Urlaub beantragte, gab es Probleme zwischen ihr und zwei Arbeitskollegen. Sie nahm die Auszeit, weil ihre Firma ihre Arbeit an ein anderes Zentrum verlagert hatte.",
+          "keywords": {
+            "ar": ["كورس إسباني في الخارج", "رحلة إلى أمريكا الجنوبية"],
+            "de": ["Ein Spanischkurs im Ausland", "Reise nach Südamerika"]
+          },
+          "questions": [
+            {
+              "ar": "من استشارت متخصصين لتطوير وظيفتها؟",
+              "de": "Wer ließ sich professionell beraten?",
+              "variations": {
+                "ar": [
+                  "من طلبت المساعدة من خبراء في التطوير المهني؟",
+                  "الاستشارة المهنية كانت لمين؟",
+                  "من لجأت إلى متخصصين لتطوير مسيرتها العملية؟"
+                ],
+                "de": [
+                  "Wer holte sich professionelle Beratung?",
+                  "Für wen war die berufliche Beratung wichtig?",
+                  "Wer ließ sich von Experten bezüglich der Karriere beraten?"
+                ]
+              }
+            },
+            {
+              "ar": "من واجه مشاكل مع زملاء العمل؟",
+              "de": "Wer hat Probleme mit Kollegen?",
+              "variations": {
+                "ar": [
+                  "الخلافات مع الزملاء حدثت عند مين؟",
+                  "من دخل في مشاكل مع اثنين من زملائه في الشغل؟",
+                  "العلاقة المتوترة مع زملاء العمل كانت عند مين؟"
+                ],
+                "de": [
+                  "Wer hatte Schwierigkeiten mit Arbeitskollegen?",
+                  "Bei wem gab es Konflikte mit Kollegen?",
+                  "Wer bekam Probleme mit zwei Kollegen?"
+                ]
+              }
+            },
+            {
+              "ar": "من يضع مستقبلها الوظيفي في المقام الأول؟",
+              "de": "Für wen ist die berufliche Zukunft im Vordergrund?",
+              "variations": {
+                "ar": [
+                  "الاهتمام بالمستقبل الوظيفي أولوية عند مين؟",
+                  "من تهتم بتطوير مسيرتها المهنية قبل كل شيء؟",
+                  "المستقبل الوظيفي أهم شيء عند مين؟"
+                ],
+                "de": [
+                  "Wem ist die berufliche Zukunft besonders wichtig?",
+                  "Für wen steht die Karriere an erster Stelle?",
+                  "Wer denkt zuerst an die berufliche Entwicklung?"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "arabic_text": "بعد العمل لمدة 15 سنة، لم تعد تستمتع بالعمل. حصلت على إجازة لمدة 6 أشهر مع ضمان العودة إلى نفس المنصب أو منصب مماثل. كانت تعمل كمحاسبة وتريد تغيير مهنتها إلى ممرضة. بسبب صعوبات عائلية لم تستطع السفر إلى خارج البلاد لدراسة التمريض.",
+          "german_text": "Nach 15 Jahren Arbeit hatte sie keine Freude mehr an der Arbeit. Sie bekam eine Auszeit von 6 Monaten mit der Garantie, auf dieselbe oder eine gleichwertige Stelle zurückkehren zu können. Sie arbeitete als Buchhalterin und wollte ihren Beruf zur Krankenschwester wechseln. Aufgrund familiärer Schwierigkeiten konnte sie nicht ins Ausland reisen, um Krankenpflege zu studieren.",
+          "keywords": {
+            "ar": ["محاسبة", "ممرضة", "دراسة التمريض"],
+            "de": ["Buchhalterin", "Krankenschwester", "Pflege studieren"]
+          },
+          "questions": [
+            {
+              "ar": "من تفكر في تغيير مهنتها بعد العودة من الإجازة؟",
+              "de": "Wer denkt nach der Rückkehr an einen Berufswechsel?",
+              "variations": {
+                "ar": [
+                  "من تريد أن تصبح ممرضة بدل محاسبة؟",
+                  "تغيير المهنة كان في بال مين؟",
+                  "من تخطط لترك مهنتها القديمة والبدء بمهنة جديدة؟"
+                ],
+                "de": [
+                  "Wer überlegt nach der Auszeit den Beruf zu wechseln?",
+                  "Für wen steht ein Karrierewechsel an?",
+                  "Wer möchte von Buchhalterin zur Krankenschwester werden?"
+                ]
+              }
+            },
+            {
+              "ar": "من واجه صعوبات عائلية؟",
+              "de": "Wer hat familiäre Schwierigkeiten?",
+              "variations": {
+                "ar": [
+                  "الظروف العائلية حالت دون سفر مين؟",
+                  "من لم تستطع السفر للخارج بسبب مشاكل في العائلة؟",
+                  "العائلة كانت عائق لمين؟"
+                ],
+                "de": [
+                  "Wer hatte familiäre Probleme?",
+                  "Bei wem verhinderten familiäre Schwierigkeiten die Reise?",
+                  "Wer konnte wegen der Familie nicht ins Ausland?"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "arabic_text": "شخص يعمل كموظف IT ووظيفة إدارية أخرى في نفس الشركة. عندما يأخذ إجازات يعمل فيها من حين لآخر، لذلك يتعرف على جوانب جديدة في عمله. يعمل منذ 4 سنوات كمستشار IT. العائلة والعمل كلاهما مهم بالنسبة له.",
+          "german_text": "Eine Person, die als IT-Angestellter und in einer weiteren administrativen Funktion in derselben Firma arbeitet. Wenn er Auszeit nimmt, arbeitet er gelegentlich und lernt dadurch neue Seiten seiner Arbeit kennen. Er arbeitet seit 4 Jahren als IT-Berater. Familie und Arbeit sind ihm beide wichtig.",
+          "keywords": {
+            "ar": ["يعمل كمستشار IT لمدة 4 سنوات", "العائلة والعمل مهمان"],
+            "de": ["Arbeitet 4 Jahre als IT-Berater", "Familie und Arbeit sind beide wichtig"]
+          },
+          "questions": [
+            {
+              "ar": "من كان يعمل بين الحين والآخر أثناء الإجازة؟",
+              "de": "Wer jobte ab und zu während der Auszeit?",
+              "variations": {
+                "ar": [
+                  "من لم ينقطع تماماً عن العمل في إجازته؟",
+                  "مين كان يشتغل بشكل متقطع وهو في الأجازة؟",
+                  "من يستغل إجازته للتعرف على جوانب جديدة في شغله؟"
+                ],
+                "de": [
+                  "Wer arbeitete gelegentlich während der Auszeit?",
+                  "Für wen war die Auszeit nicht komplett arbeitsfrei?",
+                  "Wer nutzte die Pause für gelegentliche Arbeit?"
+                ]
+              }
+            },
+            {
+              "ar": "من تعلم جوانب جديدة من نفسه؟",
+              "de": "Wer lernte neue Seiten von sich kennen?",
+              "variations": {
+                "ar": [
+                  "من اكتشف قدرات جديدة عنده أثناء الإجازة؟",
+                  "التعرف على الذات كان لمين؟",
+                  "من توسعت مداركه من خلال العمل المتقطع في الأجازة؟"
+                ],
+                "de": [
+                  "Wer entdeckte neue Seiten an sich selbst?",
+                  "Für wen war die Auszeit eine Selbstfindung?",
+                  "Wer lernte sich durch die Pause besser kennen?"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "arabic_text": "قبل سبع سنوات حصل على إجازة لمدة سنة. كانت الشركة التي يعمل بها ضد ذلك. كافح حتى حصل على الإجازة. هو مدير وعمله دائماً يعترض على إجازاته، ورغم ذلك يخطط لإجازات أخرى. سافر عبر جنوب شرق آسيا، عمل تطوعياً في مشروع تنموي، وكتب كتاباً عن تجربته.",
+          "german_text": "Vor sieben Jahren bekam er eine einjährige Auszeit. Die Firma, in der er arbeitete, war dagegen. Er kämpfte, bis er die Auszeit bekam. Er ist Manager und sein Chef ist immer gegen seine Auszeiten, trotzdem plant er weitere Auszeiten. Er reiste durch Südostasien, arbeitete ehrenamtlich in einem Entwicklungsprojekt und schrieb ein Buch über seine Erfahrungen.",
+          "keywords": {
+            "ar": ["سافر عبر جنوب شرق آسيا", "عمل تطوعي", "كتب كتاباً", "إجازة لمدة سنة"],
+            "de": ["reiste durch Südostasien", "arbeitete ehrenamtlich", "Buch über Erfahrungen", "Ein Jahr Urlaub bekommen"]
+          },
+          "questions": [
+            {
+              "ar": "من كان صاحب العمل ضده أثناء طلب الإجازة؟",
+              "de": "Wessen Arbeitgeber stellte sich gegen seine Auszeit?",
+              "variations": {
+                "ar": [
+                  "الشركة كانت رافضة إجازة مين؟",
+                  "من كافح عشان ياخد إجازة لأن مديره كان ضدها؟",
+                  "صاحب العمل عارض إجازة مين؟"
+                ],
+                "de": [
+                  "Bei wem war der Arbeitgeber gegen die Auszeit?",
+                  "Wessen Chef weigerte sich, die Auszeit zu genehmigen?",
+                  "Wer musste für seine Auszeit kämpfen?"
+                ]
+              }
+            },
+            {
+              "ar": "من يخطط لإجازة أخرى على الرغم من اعتراض مديره؟",
+              "de": "Wer plant eine weitere Auszeit?",
+              "variations": {
+                "ar": [
+                  "من عنده نية ياخد إجازة تانية رغم معارضة مديره؟",
+                  "التخطيط لإجازة جديدة رغم الصعوبات كان عند مين؟",
+                  "من لا ييأس من معارضة مديره ويخطط لإجازات جديدة؟"
+                ],
+                "de": [
+                  "Wer plant trotz Widerständen eine weitere Auszeit?",
+                  "Wer denkt schon über den nächsten längeren Urlaub nach?",
+                  "Für wen ist die nächste Auszeit trotz Problemen geplant?"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

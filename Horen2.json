@@ -1,0 +1,754 @@
+[
+  {
+    "id": 1,
+    "question": "Was sagt die Frau über die Wahrnehmung ihres Berufs durch andere?",
+    "translation": "ماذا تقول المرأة عن نظرة الآخرين لمهنتها؟",
+    "correct_option_index": 0,
+    "options": [
+      "Die Leute sehen nur die Vorteile, nicht die Schwierigkeiten.",
+      "Die Leute kennen alle Nachteile des Berufs.",
+      "Die Leute denken, dass der Beruf langweilig ist."
+    ],
+    "translation_options": [
+      "يرى الناس فقط الإيجابيات وليس الصعوبات.",
+      "يعرف الناس كل عيوب المهنة.",
+      "يعتقد الناس أن المهنة مملة."
+    ]
+  },
+  {
+    "id": 2,
+    "question": "Wie beschreibt die Frau ihren Beruf?",
+    "translation": "كيف تصف المرأة مهنتها؟",
+    "correct_option_index": 0,
+    "options": [
+      "Es ist harte Arbeit.",
+      "Es ist sehr einfach.",
+      "Es macht keinen Spaß."
+    ],
+    "translation_options": [
+      "إنه عمل شاق.",
+      "إنه سهل جداً.",
+      "إنه ليس ممتعاً."
+    ]
+  },
+  {
+    "id": 3,
+    "question": "Welche Region hat die Frau am meisten beeindruckt?",
+    "translation": "أي منطقة أعجبت المرأة أكثر شيء؟",
+    "correct_option_index": 0,
+    "options": [
+      "Die Berge in Südafrika.",
+      "Die Wüsten in Ägypten.",
+      "Die Inseln in Griechenland."
+    ],
+    "translation_options": [
+      "الجبال في جنوب أفريقيا.",
+      "الصحاري في مصر.",
+      "الجزر في اليونان."
+    ]
+  },
+  {
+    "id": 4,
+    "question": "Was denkt die Frau über die Zukunft ihres Berufs?",
+    "translation": "ماذا تعتقد المرأة عن مستقبل مهنتها؟",
+    "correct_option_index": 0,
+    "options": [
+      "Sie wird vielleicht selbstständig arbeiten.",
+      "Sie wird den Beruf auf jeden Fall aufgeben.",
+      "Sie wird in eine andere Branche wechseln."
+    ],
+    "translation_options": [
+      "ربما ستعمل بشكل مستقل.",
+      "ستتخلى عن المهنة بالتأكيد.",
+      "ستنتقل إلى مجال آخر."
+    ]
+  },
+  {
+    "id": 5,
+    "question": "Wann schreibt die Frau ihre Reiseberichte?",
+    "translation": "متى تكتب المرأة تقارير سفرها؟",
+    "correct_option_index": 0,
+    "options": [
+      "Während und nach der Reise, wenn sie alle Daten gesammelt hat.",
+      "Nur vor der Reise.",
+      "Sie schreibt nie, sie macht nur Videos."
+    ],
+    "translation_options": [
+      "أثناء وبعد الرحلة عندما تجمع كل البيانات.",
+      "فقط قبل الرحلة.",
+      "لا تكتب أبداً، فقط تصور فيديوهات."
+    ]
+  },
+  {
+    "id": 6,
+    "question": "Was ist das Schöne an der Arbeit der Frau?",
+    "translation": "ما هو الشيء الجميل في عمل المرأة؟",
+    "correct_option_index": 0,
+    "options": [
+      "Sie lernt neue Menschen kennen.",
+      "Sie kann viel Geld verdienen.",
+      "Sie muss nicht früh aufstehen."
+    ],
+    "translation_options": [
+      "تتعرف على أشخاص جدد.",
+      "يمكنها كسب الكثير من المال.",
+      "ليس عليها الاستيقاظ مبكراً."
+    ]
+  },
+  {
+    "id": 7,
+    "question": "Was sagt die Frau über das Überfordern bei der Arbeit?",
+    "translation": "ماذا تقول المرأة عن إرهاق النفس في العمل؟",
+    "correct_option_index": 0,
+    "options": [
+      "Man soll sich bei der Arbeit nicht überfordern.",
+      "Man soll sich bei der Arbeit immer überfordern.",
+      "Überforderung ist gut für die Gesundheit."
+    ],
+    "translation_options": [
+      "لا يجب على الإنسان أن يرهق نفسه في العمل.",
+      "يجب على الإنسان دائماً أن يرهق نفسه في العمل.",
+      "الإرهاق مفيد للصحة."
+    ]
+  },
+  {
+    "id": 8,
+    "question": "Was sagt die Frau über Spaß bei der Arbeit?",
+    "translation": "ماذا تقول المرأة عن المتعة في العمل؟",
+    "correct_option_index": 0,
+    "options": [
+      "Man soll Spaß bei der Arbeit haben.",
+      "Spaß ist bei der Arbeit nicht wichtig.",
+      "Arbeit darf keinen Spaß machen."
+    ],
+    "translation_options": [
+      "يجب على الإنسان أن يستمتع في العمل.",
+      "المتعة ليست مهمة في العمل.",
+      "العمل لا يجب أن يكون ممتعاً."
+    ]
+  },
+  {
+    "id": 9,
+    "question": "Was ist wichtig bei der Verfolgung von Zielen?",
+    "translation": "ما هو المهم عند متابعة الأهداف؟",
+    "correct_option_index": 0,
+    "options": [
+      "Man soll Spaß dabei haben.",
+      "Man soll sich quälen.",
+      "Man soll nur an das Ergebnis denken."
+    ],
+    "translation_options": [
+      "يجب على الإنسان أن يستمتع أثناء ذلك.",
+      "يجب على الإنسان أن يعذب نفسه.",
+      "يجب على الإنسان أن يفكر فقط في النتيجة."
+    ]
+  },
+  {
+    "id": 10,
+    "question": "Wie soll man mit Zielen umgehen?",
+    "translation": "كيف يجب على الإنسان التعامل مع الأهداف؟",
+    "correct_option_index": 0,
+    "options": [
+      "Man soll sie mit Freude verfolgen.",
+      "Man soll sie unter Druck verfolgen.",
+      "Man soll sie ignorieren."
+    ],
+    "translation_options": [
+      "يجب على الإنسان متابعتها بفرح.",
+      "يجب على الإنسان متابعتها تحت الضغط.",
+      "يجب على الإنسان تجاهلها."
+    ]
+  },
+  {
+    "id": 11,
+    "question": "Wann soll man aufhören, ein Ziel zu verfolgen?",
+    "translation": "متى يجب على الإنسان أن يتوقف عن متابعة هدف ما؟",
+    "correct_option_index": 0,
+    "options": [
+      "Wenn man das Interesse daran verliert.",
+      "Wenn man das Ziel erreicht hat.",
+      "Wenn andere Leute es sagen."
+    ],
+    "translation_options": [
+      "عندما يفقد الاهتمام به.",
+      "عندما يحقق الهدف.",
+      "عندما يقول له الآخرون ذلك."
+    ]
+  },
+  {
+    "id": 12,
+    "question": "Was ist die Hauptaussage der Frau über Arbeit und Ziele?",
+    "translation": "ما هي الفكرة الرئيسية للمرأة عن العمل والأهداف؟",
+    "correct_option_index": 0,
+    "options": [
+      "Man soll sich nicht überfordern und Spaß haben.",
+      "Man soll immer hart arbeiten, egal wie es einem geht.",
+      "Ziele sind nicht wichtig im Leben."
+    ],
+    "translation_options": [
+      "لا يجب على الإنسان أن يرهق نفسه ويجب أن يستمتع.",
+      "يجب على الإنسان أن يعمل بجد دائماً بغض النظر عن حالته.",
+      "الأهداف ليست مهمة في الحياة."
+    ]
+  },
+  {
+    "id": 13,
+    "question": "Was ist das Problem bei großen Elektrogeräten?",
+    "translation": "ما هي المشكلة في الأجهزة الكهربائية الكبيرة؟",
+    "correct_option_index": 0,
+    "options": [
+      "Die Größe der Kartons für die Entsorgung.",
+      "Die Geräte sind zu teuer.",
+      "Die Geräte sind nicht langlebig."
+    ],
+    "translation_options": [
+      "حجم الصناديق للتخلص من الأجهزة الكهربائية الكبيرة.",
+      "الأجهزة غالية الثمن.",
+      "الأجهزة غير دائمة."
+    ]
+  },
+  {
+    "id": 14,
+    "question": "Was verursacht Umweltschäden?",
+    "translation": "ما الذي يسبب ضرراً للبيئة؟",
+    "correct_option_index": 0,
+    "options": [
+      "Der Verkehrsablauf verursacht Umweltschäden.",
+      "Die Industrie verursacht keine Schäden.",
+      "Nur die Landwirtschaft schadet der Umwelt."
+    ],
+    "translation_options": [
+      "تدفق حركة المرور يسبب ضرراً بيئياً.",
+      "الصناعة لا تسبب أضراراً.",
+      "الزراعة فقط تضر بالبيئة."
+    ]
+  },
+  {
+    "id": 15,
+    "question": "Was sind festgelegte lokale Läden?",
+    "translation": "ما هي المتاجر المحلية الثابتة؟",
+    "correct_option_index": 0,
+    "options": [
+      "Lokale Geschäfte, die festgelegt sind.",
+      "Geschäfte, die nur online sind.",
+      "Geschäfte, die jeden Tag wechseln."
+    ],
+    "translation_options": [
+      "متاجر محلية ثابتة.",
+      "متاجر فقط على الإنترنت.",
+      "متاجر تتغير يومياً."
+    ]
+  },
+  {
+    "id": 16,
+    "question": "Ist die Rückgabe von Elektrogeräten kostenlos?",
+    "translation": "هل استرجاع الأجهزة الكهربائية مجاني؟",
+    "correct_option_index": 0,
+    "options": [
+      "Nein, die Rückgabe ist kostenpflichtig.",
+      "Ja, die Rückgabe ist immer kostenlos.",
+      "Die Rückgabe ist verboten."
+    ],
+    "translation_options": [
+      "لا، الاسترجاع مدفوع.",
+      "نعم، الاسترجاع دائماً مجاني.",
+      "الاسترجاع ممنوع."
+    ]
+  },
+  {
+    "id": 17,
+    "question": "Was ist bei Elektrogeräten wichtig?",
+    "translation": "ما هو المهم في الأجهزة الكهربائية؟",
+    "correct_option_index": 0,
+    "options": [
+      "Die angemessene Größe.",
+      "Nur die Farbe.",
+      "Nur der Preis."
+    ],
+    "translation_options": [
+      "الحجم المناسب.",
+      "اللون فقط.",
+      "السعر فقط."
+    ]
+  },
+  {
+    "id": 18,
+    "question": "Was kann man mit Elektrogeräten machen?",
+    "translation": "ماذا يمكن فعل مع الأجهزة الكهربائية؟",
+    "correct_option_index": 0,
+    "options": [
+      "Man kann sie recyceln und etwas Kreatives daraus machen.",
+      "Man muss sie wegwerfen.",
+      "Man kann sie nicht wiederverwenden."
+    ],
+    "translation_options": [
+      "يمكن إعادة تدويرها وإنشاء شيء إبداعي منها.",
+      "يجب رميها.",
+      "لا يمكن إعادة استخدامها."
+    ]
+  },
+  {
+    "id": 19,
+    "question": "Was ist das Schwierigste für Straßenmusiker?",
+    "translation": "ما هو أكثر شيء صعب لموسيقيي الشارع؟",
+    "correct_option_index": 0,
+    "options": [
+      "Eine Erlaubnis zu bekommen.",
+      "Instrumente zu kaufen.",
+      "Lieder zu schreiben."
+    ],
+    "translation_options": [
+      "الحصول على ترخيص.",
+      "شراء الآلات الموسيقية.",
+      "كتابة الأغاني."
+    ]
+  },
+  {
+    "id": 20,
+    "question": "Wofür interessiert sich der Straßenmusiker?",
+    "translation": "بماذا يهتم موسيقي الشارع؟",
+    "correct_option_index": 0,
+    "options": [
+      "Für Lernstoffe und Bildung.",
+      "Nur für Geld.",
+      "Nur für Ruhm."
+    ],
+    "translation_options": [
+      "بالمواد التعليمية والتعليم.",
+      "بالمال فقط.",
+      "بالشهرة فقط."
+    ]
+  },
+  {
+    "id": 21,
+    "question": "Warum schenken die Leute dem Straßenmusiker Aufmerksamkeit?",
+    "translation": "لماذا يولي الناس اهتماماً لموسيقي الشارع؟",
+    "correct_option_index": 0,
+    "options": [
+      "Weil die Leute zu dieser Zeit Aufmerksamkeit schenken.",
+      "Weil er laut spielt.",
+      "Weil er berühmt ist."
+    ],
+    "translation_options": [
+      "لأن الناس يهتمون في ذلك الوقت.",
+      "لأنه يعزف بصوت عالٍ.",
+      "لأنه مشهور."
+    ]
+  },
+  {
+    "id": 22,
+    "question": "Was ist der Plan des Straßenmusikers für die Zukunft?",
+    "translation": "ما هي خطة موسيقي الشارع للمستقبل؟",
+    "correct_option_index": 0,
+    "options": [
+      "Eine CD mit anderen Musikern zu veröffentlichen.",
+      "Alleine zu bleiben.",
+      "Mit dem Musizieren aufzuhören."
+    ],
+    "translation_options": [
+      "إصدار قرص مع موسيقيين آخرين.",
+      "البقاء بمفرده.",
+      "التوقف عن العزف."
+    ]
+  },
+  {
+    "id": 23,
+    "question": "Warum hat der Straßenmusiker seinen Stil geändert?",
+    "translation": "لماذا غير موسيقي الشارع أسلوبه؟",
+    "correct_option_index": 0,
+    "options": [
+      "Weil sich der Volksmusikmarkt verändert hat.",
+      "Weil er keinen Erfolg hatte.",
+      "Weil er keine Lust mehr hatte."
+    ],
+    "translation_options": [
+      "لأن سوق الموسيقى الشعبية تغير.",
+      "لأنه لم ينجح.",
+      "لأنه لم يعد لديه رغبة."
+    ]
+  },
+  {
+    "id": 24,
+    "question": "Was ist wichtiger für den Straßenmusiker: Geld oder Menschen?",
+    "translation": "ما هو الأهم لموسيقي الشارع: المال أم الناس؟",
+    "correct_option_index": 0,
+    "options": [
+      "Beide sind wichtig.",
+      "Nur Geld ist wichtig.",
+      "Nur Menschen sind wichtig."
+    ],
+    "translation_options": [
+      "كلاهما مهم.",
+      "المال فقط مهم.",
+      "الناس فقط مهمون."
+    ]
+  },
+  {
+    "id": 25,
+    "question": "Woher kommt die Widerstandskraft?",
+    "translation": "من أين تأتي القدرة على التحمل؟",
+    "correct_option_index": 0,
+    "options": [
+      "Aus der Kindheit.",
+      "Aus dem Beruf.",
+      "Aus dem Studium."
+    ],
+    "translation_options": [
+      "من الطفولة.",
+      "من المهنة.",
+      "من الدراسة."
+    ]
+  },
+  {
+    "id": 26,
+    "question": "Was ist wichtig für die Widerstandskraft?",
+    "translation": "ما هو المهم للقدرة على التحمل؟",
+    "correct_option_index": 0,
+    "options": [
+      "An die eigenen Fähigkeiten zu glauben.",
+      "Viel Geld zu haben.",
+      "Berühmt zu sein."
+    ],
+    "translation_options": [
+      "الإيمان بالقدرات الذاتية.",
+      "امتلاك الكثير من المال.",
+      "أن تكون مشهوراً."
+    ]
+  },
+  {
+    "id": 27,
+    "question": "Was kann man bei Widerstandskraft tun?",
+    "translation": "ماذا يمكن فعل مع القدرة على التحمل؟",
+    "correct_option_index": 0,
+    "options": [
+      "Sich Rat zu holen.",
+      "Alles alleine zu machen.",
+      "Aufzugeben."
+    ],
+    "translation_options": [
+      "طلب المشورة.",
+      "فعل كل شيء بمفرده.",
+      "الاستسلام."
+    ]
+  },
+  {
+    "id": 28,
+    "question": "Woran kann man bei Widerstandskraft denken?",
+    "translation": "بماذا يمكن التفكير في القدرة على التحمل؟",
+    "correct_option_index": 0,
+    "options": [
+      "An frühere Gedanken zu erinnern.",
+      "Nur an die Zukunft zu denken.",
+      "An nichts zu denken."
+    ],
+    "translation_options": [
+      "تذكر الأفكار السابقة.",
+      "التفكير فقط في المستقبل.",
+      "عدم التفكير في أي شيء."
+    ]
+  },
+  {
+    "id": 29,
+    "question": "Was kann eine falsche Entscheidung verursachen?",
+    "translation": "ماذا يمكن أن يسبب قرار خاطئ؟",
+    "correct_option_index": 0,
+    "options": [
+      "Krankheiten zu ertragen.",
+      "Erfolg zu haben.",
+      "Glücklich zu sein."
+    ],
+    "translation_options": [
+      "تحمل الأمراض.",
+      "تحقيق النجاح.",
+      "أن تكون سعيداً."
+    ]
+  },
+  {
+    "id": 30,
+    "question": "Warum hat der Mann keine klassische Musik studiert?",
+    "translation": "لماذا لم يدرس الرجل الموسيقى الكلاسيكية؟",
+    "correct_option_index": 0,
+    "options": [
+      "Privatschulen waren zu teuer.",
+      "Er hatte kein Interesse.",
+      "Er war zu jung."
+    ],
+    "translation_options": [
+      "المدارس الخاصة كانت غالية جداً.",
+      "لم يكن لديه اهتمام.",
+      "كان صغيراً جداً."
+    ]
+  },
+  {
+    "id": 31,
+    "question": "Warum spielt der Musiker in verschiedenen Gruppen?",
+    "translation": "لماذا يعزف الموسيقي في مجموعات مختلفة؟",
+    "correct_option_index": 0,
+    "options": [
+      "In jeder Gruppe spielt er eine andere Rolle.",
+      "Er kann nur in einer Gruppe spielen.",
+      "Er mag keine Gruppen."
+    ],
+    "translation_options": [
+      "في كل مجموعة يعزف دوراً مختلفاً.",
+      "يمكنه العزف في مجموعة واحدة فقط.",
+      "لا يحب المجموعات."
+    ]
+  },
+  {
+    "id": 32,
+    "question": "Was liebt der Musiker am meisten an der Musik?",
+    "translation": "ماذا يحب الموسيقي أكثر شيء في الموسيقى؟",
+    "correct_option_index": 0,
+    "options": [
+      "Das Schreiben von Musikstücken.",
+      "Nur das Spielen.",
+      "Nur das Zuhören."
+    ],
+    "translation_options": [
+      "كتابة المقطوعات الموسيقية.",
+      "العزف فقط.",
+      "الاستماع فقط."
+    ]
+  },
+  {
+    "id": 33,
+    "question": "Was braucht man, um Musik zu machen?",
+    "translation": "ما الذي يحتاجه الإنسان لصنع الموسيقى؟",
+    "correct_option_index": 0,
+    "options": [
+      "Glück.",
+      "Nur Talent.",
+      "Nur Geld."
+    ],
+    "translation_options": [
+      "الحظ.",
+      "الموهبة فقط.",
+      "المال فقط."
+    ]
+  },
+  {
+    "id": 34,
+    "question": "Was ist der Nachteil dieser Musikart für ihn?",
+    "translation": "ما هو عيب هذا النوع من الموسيقى بالنسبة له؟",
+    "correct_option_index": 0,
+    "options": [
+      "Die Leute bezahlen nicht genug.",
+      "Die Leute hören nicht zu.",
+      "Die Leute mögen es nicht."
+    ],
+    "translation_options": [
+      "الناس لا يدفعون بما يكفي.",
+      "الناس لا يستمعون.",
+      "الناس لا يحبونها."
+    ]
+  },
+  {
+    "id": 35,
+    "question": "Was war die Schwierigkeit beim ersten Musikunterricht?",
+    "translation": "ما هي الصعوبة التي واجهها في أول درس موسيقى؟",
+    "correct_option_index": 0,
+    "options": [
+      "Er konnte noch keine Buchstaben lesen.",
+      "Er hatte kein Instrument.",
+      "Er hatte keinen Lehrer."
+    ],
+    "translation_options": [
+      "لم يكن يستطيع قراءة الحروف بعد.",
+      "لم يكن لديه آلة موسيقية.",
+      "لم يكن لديه معلم."
+    ]
+  },
+  {
+    "id": 36,
+    "question": "Was ist der Vorteil von Erklärfilmen?",
+    "translation": "ما هي ميزة أفلام الشرح؟",
+    "correct_option_index": 0,
+    "options": [
+      "Man versteht leichter.",
+      "Sie sind langweilig.",
+      "Sie sind zu lang."
+    ],
+    "translation_options": [
+      "يفهم الإنسان بسهولة أكبر.",
+      "إنها مملة.",
+      "إنها طويلة جداً."
+    ]
+  },
+  {
+    "id": 37,
+    "question": "Was muss man bei Erklärfilmen tun?",
+    "translation": "ماذا يجب على الإنسان فعله مع أفلام الشرح؟",
+    "correct_option_index": 0,
+    "options": [
+      "Man muss viel lesen.",
+      "Man muss nichts tun.",
+      "Man muss nur zuschauen."
+    ],
+    "translation_options": [
+      "يجب قراءة الكثير.",
+      "لا يجب فعل أي شيء.",
+      "يجب المشاهدة فقط."
+    ]
+  },
+  {
+    "id": 38,
+    "question": "Wie ist der Mann zu diesem Job gekommen?",
+    "translation": "كيف حصل الرجل على هذه الوظيفة؟",
+    "correct_option_index": 0,
+    "options": [
+      "Zufällig durch Freunde, die ihn empfohlen haben.",
+      "Durch eine Bewerbung.",
+      "Durch Zufall im Internet."
+    ],
+    "translation_options": [
+      "بالصدفة عن طريق أصدقاء رشحوه.",
+      "عن طريق تقديم طلب وظيفة.",
+      "بالصدفة عبر الإنترنت."
+    ]
+  },
+  {
+    "id": 39,
+    "question": "Wo arbeitet der Mann?",
+    "translation": "أين يعمل الرجل؟",
+    "correct_option_index": 0,
+    "options": [
+      "Bei einer privaten Firma.",
+      "Bei einer staatlichen Firma.",
+      "Selbstständig."
+    ],
+    "translation_options": [
+      "في شركة خاصة.",
+      "في شركة حكومية.",
+      "بشكل مستقل."
+    ]
+  },
+  {
+    "id": 40,
+    "question": "Was ist wichtig bei Erklärfilmen?",
+    "translation": "ما هو المهم في أفلام الشرح؟",
+    "correct_option_index": 0,
+    "options": [
+      "Alle Sinne ansprechen.",
+      "Nur das Gehör ansprechen.",
+      "Nur das Sehen ansprechen."
+    ],
+    "translation_options": [
+      "مخاطبة جميع الحواس.",
+      "مخاطبة السمع فقط.",
+      "مخاطبة البصر فقط."
+    ]
+  },
+  {
+    "id": 41,
+    "question": "Was ist der Nachteil dieser Arbeit?",
+    "translation": "ما هو عيب هذا العمل؟",
+    "correct_option_index": 0,
+    "options": [
+      "Wenige Freizeit.",
+      "Viel Freizeit.",
+      "Zu hohes Gehalt."
+    ],
+    "translation_options": [
+      "وقت فراغ قليل.",
+      "وقت فراغ كثير.",
+      "راتب مرتفع جداً."
+    ]
+  },
+  {
+    "id": 42,
+    "question": "Warum gehen die Leute in die Bibliothek?",
+    "translation": "لماذا يذهب الناس إلى المكتبة؟",
+    "correct_option_index": 0,
+    "options": [
+      "Für eine bessere und ruhige Lernatmosphäre.",
+      "Um Zeit zu vertreiben.",
+      "Um Freunde zu treffen."
+    ],
+    "translation_options": [
+      "لجو تعليمي أفضل وأكثر هدوءاً.",
+      "لقضاء الوقت.",
+      "لمقابلة الأصدقاء."
+    ]
+  },
+  {
+    "id": 43,
+    "question": "Wie ist die Beliebtheit von Bibliotheken?",
+    "translation": "كيف هي شعبية المكتبات؟",
+    "correct_option_index": 0,
+    "options": [
+      "Sie sind beliebt.",
+      "Sie sind unbeliebt.",
+      "Sie sind unbekannt."
+    ],
+    "translation_options": [
+      "إنها مشهورة/محبوبة.",
+      "إنها غير مشهورة.",
+      "إنها غير معروفة."
+    ]
+  },
+  {
+    "id": 44,
+    "question": "Wie oft gehen die Leute in die Bibliothek?",
+    "translation": "كم مرة يذهب الناس إلى المكتبة؟",
+    "correct_option_index": 0,
+    "options": [
+      "Selten.",
+      "Jeden Tag.",
+      "Nie."
+    ],
+    "translation_options": [
+      "نادراً.",
+      "كل يوم.",
+      "أبداً."
+    ]
+  },
+  {
+    "id": 45,
+    "question": "Was ist das Problem bei digitalen Büchern?",
+    "translation": "ما هي المشكلة في الكتب الرقمية؟",
+    "correct_option_index": 0,
+    "options": [
+      "Das Kopierecht ist kompliziert.",
+      "Sie sind zu teuer.",
+      "Sie sind nicht verfügbar."
+    ],
+    "translation_options": [
+      "حقوق النسخ معقدة.",
+      "إنها غالية جداً.",
+      "إنها غير متوفرة."
+    ]
+  },
+  {
+    "id": 46,
+    "question": "Was bieten Bibliotheken noch an?",
+    "translation": "ماذا تقدم المكتبات أيضاً؟",
+    "correct_option_index": 0,
+    "options": [
+      "Internetangebote.",
+      "Nur Bücher.",
+      "Nur Zeitschriften."
+    ],
+    "translation_options": [
+      "عروض الإنترنت.",
+      "الكتب فقط.",
+      "المجلات فقط."
+    ]
+  },
+  {
+    "id": 47,
+    "question": "Was ist die Zukunft der Bibliotheken?",
+    "translation": "ما هو مستقبل المكتبات؟",
+    "correct_option_index": 0,
+    "options": [
+      "Sie werden sich zu digitalen Bibliotheken entwickeln.",
+      "Sie werden verschwinden.",
+      "Sie bleiben wie sie sind."
+    ],
+    "translation_options": [
+      "سوف تتحول لمكتبات رقمية.",
+      "سوف تختفي.",
+      "ستبقى كما هي."
+    ]
+  }
+]

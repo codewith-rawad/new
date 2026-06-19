@@ -1,0 +1,241 @@
+
+[
+  {
+    "id": 2,
+    "title": {
+      "ar": "النظام الأساسي للنادي",
+      "de": "Vereinssatzung"
+    },
+    "story": {
+      "ar": "هدف الجمعية هو تعويض النشاط وحماية البيانات الشخصية.",
+      "de": "Ziel des Vereins ist Entschädigung für Vereinstätigkeit und Schutz persönlicher Daten."
+    },
+    "words_in_order": [
+      {
+        "position": 1,
+        "german": "Zeilsetzung des Vereins",
+        "arabic": "هدف الجمعية",
+        "context_ar": "هدف الجمعية",
+        "context_de": "Zeilsetzung des Vereins"
+      },
+      {
+        "position": 2,
+        "german": "Entschädigung für Vereinstätigkeit",
+        "arabic": "تعويض النشاط",
+        "context_ar": "تعويض النشاط",
+        "context_de": "Entschädigung für Vereinstätigkeit"
+      },
+      {
+        "position": 3,
+        "german": "Schutz persönlicher Daten",
+        "arabic": "حماية البيانات الشخصية",
+        "context_ar": "حماية البيانات الشخصية",
+        "context_de": "Schutz persönlicher Daten"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "title": {
+      "ar": "لائحة استخدام المكتبة",
+      "de": "Nutzungs- und Entgeltordnung"
+    },
+    "story": {
+      "ar": "مسؤولية حامل البطاقة، مدة الاستعارة، وطريقة التعامل مع الميديا.",
+      "de": "Haftung des Ausweisinhabers, Dauer der Ausleihe, Umgang mit Medien."
+    },
+    "words_in_order": [
+      {
+        "position": 1,
+        "german": "Haftung des Ausweisinhabers",
+        "arabic": "مسؤولية حامل البطاقة",
+        "context_ar": "مسؤولية حامل البطاقة",
+        "context_de": "Haftung des Ausweisinhabers"
+      },
+      {
+        "position": 2,
+        "german": "Dauer der Ausleihe",
+        "arabic": "مدة الاستعارة",
+        "context_ar": "مدة الاستعارة",
+        "context_de": "Dauer der Ausleihe"
+      },
+      {
+        "position": 3,
+        "german": "Umgang mit Medien",
+        "arabic": "طريقة التعامل مع الميديا",
+        "context_ar": "طريقة التعامل مع الميديا",
+        "context_de": "Umgang mit Medien"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "title": {
+      "ar": "منظم الرحلات",
+      "de": "Reiseveranstalter"
+    },
+    "story": {
+      "ar": "تغيير السعر، حق الإنهاء الخاص، وحقوق العميل.",
+      "de": "Preisänderung, Sonderkündigungsrecht, Rechte des Kunden."
+    },
+    "words_in_order": [
+      {
+        "position": 1,
+        "german": "Preisänderung",
+        "arabic": "تغيير السعر",
+        "context_ar": "تغيير السعر",
+        "context_de": "Preisänderung"
+      },
+      {
+        "position": 2,
+        "german": "Sonderkündigungsrecht",
+        "arabic": "حق الإنهاء الخاص",
+        "context_ar": "حق الإنهاء الخاص",
+        "context_de": "Sonderkündigungsrecht"
+      },
+      {
+        "position": 3,
+        "german": "Rechte des Kunden",
+        "arabic": "حقوق العميل",
+        "context_ar": "حقوق العميل",
+        "context_de": "Rechte des Kunden"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "title": {
+      "ar": "الحساب البنكي أو العقد الجوال",
+      "de": "Bankkonto oder mobiler Vertrag"
+    },
+    "story": {
+      "ar": "مدة العقد، طريقة الدفع، والشروط العامة.",
+      "de": "Vertragslaufzeit, Zahlungsweise, Allgemeine Bedingungen."
+    },
+    "words_in_order": [
+      {
+        "position": 1,
+        "german": "Vertragslaufzeit",
+        "arabic": "مدة العقد",
+        "context_ar": "مدة العقد",
+        "context_de": "Vertragslaufzeit"
+      },
+      {
+        "position": 2,
+        "german": "Zahlungsweise",
+        "arabic": "طريقة الدفع",
+        "context_ar": "طريقة الدفع",
+        "context_de": "Zahlungsweise"
+      },
+      {
+        "position": 3,
+        "german": "Allgemeine Bedingungen",
+        "arabic": "الشروط العامة",
+        "context_ar": "الشروط العامة",
+        "context_de": "Allgemeine Bedingungen"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "title": {
+      "ar": "نظام الفندق",
+      "de": "Hotelordnung"
+    },
+    "story": {
+      "ar": "الغرف المشتركة، السلوك في الغرفة، والمغادرة.",
+      "de": "Gemeinschaftsräume, Verhalten im Zimmer, Abreisen."
+    },
+    "words_in_order": [
+      {
+        "position": 1,
+        "german": "Gemeinschaftsräume",
+        "arabic": "الغرف المشتركة",
+        "context_ar": "الغرف المشتركة",
+        "context_de": "Gemeinschaftsräume"
+      },
+      {
+        "position": 2,
+        "german": "Verhalten im Zimmer",
+        "arabic": "السلوك في الغرفة",
+        "context_ar": "السلوك في الغرفة",
+        "context_de": "Verhalten im Zimmer"
+      },
+      {
+        "position": 3,
+        "german": "Abreisen",
+        "arabic": "المغادرة",
+        "context_ar": "المغادرة",
+        "context_de": "Abreisen"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "title": {
+      "ar": "الصالة الرياضية",
+      "de": "Sporthalle"
+    },
+    "story": {
+      "ar": "حق الاستخدام، الاستخدام المشترك، وقواعد اللباس والنظافة.",
+      "de": "Nutzungsberechtigung, Gemeinsame Nutzung, Kleidungsordnung und Sauberkeit."
+    },
+    "words_in_order": [
+      {
+        "position": 1,
+        "german": "Nutzungsberechtigung",
+        "arabic": "حق الاستخدام",
+        "context_ar": "حق الاستخدام",
+        "context_de": "Nutzungsberechtigung"
+      },
+      {
+        "position": 2,
+        "german": "Gemeinsame Nutzung",
+        "arabic": "الاستخدام المشترك",
+        "context_ar": "الاستخدام المشترك",
+        "context_de": "Gemeinsame Nutzung"
+      },
+      {
+        "position": 3,
+        "german": "Kleidungsordnung und Sauberkeit",
+        "arabic": "قواعد اللباس والنظافة",
+        "context_ar": "قواعد اللباس والنظافة",
+        "context_de": "Kleidungsordnung und Sauberkeit"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "title": {
+      "ar": "حمام السباحة - قوانين المنزل والحمام",
+      "de": "Schwimmbad - Haus und Bad"
+    },
+    "story": {
+      "ar": "إرشادات السلوك، أحكام المسؤولية، وقوانين المنزل والمحظورات.",
+      "de": "Hinweise zum Verhalten, Haftungsbestimmung, Haus Recht und Verbot."
+    },
+    "words_in_order": [
+      {
+        "position": 1,
+        "german": "Hinweise zum Verhalten",
+        "arabic": "إرشادات السلوك",
+        "context_ar": "إرشادات السلوك",
+        "context_de": "Hinweise zum Verhalten"
+      },
+      {
+        "position": 2,
+        "german": "Haftungsbestimmung",
+        "arabic": "أحكام المسؤولية",
+        "context_ar": "أحكام المسؤولية",
+        "context_de": "Haftungsbestimmung"
+      },
+      {
+        "position": 3,
+        "german": "Haus Recht und Verbot",
+        "arabic": "قوانين المنزل والمحظورات",
+        "context_ar": "قوانين المنزل والمحظورات",
+        "context_de": "Haus Recht und Verbot"
+      }
+    ]
+  }
+]

@@ -1,0 +1,667 @@
+[
+  {
+    "title": "Thema 1: Zeitarbeit",
+    "questions": [
+      {
+        "id": 1,
+        "question": "Was versteht man unter Zeitarbeit?",
+        "translation": "ما المقصود بالعمل المؤقت؟",
+        "correct_option_index": 0,
+        "options": [
+          "Zeitarbeit versteht",
+          "Zeitarbeit ist ein fester Arbeitsvertrag für immer.",
+          "Zeitarbeit ist nur für Studenten."
+        ],
+        "translation_options": [
+          "العمل المؤقت هو عمل مع أمثلة من الواقع.",
+          "العمل المؤقت هو عقد عمل دائم للأبد.",
+          "العمل المؤقت مخصص للطلاب فقط."
+        ]
+      },
+      {
+        "id": 2,
+        "question": "Was ist die Folge von Überstunden?",
+        "translation": "ما هي نتيجة العمل الإضافي؟",
+        "correct_option_index": 0,
+        "options": [
+          "Überstunden führen zu Unproduktivität.",
+          "Überstunden erhöhen die Produktivität.",
+          "Überstunden werden immer gut bezahlt."
+        ],
+        "translation_options": [
+          "العمل الإضافي يؤدي إلى انخفاض الإنتاجية.",
+          "العمل الإضافي يزيد الإنتاجية.",
+          "العمل الإضافي دائماً مدفوع الأجر بشكل جيد."
+        ]
+      },
+      {
+        "id": 3,
+        "question": "Was verbessert die Möglichkeiten bei der Arbeit?",
+        "translation": "ما الذي يحسن الفرص في العمل؟",
+        "correct_option_index": 0,
+        "options": [
+          "Die Umgebung und das Betriebsklima verbessern die Möglichkeiten.",
+          "Hohes Gehalt verbessert die Möglichkeiten.",
+          "Viele Pausen verbessern die Möglichkeiten."
+        ],
+        "translation_options": [
+          "البيئة ومناخ العمل يحسنان الفرص.",
+          "الراتب المرتفع يحسن الفرص.",
+          "كثرة الاستراحات تحسن الفرص."
+        ]
+      },
+      {
+        "id": 4,
+        "question": "Warum ist Überstundenarbeit wichtig?",
+        "translation": "لماذا العمل الإضافي مهم؟",
+        "correct_option_index": 0,
+        "options": [
+          "Überstunden sind eine gute Chance für den beruflichen Aufstieg.",
+          "Überstunden sind eine gute Chance für mehr Freizeit.",
+          "Überstunden sind eine gute Chance für weniger Arbeit."
+        ],
+        "translation_options": [
+          "العمل الإضافي فرصة جيدة للتقدم الوظيفي.",
+          "العمل الإضافي فرصة جيدة للمزيد من وقت الفراغ.",
+          "العمل الإضافي فرصة جيدة لتقليل العمل."
+        ]
+      },
+      {
+        "id": 5,
+        "question": "Was passiert mit den Arbeitnehmern bei Zeitarbeit?",
+        "translation": "ماذا يحدث للموظفين في العمل المؤقت؟",
+        "correct_option_index": 0,
+        "options": [
+          "Die Arbeitnehmer werden besser trainiert.",
+          "Die Arbeitnehmer werden schlechter behandelt.",
+          "Die Arbeitnehmer bekommen weniger Geld."
+        ],
+        "translation_options": [
+          "يتم تدريب الموظفين بشكل أفضل.",
+          "يتم معاملة الموظفين بشكل أسوأ.",
+          "يحصل الموظفون على مال أقل."
+        ]
+      },
+      {
+        "id": 6,
+        "question": "Wie sind Zeitarbeiter im Vergleich zu langfristig Beschäftigten?",
+        "translation": "كيف هم العمال المؤقتون مقارنة بالموظفين طويلي الأجل؟",
+        "correct_option_index": 0,
+        "options": [
+          "Zeitarbeiter sind aufgeschlossener gegenüber Veränderungen.",
+          "Zeitarbeiter sind weniger motiviert.",
+          "Zeitarbeiter sind genauso wie andere."
+        ],
+        "translation_options": [
+          "العمال المؤقتون أكثر انفتاحاً على التغيير.",
+          "العمال المؤقتون أقل تحفيزاً.",
+          "العمال المؤقتون مثل الآخرين تماماً."
+        ]
+      },
+      {
+        "id": 7,
+        "question": "Was bewirken die Weiterbildungsmaßnahmen?",
+        "translation": "ماذا تفعل تدابير التدريب المستمر؟",
+        "correct_option_index": 0,
+        "options": [
+          "Sie sorgen für sichere Arbeitsplätze in der Zukunft.",
+          "Sie sorgen für höheres Gehalt.",
+          "Sie sorgen für längere Pausen."
+        ],
+        "translation_options": [
+          "تضمن وظائف آمنة في المستقبل.",
+          "تضمن راتباً أعلى.",
+          "تضمن استراحات أطول."
+        ]
+      },
+      {
+        "id": 8,
+        "question": "Was bedeutet die Kritik, dass Zeitarbeit die Festanstellung ersetzen wird?",
+        "translation": "ماذا يعني النقد بأن العمل المؤقت سيستبدل العمل الدائم؟",
+        "correct_option_index": 0,
+        "options": [
+          "Diese Kritik wird durch Fakten widerlegt und kommt nur in Ausnahmefällen vor.",
+          "Diese Kritik ist richtig und wird immer passieren.",
+          "Diese Kritik wird ignoriert."
+        ],
+        "translation_options": [
+          "يتم دحض هذا النقد بالحقائق ولا يحدث إلا في حالات استثنائية.",
+          "هذا النقد صحيح وسيحدث دائماً.",
+          "يتم تجاهل هذا النقد."
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Thema 2: Glück",
+    "questions": [
+      {
+        "id": 9,
+        "question": "Ist Glück beeinflussbar?",
+        "translation": "هل السعادة قابلة للتأثير؟",
+        "correct_option_index": 0,
+        "options": [
+          "Ja, Glück ist beeinflussbar.",
+          "Nein, Glück ist nicht beeinflussbar.",
+          "Glück ist zufällig."
+        ],
+        "translation_options": [
+          "نعم، السعادة قابلة للتأثير.",
+          "لا، السعادة ليست قابلة للتأثير.",
+          "السعادة عشوائية."
+        ]
+      },
+      {
+        "id": 10,
+        "question": "Wie wirkt sich das Beziehungsgeflecht aus?",
+        "translation": "كيف تؤثر شبكة العلاقات؟",
+        "correct_option_index": 0,
+        "options": [
+          "Das Beziehungsgeflecht wirkt sich einzeln aus.",
+          "Das Beziehungsgeflecht wirkt sich gemeinsam aus.",
+          "Das Beziehungsgeflecht hat keine Wirkung."
+        ],
+        "translation_options": [
+          "شبكة العلاقات تؤثر بشكل فردي.",
+          "شبكة العلاقات تؤثر بشكل جماعي.",
+          "شبكة العلاقات ليس لها تأثير."
+        ]
+      },
+      {
+        "id": 11,
+        "question": "Wie ist der Kinderfekt?",
+        "translation": "كيف هو تأثير الأطفال؟",
+        "correct_option_index": 0,
+        "options": [
+          "Der Kinderfekt ist begrenzt.",
+          "Der Kinderfekt ist unbegrenzt.",
+          "Der Kinderfekt ist nicht vorhanden."
+        ],
+        "translation_options": [
+          "تأثير الأطفال محدود.",
+          "تأثير الأطفال غير محدود.",
+          "تأثير الأطفال غير موجود."
+        ]
+      },
+      {
+        "id": 12,
+        "question": "Was kann das Lottospiel bewirken?",
+        "translation": "ماذا يمكن أن يفعل لعب اليانصيب؟",
+        "correct_option_index": 0,
+        "options": [
+          "Das Lottospiel kann eine Lebenskrise auflösen.",
+          "Das Lottospiel kann reich machen.",
+          "Das Lottospiel kann arm machen."
+        ],
+        "translation_options": [
+          "يمكن للعب اليانصيب أن يحل أزمة حياتية.",
+          "يمكن للعب اليانصيب أن يجعل الشخص غنياً.",
+          "يمكن للعب اليانصيب أن يجعل الشخص فقيراً."
+        ]
+      },
+      {
+        "id": 13,
+        "question": "Wie beeinflusst Geld das Glück?",
+        "translation": "كيف يؤثر المال على السعادة؟",
+        "correct_option_index": 0,
+        "options": [
+          "Geld beeinflusst das Glück weniger.",
+          "Geld beeinflusst das Glück sehr stark.",
+          "Geld hat keinen Einfluss auf das Glück."
+        ],
+        "translation_options": [
+          "المال يؤثر على السعادة بشكل أقل.",
+          "المال يؤثر على السعادة بشكل كبير جداً.",
+          "المال ليس له تأثير على السعادة."
+        ]
+      },
+      {
+        "id": 14,
+        "question": "Wann ist man glücklicher?",
+        "translation": "متى يكون الإنسان أكثر سعادة؟",
+        "correct_option_index": 0,
+        "options": [
+          "Man ist glücklicher bei einer sinnvollen Tätigkeit.",
+          "Man ist glücklicher bei viel Geld.",
+          "Man ist glücklicher bei viel Freizeit."
+        ],
+        "translation_options": [
+          "يكون الإنسان أكثر سعادة عند نشاط مفيد.",
+          "يكون الإنسان أكثر سعادة عند المال الكثير.",
+          "يكون الإنسان أكثر سعادة عند وقت الفراغ الكثير."
+        ]
+      },
+      {
+        "id": 15,
+        "question": "Was ist die Voraussetzung für Glück?",
+        "translation": "ما هو الشرط الأساسي للسعادة؟",
+        "correct_option_index": 0,
+        "options": [
+          "Gebildete Personen sind die Voraussetzung.",
+          "Reiche Personen sind die Voraussetzung.",
+          "Junge Personen sind die Voraussetzung."
+        ],
+        "translation_options": [
+          "الأشخاص المتعلمون هم الشرط الأساسي.",
+          "الأشخاص الأغنياء هم الشرط الأساسي.",
+          "الأشخاص الصغار هم الشرط الأساسي."
+        ]
+      },
+      {
+        "id": 16,
+        "question": "Was kann man im Alltag tun?",
+        "translation": "ماذا يمكن فعل في الحياة اليومية؟",
+        "correct_option_index": 0,
+        "options": [
+          "Mehr Achtsamkeit im Alltag.",
+          "Mehr Arbeit im Alltag.",
+          "Mehr Schlaf im Alltag."
+        ],
+        "translation_options": [
+          "المزيد من الوعي في الحياة اليومية.",
+          "المزيد من العمل في الحياة اليومية.",
+          "المزيد من النوم في الحياة اليومية."
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Thema 3: Kaffee",
+    "questions": [
+      {
+        "id": 17,
+        "question": "Was ist die Wirkung von Kaffee?",
+        "translation": "ما هو تأثير القهوة؟",
+        "correct_option_index": 0,
+        "options": [
+          "Die Wirkung von Kaffee ist kontrovers.",
+          "Die Wirkung von Kaffee ist eindeutig positiv.",
+          "Die Wirkung von Kaffee ist eindeutig negativ."
+        ],
+        "translation_options": [
+          "تأثير القهوة مثير للجدل.",
+          "تأثير القهوة إيجابي بشكل واضح.",
+          "تأثير القهوة سلبي بشكل واضح."
+        ]
+      },
+      {
+        "id": 18,
+        "question": "Warum ist es schwierig, die Wirkung von Kaffee zu untersuchen?",
+        "translation": "لماذا من الصعب دراسة تأثير القهوة؟",
+        "correct_option_index": 0,
+        "options": [
+          "Weil der Vergleich zwischen Menschen schwierig ist (Raucher, Dicke...).",
+          "Weil es keine Studien dazu gibt.",
+          "Weil Kaffee zu teuer ist."
+        ],
+        "translation_options": [
+          "لأن المقارنة بين الناس صعبة (مدخن، سمين...).",
+          "لأنه لا توجد دراسات حول ذلك.",
+          "لأن القهوة غالية الثمن."
+        ]
+      },
+      {
+        "id": 19,
+        "question": "Warum macht Kaffee die Menschen nicht wach?",
+        "translation": "لماذا لا توقظ القهوة الناس؟",
+        "correct_option_index": 0,
+        "options": [
+          "Weil Kaffee den Blutdruck erhöht.",
+          "Weil Kaffee müde macht.",
+          "Weil Kaffee schädlich ist."
+        ],
+        "translation_options": [
+          "لأن القهوة ترفع ضغط الدم.",
+          "لأن القهوة تسبب النعاس.",
+          "لأن القهوة ضارة."
+        ]
+      },
+      {
+        "id": 20,
+        "question": "Warum hat die Königin von England die Einfuhr von Kaffee verboten?",
+        "translation": "لماذا حظرت ملكة بريطانيا استيراد البن؟",
+        "correct_option_index": 0,
+        "options": [
+          "Sie glaubte, dass Kaffee wirtschaftliche Schäden verursacht und dem Land kein Geld bringt.",
+          "Sie mochte den Geschmack von Kaffee nicht.",
+          "Sie dachte, Kaffee macht krank."
+        ],
+        "translation_options": [
+          "اعتقدت أن للقهوة أضرار اقتصادية ولن تدر المال على البلد.",
+          "لم تعجبها طعم القهوة.",
+          "اعتقدت أن القهوة تسبب المرض."
+        ]
+      },
+      {
+        "id": 21,
+        "question": "Was haben europäische Institutionen zum Kaffeekonsum festgelegt?",
+        "translation": "ماذا حددت المؤسسات الأوروبية بشأن استهلاك القهوة؟",
+        "correct_option_index": 0,
+        "options": [
+          "Sie haben den Konsum auf 2-3 Tassen festgelegt.",
+          "Sie haben den Konsum auf 5 Tassen festgelegt.",
+          "Sie haben den Konsum verboten."
+        ],
+        "translation_options": [
+          "حددت الاستهلاك بـ 2-3 أكواب.",
+          "حددت الاستهلاك بـ 5 أكواب.",
+          "حظرت الاستهلاك."
+        ]
+      },
+      {
+        "id": 22,
+        "question": "Wie sollte man Kaffee konsumieren?",
+        "translation": "كيف يجب استهلاك القهوة؟",
+        "correct_option_index": 0,
+        "options": [
+          "Man sollte Kaffee in Maßen konsumieren.",
+          "Man sollte Kaffee viel trinken.",
+          "Man sollte Kaffee gar nicht trinken."
+        ],
+        "translation_options": [
+          "يجب استهلاك القهوة باعتدال.",
+          "يجب شرب القهوة بكثرة.",
+          "يجب عدم شرب القهوة نهائياً."
+        ]
+      },
+      {
+        "id": 23,
+        "question": "Wie wird Kaffeekonsum in manchen Kulturen betrachtet?",
+        "translation": "كيف يُنظر إلى استهلاك القهوة في بعض الثقافات؟",
+        "correct_option_index": 0,
+        "options": [
+          "Kaffeekonsum ist eine alte Tradition.",
+          "Kaffeekonsum ist eine neue Mode.",
+          "Kaffeekonsum ist ungesund."
+        ],
+        "translation_options": [
+          "استهلاك القهوة هو تقليد قديم.",
+          "استهلاك القهوة هو موضة جديدة.",
+          "استهلاك القهوة غير صحي."
+        ]
+      },
+      {
+        "id": 24,
+        "question": "Welche positive Wirkung hat Kaffee auf Pflanzen?",
+        "translation": "ما هو التأثير الإيجابي للقهوة على النباتات؟",
+        "correct_option_index": 0,
+        "options": [
+          "Kaffee schützt Pflanzen vor Raubtieren.",
+          "Kaffee macht Pflanzen größer.",
+          "Kaffee verändert die Farbe der Pflanzen."
+        ],
+        "translation_options": [
+          "القهوة تحمي النباتات من الحيوانات المفترسة.",
+          "القهوة تجعل النباتات أكبر.",
+          "القهوة تغير لون النباتات."
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Thema 4: Am Rand der Stadt",
+    "questions": [
+      {
+        "id": 25,
+        "question": "Wo lebt die Familie?",
+        "translation": "أين تعيش العائلة؟",
+        "correct_option_index": 0,
+        "options": [
+          "Die Familie lebt auf einem Bauernhof, weit vom nächsten Dorf entfernt.",
+          "Die Familie lebt in der Stadtmitte.",
+          "Die Familie lebt in einem Hochhaus."
+        ],
+        "translation_options": [
+          "تعيش العائلة في مزرعة، بعيداً عن أقرب قرية.",
+          "تعيش العائلة في وسط المدينة.",
+          "تعيش العائلة في مبنى مرتفع."
+        ]
+      },
+      {
+        "id": 26,
+        "question": "Wie ist die Umgebung auf dem Bauernhof?",
+        "translation": "كيف هي البيئة في المزرعة؟",
+        "correct_option_index": 0,
+        "options": [
+          "Die Umgebung ist ruhig.",
+          "Die Umgebung ist laut.",
+          "Die Umgebung ist gefährlich."
+        ],
+        "translation_options": [
+          "البيئة هادئة.",
+          "البيئة صاخبة.",
+          "البيئة خطيرة."
+        ]
+      },
+      {
+        "id": 27,
+        "question": "Was bekommt ein Kind auf dem Bauernhof?",
+        "translation": "ماذا يحصل أحد الأطفال في المزرعة؟",
+        "correct_option_index": 0,
+        "options": [
+          "Das Kind bekommt Musikunterricht.",
+          "Das Kind bekommt Sportunterricht.",
+          "Das Kind bekommt Malunterricht."
+        ],
+        "translation_options": [
+          "يحصل الطفل على دروس موسيقى.",
+          "يحصل الطفل على دروس رياضة.",
+          "يحصل الطفل على دروس رسم."
+        ]
+      },
+      {
+        "id": 28,
+        "question": "Wie findet der Sohn das Leben auf dem Bauernhof?",
+        "translation": "كيف يجد الابن الحياة في المزرعة؟",
+        "correct_option_index": 0,
+        "options": [
+          "Der Sohn findet es normal und es ist ihm egal.",
+          "Der Sohn findet es schrecklich.",
+          "Der Sohn findet es wunderbar."
+        ],
+        "translation_options": [
+          "الابن يجد الأمر طبيعياً ولا يهمه.",
+          "الابن يجد الأمر فظيعاً.",
+          "الابن يجد الأمر رائعاً."
+        ]
+      },
+      {
+        "id": 29,
+        "question": "Wie geht der Vater zur Arbeit?",
+        "translation": "كيف يذهب الأب إلى العمل؟",
+        "correct_option_index": 0,
+        "options": [
+          "Er läuft zu Fuß zur Arbeit.",
+          "Er fährt mit dem Auto zur Arbeit.",
+          "Er nimmt den Bus zur Arbeit."
+        ],
+        "translation_options": [
+          "يذهب سيراً على الأقدام إلى العمل.",
+          "يذهب بالسيارة إلى العمل.",
+          "يذهب بالحافلة إلى العمل."
+        ]
+      },
+      {
+        "id": 30,
+        "question": "Warum ist das Haus besonders?",
+        "translation": "لماذا المنزل مميز؟",
+        "correct_option_index": 0,
+        "options": [
+          "Sie fanden das Haus als perfekten Hintergrund für einen Film.",
+          "Sie fanden das Haus als perfektes Restaurant.",
+          "Sie fanden das Haus als perfektes Hotel."
+        ],
+        "translation_options": [
+          "وجدوا المنزل خلفية مثالية لتصوير فيلم.",
+          "وجدوا المنزل مطعماً مثالياً.",
+          "وجدوا المنزل فندقاً مثالياً."
+        ]
+      },
+      {
+        "id": 31,
+        "question": "Was zeichnet das Leben auf dem Bauernhof aus?",
+        "translation": "ما الذي يميز الحياة في المزرعة؟",
+        "correct_option_index": 0,
+        "options": [
+          "Das Leben zeichnet sich durch Einfachheit aus.",
+          "Das Leben zeichnet sich durch Luxus aus.",
+          "Das Leben zeichnet sich durch Komplexität aus."
+        ],
+        "translation_options": [
+          "تتميز الحياة بالبساطة.",
+          "تتميز الحياة بالفخامة.",
+          "تتميز الحياة بالتعقيد."
+        ]
+      },
+      {
+        "id": 32,
+        "question": "Was macht die Familie mit eingeladenen Leuten?",
+        "translation": "ماذا تفعل العائلة مع الأشخاص المدعوين؟",
+        "correct_option_index": 0,
+        "options": [
+          "Die Familie lädt Leute ein, um zu helfen und zu wohnen, und bekommt selbst hergestellte Produkte.",
+          "Die Familie lädt Leute ein, um sie zu bezahlen.",
+          "Die Familie lädt Leute ein, um sie zu unterhalten."
+        ],
+        "translation_options": [
+          "تدعو العائلة الأشخاص للمساعدة والسكن، وتحصل على منتجات مصنوعة بأنفسهم.",
+          "تدعو العائلة الأشخاص لدفع المال لهم.",
+          "تدعو العائلة الأشخاص للترفيه عنهم."
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Thema 5: Blogger als Beruf",
+    "questions": [
+      {
+        "id": 33,
+        "question": "Warum erneuert und verkauft der Mann Elektrogeräte?",
+        "translation": "لماذا يقوم بتجديد وبيع الأجهزة الكهربائية؟",
+        "correct_option_index": 0,
+        "options": [
+          "Er möchte sie nicht wegwerfen.",
+          "Er möchte viel Geld verdienen.",
+          "Er findet es langweilig."
+        ],
+        "translation_options": [
+          "لأنه لا يريد أن يرميها.",
+          "لأنه يريد كسب الكثير من المال.",
+          "لأنه يجد ذلك مملاً."
+        ]
+      },
+      {
+        "id": 34,
+        "question": "Was war sein erstes Arbeitsziel?",
+        "translation": "ما هو هدفه الأول من العمل؟",
+        "correct_option_index": 0,
+        "options": [
+          "Sein Arbeitsziel war eine Nebentätigkeit.",
+          "Sein Arbeitsziel war eine Vollzeittätigkeit.",
+          "Sein Arbeitsziel war ein Hobby."
+        ],
+        "translation_options": [
+          "كان هدفه العمل الجانبي.",
+          "كان هدفه العمل بدوام كامل.",
+          "كان هدفه هواية."
+        ]
+      },
+      {
+        "id": 35,
+        "question": "Was ist sein Erfolgsgeheimnis?",
+        "translation": "ما هو سر نجاحه؟",
+        "correct_option_index": 0,
+        "options": [
+          "Ständig mit Menschen Kontakt zu haben.",
+          "Viel Geld zu investieren.",
+          "Viele Werbungen zu schalten."
+        ],
+        "translation_options": [
+          "التواصل المستمر مع الناس.",
+          "استثمار الكثير من المال.",
+          "نشر الكثير من الإعلانات."
+        ]
+      },
+      {
+        "id": 36,
+        "question": "Woher hat er seine Informationen?",
+        "translation": "من أين يأتي بمعلوماته؟",
+        "correct_option_index": 0,
+        "options": [
+          "Er bekommt die Informationen von anderen Firmen.",
+          "Er bekommt die Informationen von Freunden.",
+          "Er bekommt die Informationen aus Büchern."
+        ],
+        "translation_options": [
+          "يحصل على المعلومات من شركات أخرى.",
+          "يحصل على المعلومات من الأصدقاء.",
+          "يحصل على المعلومات من الكتب."
+        ]
+      },
+      {
+        "id": 37,
+        "question": "Wie verdient er Geld durch Werbung?",
+        "translation": "كيف يكسب المال عن طريق الإعلانات؟",
+        "correct_option_index": 0,
+        "options": [
+          "Durch zahlreiche Webseitenbesucher.",
+          "Durch hohe Preise für Produkte.",
+          "Durch Spenden von Fans."
+        ],
+        "translation_options": [
+          "من خلال زوار الموقع الكثيرين.",
+          "من خلال أسعار مرتفعة للمنتجات.",
+          "من خلال تبرعات المعجبين."
+        ]
+      },
+      {
+        "id": 38,
+        "question": "Womit hat die Webseite Steuer zu tun?",
+        "translation": "بماذا تتعلق ضريبة الموقع؟",
+        "correct_option_index": 0,
+        "options": [
+          "Die Steuer hat mit dem Reingewinn zu tun.",
+          "Die Steuer hat mit dem Umsatz zu tun.",
+          "Die Steuer hat mit den Besuchern zu tun."
+        ],
+        "translation_options": [
+          "الضريبة تتعلق بصافي الربح.",
+          "الضريبة تتعلق بحجم المبيعات.",
+          "الضريبة تتعلق بالزوار."
+        ]
+      },
+      {
+        "id": 39,
+        "question": "Wie beschreibt der Mann seine Webseite?",
+        "translation": "كيف يصف الرجل موقعه؟",
+        "correct_option_index": 0,
+        "options": [
+          "Seine Webseite ist informativ.",
+          "Seine Webseite ist unterhaltsam.",
+          "Seine Webseite ist langweilig."
+        ],
+        "translation_options": [
+          "موقعه مفيد وغني بالمعلومات.",
+          "موقعه مسلي.",
+          "موقعه ممل."
+        ]
+      },
+      {
+        "id": 40,
+        "question": "Wie gewinnt er das Vertrauen der Menschen?",
+        "translation": "كيف يكسب ثقة الناس؟",
+        "correct_option_index": 0,
+        "options": [
+          "Er hat enge Beziehungen zu ihnen.",
+          "Er gibt ihnen Geschenke.",
+          "Er verspricht ihnen viel Geld."
+        ],
+        "translation_options": [
+          "لديه ارتباط وثيق بهم.",
+          "يقدم لهم الهدايا.",
+          "يعدهم بالكثير من المال."
+        ]
+      }
+    ]
+  }
+]

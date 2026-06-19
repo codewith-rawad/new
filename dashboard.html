@@ -1,28 +1,29 @@
 <!DOCTYPE html>
 <html lang="de">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Dashboard · Deutsch mit Rawad Premium</title>
-    
+
     <!-- Styles & Fonts -->
-    <link rel="stylesheet" href="/static/style.css">
+    <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
     <!-- Supabase -->
-    <!-- API Client -->
-<script src="/static/api-client.js"></script>
-    
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
     <style>
-        /* تنسيقات إضافية للداشبورد */
         .dashboard-stats {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
             gap: 25px;
             margin: 40px 0;
         }
-        
+
         .stat-card {
             background: rgba(255, 255, 255, 0.02);
             backdrop-filter: blur(12px);
@@ -36,7 +37,7 @@
             position: relative;
             overflow: hidden;
         }
-        
+
         .stat-card::before {
             content: '';
             position: absolute;
@@ -47,17 +48,17 @@
             background: linear-gradient(135deg, var(--primary), var(--secondary));
             transition: height var(--transition-normal);
         }
-        
+
         .stat-card:hover::before {
             height: 100%;
         }
-        
+
         .stat-card:hover {
             transform: translateY(-5px);
             border-color: rgba(139, 92, 246, 0.3);
             box-shadow: var(--shadow-glow);
         }
-        
+
         .stat-icon {
             width: 60px;
             height: 60px;
@@ -70,39 +71,38 @@
             color: white;
             box-shadow: 0 4px 20px var(--purple-glow);
         }
-        
+
         .stat-content h3 {
             font-family: var(--font-display);
             font-size: 1.1rem;
             color: var(--gray-400);
             margin-bottom: 5px;
         }
-        
+
         .stat-number {
             font-size: 2rem;
             font-weight: 800;
             color: var(--light);
             line-height: 1;
         }
-        
+
         .stat-label {
             font-size: 0.9rem;
             color: var(--gray-500);
         }
-        
+
         .welcome-banner {
-            background: linear-gradient(135deg, 
-                rgba(139, 92, 246, 0.2), 
-                rgba(249, 115, 22, 0.2), 
-                rgba(6, 182, 212, 0.2)
-            );
+            background: linear-gradient(135deg,
+                    rgba(139, 92, 246, 0.2),
+                    rgba(249, 115, 22, 0.2),
+                    rgba(6, 182, 212, 0.2));
             border-radius: var(--radius-2xl);
             padding: 40px;
             margin-bottom: 40px;
             position: relative;
             overflow: hidden;
         }
-        
+
         .welcome-banner::before {
             content: '';
             position: absolute;
@@ -110,34 +110,34 @@
             left: -50%;
             width: 200%;
             height: 200%;
-            background: radial-gradient(circle, rgba(255,255,255,0.1), transparent);
+            background: radial-gradient(circle, rgba(255, 255, 255, 0.1), transparent);
             animation: rotate 20s linear infinite;
         }
-        
+
         .welcome-content {
             position: relative;
             z-index: 1;
         }
-        
+
         .welcome-content h1 {
             font-family: var(--font-display);
             font-size: 2.8rem;
             font-weight: 800;
             margin-bottom: 10px;
         }
-        
+
         .welcome-content h1 span {
             background: linear-gradient(135deg, var(--primary), var(--secondary), var(--accent));
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
         }
-        
+
         .welcome-content p {
             font-size: 1.2rem;
             color: var(--gray-300);
             margin-bottom: 20px;
         }
-        
+
         .last-active {
             display: inline-flex;
             align-items: center;
@@ -148,18 +148,18 @@
             border: 1px solid rgba(255, 255, 255, 0.1);
             color: var(--gray-400);
         }
-        
+
         .last-active i {
             color: var(--success);
         }
-        
+
         .category-tabs {
             display: flex;
             gap: 15px;
             margin-bottom: 30px;
             flex-wrap: wrap;
         }
-        
+
         .category-tab {
             background: rgba(255, 255, 255, 0.03);
             border: 1px solid rgba(255, 255, 255, 0.05);
@@ -173,29 +173,29 @@
             align-items: center;
             gap: 10px;
         }
-        
+
         .category-tab i {
             font-size: 1.2rem;
         }
-        
+
         .category-tab:hover {
             background: rgba(139, 92, 246, 0.1);
             border-color: var(--primary);
             color: var(--light);
         }
-        
+
         .category-tab.active {
             background: linear-gradient(135deg, var(--primary), var(--secondary));
             color: white;
             border-color: transparent;
             box-shadow: 0 4px 20px var(--purple-glow);
         }
-        
+
         .search-box {
             position: relative;
             margin-bottom: 30px;
         }
-        
+
         .search-box i {
             position: absolute;
             left: 20px;
@@ -203,7 +203,7 @@
             transform: translateY(-50%);
             color: var(--gray-500);
         }
-        
+
         .search-box input {
             width: 100%;
             padding: 18px 20px 18px 55px;
@@ -214,18 +214,18 @@
             font-size: 1rem;
             transition: all var(--transition-normal);
         }
-        
+
         .search-box input:focus {
             outline: none;
             border-color: var(--primary);
             background: rgba(139, 92, 246, 0.1);
             box-shadow: 0 0 30px var(--purple-glow);
         }
-        
+
         .search-box input::placeholder {
             color: var(--gray-600);
         }
-        
+
         .empty-state {
             text-align: center;
             padding: 60px 20px;
@@ -233,51 +233,170 @@
             border-radius: var(--radius-2xl);
             border: 1px solid rgba(255, 255, 255, 0.05);
         }
-        
+
         .empty-state i {
             font-size: 4rem;
             color: var(--gray-600);
             margin-bottom: 20px;
         }
-        
+
         .empty-state h3 {
             font-family: var(--font-display);
             font-size: 1.8rem;
             color: var(--gray-400);
             margin-bottom: 10px;
         }
-        
+
         .empty-state p {
             color: var(--gray-500);
             margin-bottom: 30px;
         }
-        
+
+        .updates-standalone {
+            margin: 20px 0 35px;
+            background: linear-gradient(135deg, rgba(139, 92, 246, 0.12), rgba(6, 182, 212, 0.08));
+            border: 1px solid rgba(139, 92, 246, 0.4);
+            border-radius: var(--radius-xl);
+            padding: 24px;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 12px 30px rgba(139, 92, 246, 0.15);
+        }
+
+        .updates-standalone::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(circle at top right, rgba(255, 255, 255, 0.12), transparent 45%);
+            pointer-events: none;
+        }
+
+        .updates-standalone h2 {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 10px;
+        }
+
+        .updates-standalone p {
+            color: var(--gray-400);
+            margin-bottom: 14px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .updates-tools {
+            margin-bottom: 12px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .updates-tools input {
+            width: 100%;
+            padding: 12px 14px;
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: var(--radius-full);
+            color: var(--light);
+            outline: none;
+        }
+
+        .updates-tools input:focus {
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px rgba(139, 92, 246, 0.2);
+        }
+
+        .updates-list {
+            display: grid;
+            gap: 10px;
+            max-height: 320px;
+            overflow-y: auto;
+            padding-right: 4px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .update-item {
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 14px;
+            padding: 12px;
+            background: rgba(2, 6, 23, 0.45);
+            transition: all var(--transition-normal);
+        }
+
+        .update-item:hover {
+            border-color: rgba(139, 92, 246, 0.45);
+            transform: translateY(-2px);
+            box-shadow: 0 8px 18px rgba(139, 92, 246, 0.16);
+        }
+
+        .update-head {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-bottom: 6px;
+        }
+
+        .update-type {
+            font-size: 0.8rem;
+            padding: 3px 10px;
+            border-radius: var(--radius-full);
+            border: 1px solid rgba(139, 92, 246, 0.45);
+            background: rgba(139, 92, 246, 0.25);
+            color: var(--light);
+        }
+
+        .update-date {
+            font-size: 0.85rem;
+            color: var(--gray-400);
+        }
+
+        .update-title {
+            margin-bottom: 6px;
+            color: var(--light);
+            text-transform: capitalize;
+        }
+
+        .update-changes {
+            margin: 0;
+            padding-left: 18px;
+            color: var(--gray-300);
+        }
+
         @keyframes rotate {
-            from { transform: rotate(0deg); }
-            to { transform: rotate(360deg); }
+            from {
+                transform: rotate(0deg);
+            }
+
+            to {
+                transform: rotate(360deg);
+            }
         }
     </style>
 </head>
+
 <body>
     <!-- شريط التنقل -->
     <nav class="dashboard-nav">
         <div class="container">
             <div class="nav-content">
                 <div class="logo">
-                    <i class="fas fa-gem"></i>
+                    <i class="fas fa-graduation-cap"></i>
                     <span>Deutsch mit Rawad</span>
                     <span class="premium-badge">
                         <i class="fas fa-crown"></i>
                         PREMIUM
                     </span>
                 </div>
-                
+
                 <div class="user-menu">
                     <div class="welcome-user" id="userMenu">
                         <i class="fas fa-user-astronaut"></i>
                         <span id="currentUser">Lädt...</span>
                     </div>
-                    
+
                     <button id="logoutBtn" class="logout-btn">
                         <i class="fas fa-sign-out-alt"></i>
                         <span>Logout</span>
@@ -294,11 +413,15 @@
             <div class="welcome-banner">
                 <div class="welcome-content">
                     <h1>
-                        Willkommen zurück, 
+                        <i class="fas fa-user-circle" style="color: var(--primary); margin-right: 10px;"></i>
+                        Willkommen zurück,
                         <span id="userName">...</span>
-                        <i class="fas fa-hand-peace" style="color: var(--gold);"></i>
+
                     </h1>
-                    <p>Hier sind alle deine Premium-Inhalte - bereit zum Lernen!</p>
+                    <p>
+                        <i class="fas fa-graduation-cap" style="color: var(--secondary); margin-right: 5px;"></i>
+                        Hier sind alle deine Premium-Inhalte - bereit zum Lernen!
+                    </p>
                     <div class="last-active" id="lastActive">
                         <i class="fas fa-clock"></i>
                         <span>Letzter Besuch: Heute</span>
@@ -318,7 +441,7 @@
                         <div class="stat-label">Teile 2-5</div>
                     </div>
                 </div>
-                
+
                 <div class="stat-card">
                     <div class="stat-icon">
                         <i class="fas fa-headphones"></i>
@@ -329,7 +452,7 @@
                         <div class="stat-label">Teile 1-4</div>
                     </div>
                 </div>
-                
+
                 <div class="stat-card">
                     <div class="stat-icon">
                         <i class="fas fa-tasks"></i>
@@ -340,7 +463,7 @@
                         <div class="stat-label">Gesamt</div>
                     </div>
                 </div>
-                
+
                 <div class="stat-card">
                     <div class="stat-icon">
                         <i class="fas fa-star"></i>
@@ -352,6 +475,21 @@
                     </div>
                 </div>
             </div>
+
+            <!-- Standalone updates section -->
+            <section class="updates-standalone" id="updatesStandaloneSection">
+                <h2>
+                    <i class="fas fa-pen-ruler"></i>
+                    <span>Latest Updates</span>
+                </h2>
+                <p>All content changes are listed here in one dedicated place.</p>
+                <div class="updates-tools">
+                    <input id="updatesSearchInput" type="text" placeholder="Search updates..." />
+                </div>
+                <div class="updates-list" id="updatesStandaloneList">
+                    <div style="color: var(--gray-400);">Loading updates...</div>
+                </div>
+            </section>
 
             <!-- تبويبات الأقسام -->
             <div class="category-tabs">
@@ -380,7 +518,8 @@
                 <h2>
                     <i class="fas fa-book-open"></i>
                     Leseverstehen Premium
-                    <span class="badge-free" style="background: linear-gradient(135deg, var(--primary), var(--secondary));">
+                    <span class="badge-free"
+                        style="background: linear-gradient(135deg, var(--primary), var(--secondary));">
                         Teile 2-5
                     </span>
                 </h2>
@@ -392,7 +531,8 @@
                 <h2>
                     <i class="fas fa-headphones"></i>
                     Hörverstehen Premium
-                    <span class="badge-free" style="background: linear-gradient(135deg, var(--secondary), var(--accent));">
+                    <span class="badge-free"
+                        style="background: linear-gradient(135deg, var(--secondary), var(--accent));">
                         Teile 1-4
                     </span>
                 </h2>
@@ -416,16 +556,16 @@
     <footer>
         <div class="container">
             <p>
-                <i class="fas fa-gem"></i>
+                <i class="fas fa-graduation-cap"></i>
                 Deutsch mit Rawad Premium · © 2026
             </p>
         </div>
     </footer>
 
     <!-- Scripts -->
-   
+    <script src="supabase.js"></script>
     <script>
-        document.addEventListener('DOMContentLoaded', function() {
+        document.addEventListener('DOMContentLoaded', function () {
             // ========== التحقق من الجلسة ==========
             if (!window.checkSession || !window.checkSession()) {
                 window.location.href = 'login.html';
@@ -443,8 +583,11 @@
                 lesenSection: document.getElementById('lesenSection'),
                 horenSection: document.getElementById('horenSection'),
                 emptyState: document.getElementById('emptyState'),
-                lastActive: document.getElementById('lastActive')
+                lastActive: document.getElementById('lastActive'),
+                updatesSearchInput: document.getElementById('updatesSearchInput'),
+                updatesStandaloneList: document.getElementById('updatesStandaloneList')
             };
+            let updatesData = [];
 
             // ========== بيانات المستخدم ==========
             const username = window.getCurrentUsername ? window.getCurrentUsername() : 'Premium User';
@@ -454,7 +597,7 @@
             // ========== تحديث آخر نشاط ==========
             const lastVisit = localStorage.getItem('lastVisit');
             const today = new Date().toLocaleDateString('de-DE');
-            
+
             if (lastVisit) {
                 if (lastVisit === today) {
                     elements.lastActive.innerHTML = '<i class="fas fa-clock"></i><span>Heute aktiv</span>';
@@ -466,7 +609,7 @@
 
             // ========== قوائم الأقسام المدفوعة ==========
             const premiumFiles = {
-                lesen: ['lesen2', 'lesen3', 'lesen4', 'lesen5'],
+                lesen: ['lesen1', 'lesen2', 'lesen3', 'lesen4', 'lesen5'],
                 horen: ['horen1', 'horen2', 'horen3', 'horen4']
             };
 
@@ -474,23 +617,83 @@
             async function loadPremiumSections() {
                 // عرض حالة التحميل
                 showLoading();
-                
-                // تحميل Lesen
-                for (const file of premiumFiles.lesen) {
+
+                // تفريغ أي سكلتون قديم عند بدء التحميل الفعلي
+                elements.lesenGrid.innerHTML = '';
+                elements.horenGrid.innerHTML = '';
+
+                // تحميل كل الأقسام بالتوازي مع الاستفادة من الكاش
+                const lesenPromises = premiumFiles.lesen.map(async (file) => {
                     const data = await window.loadQuestionsFile(file);
                     const card = createSectionCard(file, data, 'Lesen');
                     elements.lesenGrid.appendChild(card);
-                }
+                });
 
-                // تحميل Hören
-                for (const file of premiumFiles.horen) {
+                const horenPromises = premiumFiles.horen.map(async (file) => {
                     const data = await window.loadQuestionsFile(file);
                     const card = createSectionCard(file, data, 'Hören');
                     elements.horenGrid.appendChild(card);
-                }
-                
-                // تحديث الإحصائيات
+                });
+
+                await Promise.all([...lesenPromises, ...horenPromises]);
+
+                // تحديث الإحصائيات بعد اكتمال التحميل
                 updateStats();
+            }
+
+            function escapeHtml(value) {
+                return String(value || '')
+                    .replace(/&/g, '&amp;')
+                    .replace(/</g, '&lt;')
+                    .replace(/>/g, '&gt;')
+                    .replace(/"/g, '&quot;')
+                    .replace(/'/g, '&#39;');
+            }
+
+            function renderUpdates(items) {
+                if (!elements.updatesStandaloneList) return;
+                if (!items.length) {
+                    elements.updatesStandaloneList.innerHTML = '<div style="color: var(--gray-400);">No matching updates found.</div>';
+                    return;
+                }
+
+                elements.updatesStandaloneList.innerHTML = items.map((item) => {
+                    const type = escapeHtml(item?.type || '-');
+                    const title = escapeHtml(item?.title || '-');
+                    const date = escapeHtml(item?.last_update?.date || '-');
+                    const changes = Array.isArray(item?.last_update?.changes) ? item.last_update.changes : [];
+                    const changesHtml = changes.length
+                        ? changes.map((c) => `<li>${escapeHtml(c)}</li>`).join('')
+                        : '<li>No change details</li>';
+
+                    return `
+                        <article class="update-item">
+                            <div class="update-head">
+                                <span class="update-type">${type}</span>
+                                <span class="update-date">${date}</span>
+                            </div>
+                            <h4 class="update-title">${title}</h4>
+                            <ul class="update-changes">${changesHtml}</ul>
+                        </article>
+                    `;
+                }).join('');
+            }
+
+            async function loadUpdatesStandalone() {
+                try {
+                    const res = await fetch('updates.json', { cache: 'no-store' });
+                    if (!res.ok) throw new Error('Failed to load updates.json');
+                    const payload = await res.json();
+                    const raw = Array.isArray(payload?.data) ? payload.data : [];
+                    updatesData = raw.slice().sort((a, b) => {
+                        const da = Date.parse(a?.last_update?.date || '');
+                        const db = Date.parse(b?.last_update?.date || '');
+                        return (Number.isNaN(db) ? 0 : db) - (Number.isNaN(da) ? 0 : da);
+                    });
+                } catch (e) {
+                    updatesData = [];
+                }
+                renderUpdates(updatesData);
             }
 
             // ========== إنشاء بطاقة قسم ==========
@@ -499,37 +702,41 @@
                 card.className = 'premium-item';
                 card.setAttribute('data-category', category.toLowerCase());
                 card.setAttribute('data-file', fileKey);
-                
-                // استخراج العنوان
-                let title = '';
-                let description = '';
-                let icon = category === 'Lesen' ? 'fa-book' : 'fa-headphones';
+
+                const meta = window.getQuestionFileMeta ? window.getQuestionFileMeta(fileKey) : {};
+                let title = meta.titleDe || `${category} Teil ${fileKey.replace(/\D/g, '')}`;
+                let description = 'Laden fehlgeschlagen';
+                let icon = meta.icon || (category === 'Lesen' ? 'fa-book' : 'fa-headphones');
                 let count = 0;
-                
+
                 if (data) {
-                    title = data.name || `${category} Teil ${fileKey.replace(/\D/g, '')}`;
-                    
-                    if (data.sections) {
-                        count = data.sections.length;
-                        description = `${count} ${count === 1 ? 'Teil' : 'Teile'}`;
+                    count = window.countQuestionItems ? window.countQuestionItems(data) : 0;
+                    if (data.topics) {
+                        description = count + ' ' + (count === 1 ? 'Thema' : 'Themen');
+                    } else if (Array.isArray(data) && data[0] && data[0].questions && data[0].title) {
+                        description = data.length + ' Themen · Hörverstehen';
                     } else if (Array.isArray(data)) {
-                        count = data.length;
-                        description = `${count} ${count === 1 ? 'Geschichte' : 'Geschichten'}`;
+                        description = count + ' ' + (count === 1 ? 'Aufgabe' : 'Aufgaben');
+                    } else if (data.sections) {
+                        description = data.sections.length + ' Teile';
+                    } else if (count > 0) {
+                        description = count + ' Übungen';
+                    } else {
+                        description = 'Premium-Inhalt';
                     }
                 } else {
-                    title = `${category} Teil ${fileKey.replace(/\D/g, '')}`;
-                    description = 'Laden fehlgeschlagen';
+                    title = meta.titleDe || title;
                 }
-                
+
                 // حفظ في localStorage للتقييم
                 const progress = JSON.parse(localStorage.getItem(`progress_${fileKey}`)) || {
                     completed: 0,
                     total: count,
                     lastAccessed: null
                 };
-                
+
                 const progressPercent = count > 0 ? Math.round((progress.completed / count) * 100) : 0;
-                
+
                 card.innerHTML = `
                     <div class="premium-item-icon">
                         <i class="fas ${icon}"></i>
@@ -559,7 +766,7 @@
                 const btn = card.querySelector('.premium-item-btn');
                 btn.addEventListener('click', (e) => {
                     e.stopPropagation();
-                    
+
                     // حفظ وقت الوصول
                     const progress = JSON.parse(localStorage.getItem(`progress_${fileKey}`)) || {
                         completed: 0,
@@ -568,29 +775,39 @@
                     };
                     progress.lastAccessed = new Date().toISOString();
                     localStorage.setItem(`progress_${fileKey}`, JSON.stringify(progress));
-                    
+
                     window.location.href = `viewer.html?file=${fileKey}`;
                 });
 
                 return card;
             }
 
-            // ========== عرض حالة التحميل ==========
+            // ========== عرض حالة التحميل (Premium Skeleton) ==========
             function showLoading() {
-                const loadingHTML = `
-                    <div style="grid-column: 1/-1; text-align: center; padding: 60px;">
-                        <div class="spinner"></div>
-                        <p style="margin-top: 20px; color: var(--gray-400);">
-                            Lade Premium-Inhalte...
-                        </p>
+                const skeletonHTML = `
+                    <div class="premium-skeleton-card">
+                        <div class="skeleton-avatar"></div>
+                        <div class="skeleton-lines">
+                            <div class="skeleton-line w-60"></div>
+                            <div class="skeleton-line w-40"></div>
+                            <div class="skeleton-line w-80"></div>
+                        </div>
+                    </div>
+                    <div class="premium-skeleton-card">
+                        <div class="skeleton-avatar"></div>
+                        <div class="skeleton-lines">
+                            <div class="skeleton-line w-60"></div>
+                            <div class="skeleton-line w-40"></div>
+                            <div class="skeleton-line w-80"></div>
+                        </div>
                     </div>
                 `;
-                
+
                 if (elements.lesenGrid.children.length === 0) {
-                    elements.lesenGrid.innerHTML = loadingHTML;
+                    elements.lesenGrid.innerHTML = skeletonHTML;
                 }
                 if (elements.horenGrid.children.length === 0) {
-                    elements.horenGrid.innerHTML = loadingHTML;
+                    elements.horenGrid.innerHTML = skeletonHTML;
                 }
             }
 
@@ -599,10 +816,10 @@
                 const lesenCount = document.getElementById('lesenCount');
                 const horenCount = document.getElementById('horenCount');
                 const totalTasks = document.getElementById('totalTasks');
-                
+
                 if (lesenCount) lesenCount.textContent = premiumFiles.lesen.length;
                 if (horenCount) horenCount.textContent = premiumFiles.horen.length;
-                
+
                 // تقدير عدد المهام
                 let total = 0;
                 document.querySelectorAll('.premium-item').forEach(item => {
@@ -612,7 +829,7 @@
                         total += totalNum || 0;
                     }
                 });
-                
+
                 if (totalTasks) totalTasks.textContent = total || '50+';
             }
 
@@ -621,21 +838,21 @@
                 searchTerm = searchTerm.toLowerCase().trim();
                 const items = document.querySelectorAll('.premium-item');
                 let visibleCount = 0;
-                
+
                 items.forEach(item => {
                     const title = item.querySelector('h3')?.textContent.toLowerCase() || '';
                     const matches = title.includes(searchTerm) || searchTerm === '';
                     item.style.display = matches ? 'flex' : 'none';
                     if (matches) visibleCount++;
                 });
-                
+
                 // إظهار/إخفاء الأقسام حسب الحاجة
                 const lesenVisible = document.querySelectorAll('#lesenSection .premium-item[style="display: flex;"]').length > 0;
                 const horenVisible = document.querySelectorAll('#horenSection .premium-item[style="display: flex;"]').length > 0;
-                
+
                 elements.lesenSection.style.display = lesenVisible ? 'block' : 'none';
                 elements.horenSection.style.display = horenVisible ? 'block' : 'none';
-                
+
                 // إظهار رسالة عدم وجود نتائج
                 if (visibleCount === 0 && searchTerm !== '') {
                     elements.emptyState.style.display = 'block';
@@ -647,7 +864,7 @@
             // ========== تصفية حسب الفئة ==========
             function filterByCategory(category) {
                 const items = document.querySelectorAll('.premium-item');
-                
+
                 items.forEach(item => {
                     if (category === 'all') {
                         item.style.display = 'flex';
@@ -656,7 +873,7 @@
                         item.style.display = itemCategory === category ? 'flex' : 'none';
                     }
                 });
-                
+
                 // تحديث ظهور الأقسام
                 if (category === 'all') {
                     elements.lesenSection.style.display = 'block';
@@ -668,16 +885,16 @@
                     elements.lesenSection.style.display = 'none';
                     elements.horenSection.style.display = 'block';
                 }
-                
+
                 elements.emptyState.style.display = 'none';
             }
 
             // ========== مسح البحث ==========
-            window.clearSearch = function() {
+            window.clearSearch = function () {
                 if (elements.searchInput) {
                     elements.searchInput.value = '';
                     filterItems('');
-                    
+
                     // إعادة تفعيل التبويب النشط
                     const activeTab = document.querySelector('.category-tab.active');
                     if (activeTab) {
@@ -687,23 +904,23 @@
             };
 
             // ========== إضافة مستمعي الأحداث ==========
-            
+
             // حدث البحث
             if (elements.searchInput) {
                 elements.searchInput.addEventListener('input', (e) => {
                     filterItems(e.target.value);
                 });
             }
-            
+
             // أحداث التبويبات
             elements.categoryTabs.forEach(tab => {
                 tab.addEventListener('click', () => {
                     elements.categoryTabs.forEach(t => t.classList.remove('active'));
                     tab.classList.add('active');
-                    
+
                     const category = tab.dataset.category;
                     filterByCategory(category);
-                    
+
                     // مسح البحث
                     if (elements.searchInput) {
                         elements.searchInput.value = '';
@@ -725,6 +942,23 @@
 
             // ========== بدأ التحميل ==========
             loadPremiumSections();
+            loadUpdatesStandalone();
+
+            if (elements.updatesSearchInput) {
+                elements.updatesSearchInput.addEventListener('input', (e) => {
+                    const q = e.target.value.trim().toLowerCase();
+                    const filtered = !q ? updatesData : updatesData.filter((item) => {
+                        const inType = String(item?.type || '').toLowerCase().includes(q);
+                        const inTitle = String(item?.title || '').toLowerCase().includes(q);
+                        const inDate = String(item?.last_update?.date || '').toLowerCase().includes(q);
+                        const inChanges = Array.isArray(item?.last_update?.changes)
+                            ? item.last_update.changes.some((c) => String(c).toLowerCase().includes(q))
+                            : false;
+                        return inType || inTitle || inDate || inChanges;
+                    });
+                    renderUpdates(filtered);
+                });
+            }
 
             // ========== حفظ حالة التبويب النشط ==========
             const savedTab = localStorage.getItem('activeDashboardTab');
@@ -734,7 +968,7 @@
                     tab.click();
                 }
             }
-            
+
             // حفظ عند تغيير التبويب
             elements.categoryTabs.forEach(tab => {
                 tab.addEventListener('click', () => {
@@ -750,7 +984,7 @@
             margin-top: 10px;
             width: 100%;
         }
-        
+
         .progress-bar {
             width: 100%;
             height: 4px;
@@ -758,56 +992,56 @@
             border-radius: var(--radius-full);
             overflow: hidden;
         }
-        
+
         .progress-fill {
             height: 100%;
             background: linear-gradient(90deg, var(--success), var(--success-light));
             border-radius: var(--radius-full);
             transition: width 0.3s ease;
         }
-        
+
         .progress-text {
             font-size: 0.8rem;
             color: var(--gray-500);
             margin-left: 8px;
         }
-        
+
         .premium-item {
             position: relative;
             cursor: pointer;
         }
-        
+
         .premium-item:hover {
             transform: translateX(10px) scale(1.02);
         }
-        
+
         @media (max-width: 768px) {
             .welcome-content h1 {
                 font-size: 2rem;
             }
-            
+
             .dashboard-stats {
                 grid-template-columns: 1fr 1fr;
             }
-            
+
             .category-tabs {
                 justify-content: center;
             }
         }
-        
+
         @media (max-width: 480px) {
             .dashboard-stats {
                 grid-template-columns: 1fr;
             }
-            
+
             .welcome-banner {
                 padding: 25px;
             }
-            
+
             .welcome-content h1 {
                 font-size: 1.8rem;
             }
-            
+
             .user-menu {
                 flex-direction: column;
                 gap: 10px;
@@ -815,4 +1049,5 @@
         }
     </style>
 </body>
+
 </html>

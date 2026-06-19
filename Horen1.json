@@ -1,0 +1,494 @@
+[
+  {
+    "id": 1,
+    "question": "Was mag die Frau an Hörbüchern?",
+    "translation": "ماذا تحب المرأة في الكتب الصوتية؟",
+    "correct_answer": "R",
+    "correct_option_index": 0,
+    "options": [
+      "Sie kann entspannen, ohne sich anzustrengen.",
+      "Sie kann dabei besser einschlafen.",
+      "Sie hört lieber Musik als Hörbücher."
+    ]
+  },
+  {
+    "id": 2,
+    "question": "Was schätzt die Frau an Essgewohnheiten und was lehnt sie als Vegetarierin ab?",
+    "translation": "ماذا تقدر المرأة في عادات الطعام وماذا ترفض كونها نباتية؟",
+    "correct_answer": "R",
+    "correct_option_index": 0,
+    "options": [
+      "Dass sie nach Hause gehen und zusammen eine Mahlzeit zubereiten.",
+      "Dass sie immer Fleisch isst.",
+      "Dass sie alleine isst."
+    ]
+  },
+  {
+    "id": 3,
+    "question": "Was sagt der Mann über seine Wochenendzeitung?",
+    "translation": "ماذا يقول الرجل عن جريدة عطلة نهاية الأسبوع؟",
+    "correct_answer": "R",
+    "correct_option_index": 0,
+    "options": [
+      "Andere Medien ergänzen die Zeitung.",
+      "Er liest nur die Zeitung und nichts anderes.",
+      "Er hat keine Zeit für Zeitungen."
+    ]
+  },
+  {
+    "id": 4,
+    "question": "Was stört den Mann an seinen Kollegen bezüglich Handys in der Freizeit?",
+    "translation": "ما الذي يزعج الرجل في زملائه بخصوص الهواتف في وقت الفراغ؟",
+    "correct_answer": "R",
+    "correct_option_index": 0,
+    "options": [
+      "Dass sie immer mit dem Handy beschäftigt sind.",
+      "Dass sie kein Handy benutzen.",
+      "Dass sie nur arbeiten."
+    ]
+  },
+  {
+    "id": 5,
+    "question": "Was bedeutet die Reaktion auf das Rauchen?",
+    "translation": "ماذا يعني رد الفعل على التدخين؟",
+    "correct_answer": "R",
+    "correct_option_index": 0,
+    "options": [
+      "Reduktion des Rauchens.",
+      "Mehr Rauchen.",
+      "Keine Veränderung."
+    ]
+  },
+  {
+    "id": 6,
+    "question": "Was sagt der Mann über das Lesen von Büchern im Leben?",
+    "translation": "ماذا يقول الرجل عن قراءة الكتب في الحياة؟",
+    "correct_answer": "R",
+    "correct_option_index": 0,
+    "options": [
+      "Es erweitert seinen Horizont, unterstützt ihn psychisch und macht ihn glücklich.",
+      "Es ist Zeitverschwendung.",
+      "Es macht ihn müde."
+    ]
+  },
+  {
+    "id": 7,
+    "question": "Woher hat der Mann die Informationen über Motivation bei der Arbeit?",
+    "translation": "من أين حصل الرجل على المعلومات حول الدافع في العمل؟",
+    "correct_answer": "R",
+    "correct_option_index": 0,
+    "options": [
+      "Aus einem Buch eines Psychologen und einem Konferenzbesuch.",
+      "Von seinem Chef.",
+      "Aus dem Fernsehen."
+    ]
+  },
+  {
+    "id": 8,
+    "question": "Warum ist der Mann nicht zum Verein gegangen?",
+    "translation": "لماذا لم يذهب الرجل إلى النادي؟",
+    "correct_answer": "R",
+    "correct_option_index": 0,
+    "options": [
+      "Weil seine Tochter Hausaufgaben hat.",
+      "Weil er keine Lust hatte.",
+      "Weil er krank war."
+    ]
+  },
+  {
+    "id": 9,
+    "question": "Was ist wichtig für die Arbeitszeit?",
+    "translation": "ما هو المهم بالنسبة لوقت العمل؟",
+    "correct_answer": "R",
+    "correct_option_index": 0,
+    "options": [
+      "Kreativ zu sein.",
+      "Lange zu arbeiten.",
+      "Pünktlich zu kommen."
+    ]
+  },
+  {
+    "id": 10,
+    "question": "Wo ist Freundlichkeit am Arbeitsplatz wichtig?",
+    "translation": "أين تكون الودية في مكان العمل مهمة؟",
+    "correct_answer": "R",
+    "correct_option_index": 0,
+    "options": ["Im Beruf.", "Nur in der Pause.", "Zuhause."]
+  },
+  {
+    "id": 11,
+    "question": "Was sagt die Frau über Fantasie bei der Arbeit?",
+    "translation": "ماذا تقول المرأة عن الخيال في العمل؟",
+    "correct_answer": "R",
+    "correct_option_index": 0,
+    "options": [
+      "Fantasie hilft, Aufgaben zu lösen.",
+      "Fantasie ist Zeitverschwendung.",
+      "Fantasie stört die Konzentration."
+    ]
+  },
+  {
+    "id": 12,
+    "question": "Was erleichtert die Verkaufsstrategie?",
+    "translation": "ما الذي يسهل استراتيجية البيع؟",
+    "correct_answer": "R",
+    "correct_option_index": 0,
+    "options": [
+      "Erleichterte Verhandlung.",
+      "Höhere Preise.",
+      "Weniger Kunden."
+    ]
+  },
+  {
+    "id": 13,
+    "question": "Was sagen die Frau und der Mann über den Ausflug?",
+    "translation": "ماذا يقول الرجل والمرأة عن الرحلة؟",
+    "correct_answer": "R",
+    "correct_option_index": 0,
+    "options": [
+      "Das Zelt hat gute Qualität, Wasser wird nicht eindringen.",
+      "Der Ausflug wird wegen Regen abgesagt.",
+      "Das Zelt ist kaputt."
+    ]
+  },
+  {
+    "id": 14,
+    "question": "Wie will der junge Mann seine Essgewohnheiten ändern?",
+    "translation": "كيف يريد الشاب تغيير عاداته الغذائية؟",
+    "correct_answer": "R",
+    "correct_option_index": 0,
+    "options": [
+      "Er nimmt an Kochkursen teil.",
+      "Er isst nur noch Fast Food.",
+      "Er hört ganz auf zu essen."
+    ]
+  },
+  {
+    "id": 15,
+    "question": "Worüber möchte die Frau in ihrem Reiseblog sprechen?",
+    "translation": "عن ماذا تريد المرأة التحدث في مدونة السفر الخاصة بها؟",
+    "correct_answer": "R",
+    "correct_option_index": 0,
+    "options": ["Über ihre Tiere.", "Über ihre Arbeit.", "Über ihre Familie."]
+  },
+  {
+    "id": 16,
+    "question": "Was ist mit der Spielwarenhandlung?",
+    "translation": "ماذا حدث لمتجر الألعاب؟",
+    "correct_answer": "R",
+    "correct_option_index": 0,
+    "options": [
+      "Sie ist geschlossen.",
+      "Sie ist neu eröffnet.",
+      "Sie ist umgezogen."
+    ]
+  },
+  {
+    "id": 17,
+    "question": "Spielt Lotto eine wichtige Rolle im täglichen Leben?",
+    "translation": "هل يلعب اليانصيب دورًا مهمًا في الحياة اليومية؟",
+    "correct_answer": "R",
+    "correct_option_index": 0,
+    "options": [
+      "Ja, es steigert die Sucht.",
+      "Nein, es hat keine Auswirkung.",
+      "Ja, es macht reich."
+    ]
+  },
+  {
+    "id": 18,
+    "question": "Was ist der Hauptunterschied zwischen Stadt und Dorf?",
+    "translation": "ما هو الفرق الرئيسي بين المدينة والقرية؟",
+    "correct_answer": "R",
+    "correct_option_index": 0,
+    "options": [
+      "Das Sozialleben ist auf dem Dorf besser.",
+      "In der Stadt gibt es mehr Arbeit.",
+      "Auf dem Dorf gibt es mehr Lärm."
+    ]
+  },
+  {
+    "id": 19,
+    "question": "Was passiert mit der Motivation bei zu vielen Regeln in einer Gruppe?",
+    "translation": "ماذا يحدث للدافع عندما يكون هناك قواعد كثيرة في مجموعة؟",
+    "correct_answer": "R",
+    "correct_option_index": 0,
+    "options": [
+      "Die Motivation geht verloren.",
+      "Die Motivation steigt.",
+      "Die Motivation bleibt gleich."
+    ]
+  },
+  {
+    "id": 20,
+    "question": "Wie wirkt die Liste, die der Mieter für den Besitzer macht?",
+    "translation": "كيف تبدو القائمة التي يعدها المستأجر للمالك؟",
+    "correct_answer": "R",
+    "correct_option_index": 0,
+    "options": ["Unprofessionell.", "Sehr hilfreich.", "Gut organisiert."]
+  },
+  {
+    "id": 21,
+    "question": "Wie wirkt sich Familie Zusammenleben aus?",
+    "translation": "كيف يؤثر العيش المشترك للعائلة؟",
+    "correct_answer": "R",
+    "correct_option_index": 0,
+    "options": [
+      "Es hat positive Effekte.",
+      "Es führt zu Streit.",
+      "Es ist schlecht für die Kinder."
+    ]
+  },
+  {
+    "id": 22,
+    "question": "Wie nutzen verschiedene Menschen die Natur?",
+    "translation": "كيف يستخدم الناس المختلفون الطبيعة؟",
+    "correct_answer": "R",
+    "correct_option_index": 0,
+    "options": [
+      "Auf unterschiedliche Weise.",
+      "Alle gleich.",
+      "Nur zur Erholung."
+    ]
+  },
+  {
+    "id": 23,
+    "question": "Hat die WHO ihre Empfehlung zum Zuckerkonsum geändert?",
+    "translation": "هل غيرت منظمة الصحة العالمية توصيتها بشأن استهلاك السكر؟",
+    "correct_answer": "F",
+    "correct_option_index": 0,
+    "options": [
+      "Ja, sie hat ihre bisherige Empfehlung verändert.",
+      "Nein, sie bleibt gleich.",
+      "Sie hat keine Empfehlung dazu."
+    ]
+  },
+  {
+    "id": 24,
+    "question": "Was bietet die Wohltätigkeitsorganisation an?",
+    "translation": "ماذا تقدم المنظمة الخيرية؟",
+    "correct_answer": "F",
+    "correct_option_index": 0,
+    "options": [
+      "Ein mobiles Krankenhaus zur Behandlung von Menschen.",
+      "Essen für Obdachlose.",
+      "Kleidung für arme Kinder."
+    ]
+  },
+  {
+    "id": 25,
+    "question": "Warum treffen sich die zwei Frauen, die sich seit dem Studium kennen?",
+    "translation": "لماذا تلتقي المرأتان اللتان تعرفان بعضهما منذ الدراسة؟",
+    "correct_answer": "F",
+    "correct_option_index": 0,
+    "options": [
+      "Sie wollten Zeit zum Reden.",
+      "Sie wollten einkaufen gehen.",
+      "Sie wollten ins Kino gehen."
+    ]
+  },
+  {
+    "id": 26,
+    "question": "Was bewirkt Stricken mit den Händen?",
+    "translation": "ماذا يفعل الحياكة باليدين؟",
+    "correct_answer": "F",
+    "correct_option_index": 0,
+    "options": [
+      "Entspannung während der Arbeit.",
+      "Mehr Stress.",
+      "Schnelleres Arbeiten."
+    ]
+  },
+  {
+    "id": 27,
+    "question": "Was möchte der Mann bei einer Seereise tun?",
+    "translation": "ماذا يريد الرجل أن يفعل في رحلة بحرية؟",
+    "correct_answer": "F",
+    "correct_option_index": 0,
+    "options": [
+      "In Ruhe den See betrachten.",
+      "Viele Ausflüge machen.",
+      "Andere Passagiere treffen."
+    ]
+  },
+  {
+    "id": 28,
+    "question": "Wie ist das Verhältnis zu alten Menschen?",
+    "translation": "كيف هي العلاقة مع كبار السن؟",
+    "correct_answer": "F",
+    "correct_option_index": 0,
+    "options": [
+      "Sie sind angenehme Personen.",
+      "Sie sind schwierig.",
+      "Sie sind langweilig."
+    ]
+  },
+  {
+    "id": 29,
+    "question": "Ist das Verhalten bei der Behandlung richtig?",
+    "translation": "هل السلوك في العلاج صحيح؟",
+    "correct_answer": "F",
+    "correct_option_index": 0,
+    "options": [
+      "Ja, das Verhalten ist richtig.",
+      "Nein, es ist falsch.",
+      "Es kommt darauf an."
+    ]
+  },
+  {
+    "id": 30,
+    "question": "Warum ist die Konkurrenz in der Gesellschaft ein Problem?",
+    "translation": "لماذا تعتبر المنافسة في المجتمع مشكلة؟",
+    "correct_answer": "F",
+    "correct_option_index": 0,
+    "options": [
+      "Weil die Konkurrenz zu groß ist.",
+      "Weil es keine Konkurrenz gibt.",
+      "Weil Konkurrenz fair ist."
+    ]
+  },
+  {
+    "id": 31,
+    "question": "Verändert sich die deutsche Sprache über einen langen Zeitraum?",
+    "translation": "هل تتغير اللغة الألمانية على مدى فترة زمنية طويلة؟",
+    "correct_answer": "F",
+    "correct_option_index": 0,
+    "options": [
+      "Ja, sie verändert sich über einen langen Zeitraum.",
+      "Nein, sie bleibt immer gleich.",
+      "Sie verändert sich jedes Jahr stark."
+    ]
+  },
+  {
+    "id": 32,
+    "question": "War der erste Arbeitstag des Mannes erfolgreich?",
+    "translation": "هل كان أول يوم عمل للرجل ناجحًا؟",
+    "correct_answer": "F",
+    "correct_option_index": 0,
+    "options": [
+      "Ja, er war erfolgreich.",
+      "Nein, er war ein Misserfolg.",
+      "Er weiß es nicht mehr."
+    ]
+  },
+  {
+    "id": 33,
+    "question": "Spricht der Mann über seine Erfahrung im Praktikum?",
+    "translation": "هل يتحدث الرجل عن تجربته في التدريب العملي؟",
+    "correct_answer": "F",
+    "correct_option_index": 0,
+    "options": [
+      "Ja, er spricht über seine Erfahrung.",
+      "Nein, das Praktikum hat noch nicht begonnen.",
+      "Er hat kein Praktikum gemacht."
+    ]
+  },
+  {
+    "id": 34,
+    "question": "Was soll der Mann im Praktikum tun?",
+    "translation": "ماذا يجب على الرجل أن يفعل في التدريب العملي؟",
+    "correct_answer": "F",
+    "correct_option_index": 0,
+    "options": [
+      "Selbst etwas zu schreiben.",
+      "Nur zuzusehen.",
+      "Kaffee zu kochen."
+    ]
+  },
+  {
+    "id": 35,
+    "question": "Geht es in dem Text um die Kosten von Kindergeburtstagsfeiern?",
+    "translation": "هل يتعلق النص بتكاليف حفلات أعياد ميلاد الأطفال؟",
+    "correct_answer": "F",
+    "correct_option_index": 0,
+    "options": [
+      "Ja, genau darum geht es.",
+      "Nein, es geht um etwas anderes.",
+      "Es geht um Geschenke."
+    ]
+  },
+  {
+    "id": 36,
+    "question": "Wie organisieren Kinder ihre Geburtstagsfeiern?",
+    "translation": "كيف ينظم الأطفال حفلات أعياد ميلادهم؟",
+    "correct_answer": "F",
+    "correct_option_index": 0,
+    "options": [
+      "Sie organisieren sie allein.",
+      "Ihre Eltern organisieren alles.",
+      "Sie feiern gar nicht."
+    ]
+  },
+  {
+    "id": 37,
+    "question": "Ist Glücksspiel ein profitables Geschäft für Kinder?",
+    "translation": "هل المقامرة تجارة مربحة للأطفال؟",
+    "correct_answer": "F",
+    "correct_option_index": 0,
+    "options": [
+      "Ja, es ist ein profitables Geschäft.",
+      "Nein, es ist gefährlich.",
+      "Es ist verboten."
+    ]
+  },
+  {
+    "id": 38,
+    "question": "Was hat Glücksspiel mit Sucht zu tun?",
+    "translation": "ما علاقة المقامرة بالإدمان؟",
+    "correct_answer": "F",
+    "correct_option_index": 0,
+    "options": [
+      "Es steigert die Sucht.",
+      "Es hat nichts mit Sucht zu tun.",
+      "Es heilt Sucht."
+    ]
+  },
+  {
+    "id": 39,
+    "question": "Geht es beim Prinzip der Natur um Gleichheit in der Gesellschaft?",
+    "translation": "هل يتعلق مبدأ الطبيعة بالمساواة في المجتمع؟",
+    "correct_answer": "F",
+    "correct_option_index": 0,
+    "options": [
+      "Ja, um Gleichheit in der Gesellschaft.",
+      "Nein, um etwas anderes.",
+      "Um Ungleichheit."
+    ]
+  },
+  {
+    "id": 40,
+    "question": "Was ist wichtig für das Verständnis der französischen Sprache?",
+    "translation": "ما هو المهم لفهم اللغة الفرنسية؟",
+    "correct_answer": "F",
+    "correct_option_index": 0,
+    "options": [
+      "Ein Aufenthalt im Ausland.",
+      "Nur Grammatik lernen.",
+      "Filme schauen."
+    ]
+  },
+  {
+    "id": 41,
+    "question": "Was bieten Städte bezüglich Lebenshaltung und Mietkonsum?",
+    "translation": "ماذا تقدم المدن فيما يتعلق بتكاليف المعيشة والإيجار؟",
+    "correct_answer": "F",
+    "correct_option_index": 0,
+    "options": [
+      "Sie bieten Wohnraum zu angemessenen Preisen.",
+      "Sie bieten nur teuren Wohnraum.",
+      "Sie bieten keinen Wohnraum."
+    ]
+  },
+  {
+    "id": 42,
+    "question": "Kaufen alle Menschen nicht ?",
+    "translation": "هل يشتري جميع الناس بنفس القدر؟",
+    "correct_answer": "F",
+    "correct_option_index": 0,
+    "options": [
+      "Ja, alle kaufen .",
+      "Nein, nicht alle kaufen.",
+      "Nur reiche kaufen."
+    ]
+  }
+]

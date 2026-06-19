@@ -1,0 +1,530 @@
+[
+  {
+    "title": "Thema 1: Kinder Schule Zeiten",
+    "questions": [
+      {
+        "id": 1,
+        "question": "Wer sagt, dass Kinder selbst entscheiden können, ob sie früher gehen oder länger bleiben?",
+        "translation": "من يقول أن الأطفال يمكنهم أن يقرروا بأنفسهم ما إذا كانوا سيذهبون مبكراً أم سيبقون لفترة أطول؟",
+        "correct_option_index": 0,
+        "options": ["Lehrerin.", "Herr Mann.", "Moderatorin."],
+        "translation_options": ["المعلمة.", "السيد الرجل.", "المذيعة."]
+      },
+      {
+        "id": 2,
+        "question": "Wer sagt, dass es eine persönliche Entscheidung ist?",
+        "translation": "من يقول أنها قرار شخصي؟",
+        "correct_option_index": 0,
+        "options": ["Lehrerin.", "Herr Mann.", "Moderatorin."],
+        "translation_options": ["المعلمة.", "السيد الرجل.", "المذيعة."]
+      },
+      {
+        "id": 3,
+        "question": "Wer sagt, dass er am Morgen müde ist?",
+        "translation": "من يقول أنه متعب في الصباح؟",
+        "correct_option_index": 1,
+        "options": ["Lehrerin.", "Herr Mann.", "Moderatorin."],
+        "translation_options": ["المعلمة.", "السيد الرجل.", "المذيعة."]
+      },
+      {
+        "id": 4,
+        "question": "Wer sagt, dass Studien bewiesen haben, dass die Leistung der Schüler besser ist?",
+        "translation": "من يقول أن الدراسات أثبتت أن أداء الطلاب أفضل؟",
+        "correct_option_index": 1,
+        "options": ["Lehrerin.", "Herr Mann.", "Moderatorin."],
+        "translation_options": ["المعلمة.", "السيد الرجل.", "المذيعة."]
+      },
+      {
+        "id": 5,
+        "question": "Wer sagt, dass es sinnvoll ist?",
+        "translation": "من يقول أنه منطقي/معقول؟",
+        "correct_option_index": 2,
+        "options": ["Lehrerin.", "Herr Mann.", "Moderatorin."],
+        "translation_options": ["المعلمة.", "السيد الرجل.", "المذيعة."]
+      }
+    ]
+  },
+  {
+    "title": "Thema 2: Zwei Gäste Arbeit",
+    "questions": [
+      {
+        "id": 6,
+        "question": "Wer sagt, dass die Veranstaltungstermine ungünstig liegen?",
+        "translation": "من يقول أن مواعيد الفعاليات غير مناسبة؟",
+        "correct_option_index": 0,
+        "options": [
+          "Arbeiter Student (Fabian).",
+          "Student hat ein Kind (David).",
+          "Moderatorin."
+        ],
+        "translation_options": [
+          "الطالب العامل (فابيان).",
+          "الطالب لديه طفل (ديفيد).",
+          "المذيعة."
+        ]
+      },
+      {
+        "id": 7,
+        "question": "Wer sagt, dass Online-Lehrangebote erwünscht sind?",
+        "translation": "من يقول أن عروض التعليم عبر الإنترنت مرغوبة؟",
+        "correct_option_index": 0,
+        "options": [
+          "Arbeiter Student (Fabian).",
+          "Student hat ein Kind (David).",
+          "Moderatorin."
+        ],
+        "translation_options": [
+          "الطالب العامل (فابيان).",
+          "الطالب لديه طفل (ديفيد).",
+          "المذيعة."
+        ]
+      },
+      {
+        "id": 8,
+        "question": "Wer sagt, dass Beruf oder Kinder die Studienzeit verlängern?",
+        "translation": "من يقول أن العمل أو الأطفال يطيلون فترة الدراسة؟",
+        "correct_option_index": 2,
+        "options": [
+          "Arbeiter Student (Fabian).",
+          "Student hat ein Kind (David).",
+          "Moderatorin."
+        ],
+        "translation_options": [
+          "الطالب العامل (فابيان).",
+          "الطالب لديه طفل (ديفيد).",
+          "المذيعة."
+        ]
+      },
+      {
+        "id": 9,
+        "question": "Wer sagt, dass man lernt, strukturiert zu arbeiten?",
+        "translation": "من يقول أن الإنسان يتعلم العمل بشكل منظم؟",
+        "correct_option_index": 1,
+        "options": [
+          "Arbeiter Student (Fabian).",
+          "Student hat ein Kind (David).",
+          "Moderatorin."
+        ],
+        "translation_options": [
+          "الطالب العامل (فابيان).",
+          "الطالب لديه طفل (ديفيد).",
+          "المذيعة."
+        ]
+      },
+      {
+        "id": 10,
+        "question": "Wer sagt, dass Professoren der Praxisblick fehlt?",
+        "translation": "من يقول أن الأساتذة يفتقرون إلى النظرة العملية؟",
+        "correct_option_index": 2,
+        "options": [
+          "Arbeiter Student (Fabian).",
+          "Student hat ein Kind (David).",
+          "Moderatorin."
+        ],
+        "translation_options": [
+          "الطالب العامل (فابيان).",
+          "الطالب لديه طفل (ديفيد).",
+          "المذيعة."
+        ]
+      },
+      {
+        "id": 11,
+        "question": "Wer sagt, dass Praxiserfahrung das Studium bereichert?",
+        "translation": "من يقول أن الخبرة العملية تثري الدراسة؟",
+        "correct_option_index": 0,
+        "options": [
+          "Arbeiter Student (Fabian).",
+          "Student hat ein Kind (David).",
+          "Moderatorin."
+        ],
+        "translation_options": [
+          "الطالب العامل (فابيان).",
+          "الطالب لديه طفل (ديفيد).",
+          "المذيعة."
+        ]
+      },
+      {
+        "id": 12,
+        "question": "Wer sagt, dass Beruf oder Kinder die Studienzeit verlängern? (Moderatorin)",
+        "translation": "من يقول أن العمل أو الأطفال يطيلون فترة الدراسة؟ (المذيعة)",
+        "correct_option_index": 2,
+        "options": [
+          "Arbeiter Student (Fabian).",
+          "Student hat ein Kind (David).",
+          "Moderatorin."
+        ],
+        "translation_options": [
+          "الطالب العامل (فابيان).",
+          "الطالب لديه طفل (ديفيد).",
+          "المذيعة."
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Thema 3: Reise in Gruppen oder Einzel",
+    "questions": [
+      {
+        "id": 13,
+        "question": "Wer sagt, dass das Reisen alleine nicht immer sicher ist und manchmal gefährlich sein kann?",
+        "translation": "من يقول أن السفر لوحدك ليس آمناً دائماً وأحياناً يشكل خطراً؟",
+        "correct_option_index": 0,
+        "options": ["Journalist.", "Mädchen.", "Moderator."],
+        "translation_options": ["الصحفي.", "الفتاة.", "المذيع."]
+      },
+      {
+        "id": 14,
+        "question": "Wer sagt etwas zum Thema Reisen in Gruppen oder Einzel?",
+        "translation": "من يقول شيئاً عن موضوع السفر في مجموعات أو منفرداً؟",
+        "correct_option_index": 1,
+        "options": ["Journalist.", "Mädchen.", "Moderator."],
+        "translation_options": ["الصحفي.", "الفتاة.", "المذيع."]
+      },
+      {
+        "id": 15,
+        "question": "Wer sagt etwas zum Thema Reisen in Gruppen oder Einzel?",
+        "translation": "من يقول شيئاً عن موضوع السفر في مجموعات أو منفرداً؟",
+        "correct_option_index": 2,
+        "options": ["Journalist.", "Mädchen.", "Moderator."],
+        "translation_options": ["الصحفي.", "الفتاة.", "المذيع."]
+      },
+      {
+        "id": 16,
+        "question": "Wer sagt, dass einige Leute den Wert von Reiseveranstaltern nicht erkennen?",
+        "translation": "من يقول أن بعض الأشخاص لا يقدّرون قيمة منظمي الرحلات؟",
+        "correct_option_index": 1,
+        "options": ["Journalist.", "Mädchen.", "Moderator."],
+        "translation_options": ["الصحفي.", "الفتاة.", "المذيع."]
+      },
+      {
+        "id": 17,
+        "question": "Wer sagt, dass die Leute heutzutage nach besonderen Angeboten suchen?",
+        "translation": "من يقول أن الناس حالياً يبحثون عن العروض المميزة؟",
+        "correct_option_index": 1,
+        "options": ["Journalist.", "Mädchen.", "Moderator."],
+        "translation_options": ["الصحفي.", "الفتاة.", "المذيع."]
+      },
+      {
+        "id": 18,
+        "question": "Wer sagt etwas zum Thema Reisen in Gruppen oder Einzel?",
+        "translation": "من يقول شيئاً عن موضوع السفر في مجموعات أو منفرداً؟",
+        "correct_option_index": 0,
+        "options": ["Journalist.", "Mädchen.", "Moderator."],
+        "translation_options": ["الصحفي.", "الفتاة.", "المذيع."]
+      }
+    ]
+  },
+  {
+    "title": "Thema 4: Salz Nutzung in Deutschland",
+    "questions": [
+      {
+        "id": 19,
+        "question": "Wer sagt etwas über die Nutzung von Salz in Deutschland?",
+        "translation": "من يقول شيئاً عن استخدام الملح في ألمانيا؟",
+        "correct_option_index": 0,
+        "options": ["Ernährungsexpertin.", "Arzt.", "Moderator."],
+        "translation_options": ["خبيرة التغذية.", "الطبيب.", "المذيع."]
+      },
+      {
+        "id": 20,
+        "question": "Wer sagt etwas über die Nutzung von Salz in Deutschland?",
+        "translation": "من يقول شيئاً عن استخدام الملح في ألمانيا؟",
+        "correct_option_index": 0,
+        "options": ["Ernährungsexpertin.", "Arzt.", "Moderator."],
+        "translation_options": ["خبيرة التغذية.", "الطبيب.", "المذيع."]
+      },
+      {
+        "id": 21,
+        "question": "Wer sagt etwas über die Nutzung von Salz in Deutschland?",
+        "translation": "من يقول شيئاً عن استخدام الملح في ألمانيا؟",
+        "correct_option_index": 1,
+        "options": ["Ernährungsexpertin.", "Arzt.", "Moderator."],
+        "translation_options": ["خبيرة التغذية.", "الطبيب.", "المذيع."]
+      },
+      {
+        "id": 22,
+        "question": "Wer sagt etwas über die Nutzung von Salz in Deutschland?",
+        "translation": "من يقول شيئاً عن استخدام الملح في ألمانيا؟",
+        "correct_option_index": 2,
+        "options": ["Ernährungsexpertin.", "Arzt.", "Moderator."],
+        "translation_options": ["خبيرة التغذية.", "الطبيب.", "المذيع."]
+      },
+      {
+        "id": 23,
+        "question": "Wer sagt etwas über die Nutzung von Salz in Deutschland?",
+        "translation": "من يقول شيئاً عن استخدام الملح في ألمانيا؟",
+        "correct_option_index": 0,
+        "options": ["Ernährungsexpertin.", "Arzt.", "Moderator."],
+        "translation_options": ["خبيرة التغذية.", "الطبيب.", "المذيع."]
+      },
+      {
+        "id": 24,
+        "question": "Wer sagt etwas über die Nutzung von Salz in Deutschland?",
+        "translation": "من يقول شيئاً عن استخدام الملح في ألمانيا؟",
+        "correct_option_index": 1,
+        "options": ["Ernährungsexpertin.", "Arzt.", "Moderator."],
+        "translation_options": ["خبيرة التغذية.", "الطبيب.", "المذيع."]
+      }
+    ]
+  },
+  {
+    "title": "Thema 5: Wohnmöglichkeit - WG",
+    "questions": [
+      {
+        "id": 25,
+        "question": "Wer sagt etwas über die Wohnmöglichkeit WG?",
+        "translation": "من يقول شيئاً عن خيار السكن WG؟",
+        "correct_option_index": 0,
+        "options": ["Alte Frau.", "Student.", "Moderator."],
+        "translation_options": ["السيدة العجوز.", "الطالب.", "المذيع."]
+      },
+      {
+        "id": 26,
+        "question": "Wer sagt etwas über die Wohnmöglichkeit WG?",
+        "translation": "من يقول شيئاً عن خيار السكن WG؟",
+        "correct_option_index": 0,
+        "options": ["Alte Frau.", "Student.", "Moderator."],
+        "translation_options": ["السيدة العجوز.", "الطالب.", "المذيع."]
+      },
+      {
+        "id": 27,
+        "question": "Wer sagt etwas über die Wohnmöglichkeit WG?",
+        "translation": "من يقول شيئاً عن خيار السكن WG؟",
+        "correct_option_index": 1,
+        "options": ["Alte Frau.", "Student.", "Moderator."],
+        "translation_options": ["السيدة العجوز.", "الطالب.", "المذيع."]
+      },
+      {
+        "id": 28,
+        "question": "Wer sagt etwas über die Wohnmöglichkeit WG?",
+        "translation": "من يقول شيئاً عن خيار السكن WG؟",
+        "correct_option_index": 2,
+        "options": ["Alte Frau.", "Student.", "Moderator."],
+        "translation_options": ["السيدة العجوز.", "الطالب.", "المذيع."]
+      },
+      {
+        "id": 29,
+        "question": "Wer sagt etwas über die Wohnmöglichkeit WG?",
+        "translation": "من يقول شيئاً عن خيار السكن WG؟",
+        "correct_option_index": 1,
+        "options": ["Alte Frau.", "Student.", "Moderator."],
+        "translation_options": ["السيدة العجوز.", "الطالب.", "المذيع."]
+      },
+      {
+        "id": 30,
+        "question": "Wer sagt etwas über die Wohnmöglichkeit WG?",
+        "translation": "من يقول شيئاً عن خيار السكن WG؟",
+        "correct_option_index": 1,
+        "options": ["Alte Frau.", "Student.", "Moderator."],
+        "translation_options": ["السيدة العجوز.", "الطالب.", "المذيع."]
+      }
+    ]
+  },
+  {
+    "title": "Thema 6: Berufliche Selbstständige",
+    "questions": [
+      {
+        "id": 31,
+        "question": "Wer sagt etwas über berufliche Selbstständigkeit?",
+        "translation": "من يقول شيئاً عن الاستقلال الوظيفي؟",
+        "correct_option_index": 0,
+        "options": [
+          "Jung. Unternehmensberater.",
+          "Mädchen. Unternehmensberaterin.",
+          "Moderator."
+        ],
+        "translation_options": [
+          "شاب. مستشار شركات.",
+          "فتاة. مستشارة شركات.",
+          "المذيع."
+        ]
+      },
+      {
+        "id": 32,
+        "question": "Wer sagt etwas über berufliche Selbstständigkeit?",
+        "translation": "من يقول شيئاً عن الاستقلال الوظيفي؟",
+        "correct_option_index": 1,
+        "options": [
+          "Jung. Unternehmensberater.",
+          "Mädchen. Unternehmensberaterin.",
+          "Moderator."
+        ],
+        "translation_options": [
+          "شاب. مستشار شركات.",
+          "فتاة. مستشارة شركات.",
+          "المذيع."
+        ]
+      },
+      {
+        "id": 33,
+        "question": "Wer sagt etwas über berufliche Selbstständigkeit?",
+        "translation": "من يقول شيئاً عن الاستقلال الوظيفي؟",
+        "correct_option_index": 1,
+        "options": [
+          "Jung. Unternehmensberater.",
+          "Mädchen. Unternehmensberaterin.",
+          "Moderator."
+        ],
+        "translation_options": [
+          "شاب. مستشار شركات.",
+          "فتاة. مستشارة شركات.",
+          "المذيع."
+        ]
+      },
+      {
+        "id": 34,
+        "question": "Wer sagt etwas über berufliche Selbstständigkeit?",
+        "translation": "من يقول شيئاً عن الاستقلال الوظيفي؟",
+        "correct_option_index": 2,
+        "options": [
+          "Jung. Unternehmensberater.",
+          "Mädchen. Unternehmensberaterin.",
+          "Moderator."
+        ],
+        "translation_options": [
+          "شاب. مستشار شركات.",
+          "فتاة. مستشارة شركات.",
+          "المذيع."
+        ]
+      },
+      {
+        "id": 35,
+        "question": "Wer sagt etwas über berufliche Selbstständigkeit?",
+        "translation": "من يقول شيئاً عن الاستقلال الوظيفي؟",
+        "correct_option_index": 0,
+        "options": [
+          "Jung. Unternehmensberater.",
+          "Mädchen. Unternehmensberaterin.",
+          "Moderator."
+        ],
+        "translation_options": [
+          "شاب. مستشار شركات.",
+          "فتاة. مستشارة شركات.",
+          "المذيع."
+        ]
+      },
+      {
+        "id": 36,
+        "question": "Wer sagt etwas über berufliche Selbstständigkeit?",
+        "translation": "من يقول شيئاً عن الاستقلال الوظيفي؟",
+        "correct_option_index": 1,
+        "options": [
+          "Jung. Unternehmensberater.",
+          "Mädchen. Unternehmensberaterin.",
+          "Moderator."
+        ],
+        "translation_options": [
+          "شاب. مستشار شركات.",
+          "فتاة. مستشارة شركات.",
+          "المذيع."
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Thema 7: Ärzte Arbeitszeiten Stunden im Dorf oder auf dem Land",
+    "questions": [
+      {
+        "id": 37,
+        "question": "Wer sagt, dass die Arbeitszeit gesetzlich geregelt sein muss?",
+        "translation": "من يقول أن وقت العمل يجب أن يكون منظماً وفقاً للقانون؟",
+        "correct_option_index": 0,
+        "options": ["Expert.", "Landarzt.", "Moderator."],
+        "translation_options": ["الخبير.", "طبيب الريف.", "المذيع."]
+      },
+      {
+        "id": 38,
+        "question": "Wer sagt, dass der Umgang mit Patienten schwierig ist?",
+        "translation": "من يقول أن التعامل مع المرضى صعب؟",
+        "correct_option_index": 1,
+        "options": ["Expert.", "Landarzt.", "Moderator."],
+        "translation_options": ["الخبير.", "طبيب الريف.", "المذيع."]
+      },
+      {
+        "id": 39,
+        "question": "Wer sagt, dass die Zusammenarbeit mit einem anderen Arbeitspartner schwierig ist?",
+        "translation": "من يقول أن العمل مع شريك العمل الآخر صعب؟",
+        "correct_option_index": 1,
+        "options": ["Expert.", "Landarzt.", "Moderator."],
+        "translation_options": ["الخبير.", "طبيب الريف.", "المذيع."]
+      },
+      {
+        "id": 40,
+        "question": "Wer sagt, dass es heutzutage finanzielle Anreize für Ärzte gibt?",
+        "translation": "من يقول أنه حالياً توجد حوافز مادية للأطباء؟",
+        "correct_option_index": 2,
+        "options": ["Expert.", "Landarzt.", "Moderator."],
+        "translation_options": ["الخبير.", "طبيب الريف.", "المذيع."]
+      },
+      {
+        "id": 41,
+        "question": "Wer sagt, dass es gute wirtschaftliche Möglichkeiten für Ärzte gibt, um in Dörfern zu arbeiten?",
+        "translation": "من يقول أن هناك فرصاً اقتصادية جيدة للأطباء للعمل في القرى؟",
+        "correct_option_index": 0,
+        "options": ["Expert.", "Landarzt.", "Moderator."],
+        "translation_options": ["الخبير.", "طبيب الريف.", "المذيع."]
+      },
+      {
+        "id": 42,
+        "question": "Wer sagt, dass mehr Aufmerksamkeit der Medizin gewidmet werden sollte?",
+        "translation": "من يقول أنه يجب إيلاء المزيد من الاهتمام نحو الطب؟",
+        "correct_option_index": 1,
+        "options": ["Expert.", "Landarzt.", "Moderator."],
+        "translation_options": ["الخبير.", "طبيب الريف.", "المذيع."]
+      }
+    ]
+  },
+  {
+    "title": "Thema 8: Mobiles Arbeiten",
+    "questions": [
+      {
+        "id": 43,
+        "question": "Wer sagt etwas über mobiles Arbeiten?",
+        "translation": "من يقول شيئاً عن العمل المتنقل؟",
+        "correct_option_index": 0,
+        "options": ["Herr Teo.", "Frau Nina.", "Moderator."],
+        "translation_options": ["السيد تيو.", "السيدة نينا.", "المذيع."]
+      },
+      {
+        "id": 44,
+        "question": "Wer sagt etwas über mobiles Arbeiten?",
+        "translation": "من يقول شيئاً عن العمل المتنقل؟",
+        "correct_option_index": 2,
+        "options": ["Herr Teo.", "Frau Nina.", "Moderator."],
+        "translation_options": ["السيد تيو.", "السيدة نينا.", "المذيع."]
+      },
+      {
+        "id": 45,
+        "question": "Wer sagt etwas über mobiles Arbeiten?",
+        "translation": "من يقول شيئاً عن العمل المتنقل؟",
+        "correct_option_index": 1,
+        "options": ["Herr Teo.", "Frau Nina.", "Moderator."],
+        "translation_options": ["السيد تيو.", "السيدة نينا.", "المذيع."]
+      },
+      {
+        "id": 46,
+        "question": "Wer sagt etwas über mobiles Arbeiten?",
+        "translation": "من يقول شيئاً عن العمل المتنقل؟",
+        "correct_option_index": 0,
+        "options": ["Herr Teo.", "Frau Nina.", "Moderator."],
+        "translation_options": ["السيد تيو.", "السيدة نينا.", "المذيع."]
+      },
+      {
+        "id": 47,
+        "question": "Wer sagt etwas über mobiles Arbeiten?",
+        "translation": "من يقول شيئاً عن العمل المتنقل؟",
+        "correct_option_index": 0,
+        "options": ["Herr Teo.", "Frau Nina.", "Moderator."],
+        "translation_options": ["السيد تيو.", "السيدة نينا.", "المذيع."]
+      },
+      {
+        "id": 48,
+        "question": "Wer sagt etwas über mobiles Arbeiten?",
+        "translation": "من يقول شيئاً عن العمل المتنقل؟",
+        "correct_option_index": 1,
+        "options": ["Herr Teo.", "Frau Nina.", "Moderator."],
+        "translation_options": ["السيد تيو.", "السيدة نينا.", "المذيع."]
+      }
+    ]
+  }
+]

@@ -1,0 +1,535 @@
+{
+  "topics": [
+    {
+      "id": 1,
+      "title": {
+        "ar": "التدريب المهني المستمر",
+        "de": "Berufliche Weiterbildung"
+      },
+      "persons": [
+        {
+          "id": 1,
+          "opinion": {
+            "ar": "التدريب المستمر هو مسؤولية صاحب العمل، لأن الشركة هي التي تستفيد عندما يكون لدى موظفيها معرفة حديثة، ولذلك يجب على الشركة تنظيم وتكلفة التدريب.",
+            "de": "Weiterbildung ist Aufgabe des Arbeitgebers. Das Unternehmen profitiert, wenn seine Mitarbeiter über aktuelles Wissen verfügen, und das sollte das Unternehmen organisieren und bezahlen."
+          },
+          "correct_match": {
+            "ar": "التدريب المستمر هو مسؤولية صاحب العمل",
+            "de": "Weiterbildung ist Aufgabe des Arbeitgebers"
+          }
+        },
+        {
+          "id": 2,
+          "opinion": {
+            "ar": "التدريب المستمر هو عمل تجاري مربح. الكثير من الحديث عن ضرورة التدريب يأتي من مقدمي هذه الدورات الذين يكسبون المال منها، مثل الدورات وورش العمل. كلما زادت الدورات، زاد الربح.",
+            "de": "Weiterbildung ist ein lohnendes Geschäft. Ich glaube, dass das viele Reden über die Notwendigkeit von Fortbildung sehr stark von den Anbietern solcher Weiterbildungen gesteuert wird, die daran gut verdienen - mit Kursen, Workshops und allem Möglichen. Je mehr, desto höher der Gewinn."
+          },
+          "correct_match": {
+            "ar": "التدريب المستمر هو عمل تجاري مربح",
+            "de": "Weiterbildung ist ein lohnendes Geschäft"
+          }
+        },
+        {
+          "id": 3,
+          "opinion": {
+            "ar": "المؤهل يحمي من البطالة. بما أنه لا توجد وظائف آمنة اليوم، فإن التدريب المستمر مهم بشكل مضاعف. فهو يوفر فرصة للعثور على وظيفة جديدة بسرعة بعد الفصل.",
+            "de": "Qualifikation schützt vor Arbeitslosigkeit. Da es heute keine sicheren Arbeitsplätze mehr gibt, ist Weiterbildung doppelt so wichtig. Sie bietet die Chance, nach einer Kündigung schnell wieder eine Stelle zu bekommen."
+          },
+          "correct_match": {
+            "ar": "المؤهل يحمي من البطالة",
+            "de": "Qualifikation schützt vor Arbeitslosigkeit"
+          }
+        },
+        {
+          "id": 4,
+          "opinion": {
+            "ar": "التدريب المستمر هو أكثر من مجرد تعليم مهني. من المؤسف أن الناس يربطون التدريب فقط بالحياة العملية. في بعض الولايات الألمانية هناك إجازات تعليمية مدفوعة الأجر في مواضيع تعزز التعليم العام، مثل حماية البيئة أو الأدب.",
+            "de": "Weiterbildung ist mehr als berufliche Bildung. Es ist schade, dass man Weiterbildung nur mit dem Arbeitsleben verbindet. In einigen Bundesländern gibt es bezahlten Bildungsurlaub zu Themen, die die Allgemeinbildung fördern, zum Beispiel Umweltschutz oder Literatur."
+          },
+          "correct_match": {
+            "ar": "التدريب المستمر هو أكثر من مجرد تعليم مهني",
+            "de": "Weiterbildung ist mehr als berufliche Bildung"
+          }
+        },
+        {
+          "id": 5,
+          "opinion": {
+            "ar": "يجب على المرء أن يتكيف مع التغيرات المجتمعية. مع المهنة كما هو الحال مع معظم الأشياء في الحياة: كل شيء يتغير ويجب علينا التكيف مع هذه التغييرات حتى لا نفوت الفرصة.",
+            "de": "Man muss sich an den Gesellschaftswandel anpassen. Mit dem Beruf ist es wie mit den meisten anderen Dingen im Leben: Alles ändert sich und wir müssen uns auf diese Veränderungen einstellen, um den Anschluss nicht zu verpassen."
+          },
+          "correct_match": {
+            "ar": "يجب على المرء أن يتكيف مع التغيرات المجتمعية",
+            "de": "Man muss sich an den Gesellschaftswandel anpassen"
+          }
+        },
+        {
+          "id": 6,
+          "opinion": {
+            "ar": "التدريب المستمر مهم للمسيرة المهنية. يجب استثمار التدريب لأنه يساعد على التقدم والبقاء على اطلاع دائم.",
+            "de": "Weiterbildung ist wichtig für die Karriere. Man muss in Weiterbildung investieren, denn sie hilft, vorwärts zu kommen und aktuell zu bleiben."
+          },
+          "correct_match": {
+            "ar": "التدريب المستمر مهم للمسيرة المهنية",
+            "de": "Weiterbildung ist wichtig für die Karriere"
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": {
+        "ar": "عمليات التجميل",
+        "de": "Schönheitsoperationen"
+      },
+      "persons": [
+        {
+          "id": 1,
+          "opinion": {
+            "ar": "في حالات المشاكل النفسية، يمكن لعمليات التجميل أن تساعد. هناك أشخاص يعانون من مظهرهم. غالباً ما يتم السخرية منهم منذ الطفولة بسبب آذان كبيرة أو ما شابه ذلك. مع مرور الوقت يصابون بالاكتئاب ويتجنبون التواصل الاجتماعي. في مثل هذه الحالات أعتقد أن العملية مفيدة.",
+            "de": "Bei psychischen Problemen können Schönheitsoperationen helfen. Es gibt Leute, die unter ihrem Aussehen leiden. Oft wurden sie wegen zu großer Ohren oder Ähnlichem schon als Kind geärgert. Mit der Zeit bekommen sie Depressionen und vermeiden soziale Kontakte. In solchen Fällen finde ich eine Operation sinnvoll."
+          },
+          "correct_match": {
+            "ar": "في حالات المشاكل النفسية، يمكن لعمليات التجميل أن تساعد",
+            "de": "Bei psychischen Problemen können Schönheitsoperationen helfen"
+          }
+        },
+        {
+          "id": 2,
+          "opinion": {
+            "ar": "يجري الناس عمليات تجميل لأسباب تنافسية. أثبتت الدراسات أن المظهر الجيد يحقق مزايا في الحياة المهنية والخاصة. الأشخاص الجميلون هم أكثر نجاحاً. لذلك يخضع الشخص لعملية تجميل ليتفوق على المنافسين، للحصول على وظيفة أفضل، أو دور سينمائي أفضل، أو زوج أكثر ثراءً.",
+            "de": "Man lässt sich aus Konkurrenzgründen operieren. Untersuchungen haben ergeben, dass gutes Aussehen in Beruf und Privatleben Vorteile bringt. Schöne Menschen sind erfolgreicher. Also lässt sich jemand operieren, um die Rivalen zu überholen, um den besseren Job, die bessere Filmrolle oder den reicheren Mann zu bekommen."
+          },
+          "correct_match": {
+            "ar": "يجري الناس عمليات تجميل لأسباب تنافسية",
+            "de": "Man lässt sich aus Konkurrenzgründen operieren"
+          }
+        },
+        {
+          "id": 3,
+          "opinion": {
+            "ar": "كل شخص هو جميل في الأساس. لا يوجد إنسان قبيح. هذا قد يتم التلقين له لأنه في وقت معين يسود معيار جمال معين. يجب على المرء أن يتعلم تصفيف شعره وارتداء ملابسه وفقاً لنوعه. كل شخص يبدو جيداً، حتى بدون إجراء عملية تجميل.",
+            "de": "Jeder Mensch ist im Prinzip schön. Kein Mensch ist hässlich. Das wird einem vielleicht eingeredet, weil zu einer bestimmten Zeit ein bestimmtes Schönheitsideal gilt. Man muss nur lernen, sich seinem Typ entsprechend zu frisieren und zu kleiden. Jeder sieht gut aus, auch ohne sich einer Operation zu unterziehen."
+          },
+          "correct_match": {
+            "ar": "كل شخص هو جميل في الأساس",
+            "de": "Jeder Mensch ist im Prinzip schön"
+          }
+        },
+        {
+          "id": 4,
+          "opinion": {
+            "ar": "عمليات التجميل صحيحة في حالات التشوهات. يجب النظر إلى عمليات التجميل بشكل متمايز. من يريد فقط التخلص من الدهون فعليه بممارسة الرياضة. ولكن من أصيب بإصابة خطيرة في وجهه مثلاً بسبب حادث أو ولد بعيب خلقي، فيجب مساعدته بعملية جراحية لكي يتمكن من عيش حياة طبيعية.",
+            "de": "Schönheitsoperationen sind bei Missgestaltungen richtig. Schönheitsoperationen muss man differenziert sehen. Wer nur Fett loswerden will, sollte lieber Sport treiben. Aber wer zum Beispiel durch einen Unfall im Gesicht schwer verletzt wurde oder mit einem Defekt geboren wurde, dem muss man mit einer Operation helfen, damit er ein normales Leben führen kann."
+          },
+          "correct_match": {
+            "ar": "عمليات التجميل صحيحة في حالات التشوهات",
+            "de": "Schönheitsoperationen sind bei Missgestaltungen richtig"
+          }
+        },
+        {
+          "id": 5,
+          "opinion": {
+            "ar": "العمليات بسبب معيار جمالي سائد حالياً هي مرفوضة. أحياناً تكون الأنوف الرومانية موضة، وأحياناً الأنوف الصغيرة المدببة. أحياناً يجد الناس الصدر الكبير مثيراً، وأحياناً الصغير. من الجنون أن يضع المرء نفسه على طاولة العمليات بسبب موضة. يجب على الأطباء رفض مثل هذه العمليات، لكنهم يكسبون المال منها.",
+            "de": "Operationen wegen eines aktuellen Schönheitsideales sind abzulehnen. Mal sind römische Nasen modern, mal kleine Stupsnasen. Mal findet man große Busen sexy, mal kleine. Es ist doch verrückt, sich wegen einer Mode auf den OP-Tisch zu legen. Ärzte müssten zu solchen Operationen Nein sagen, aber sie verdienen ja Geld damit."
+          },
+          "correct_match": {
+            "ar": "العمليات بسبب معيار جمالي سائد حالياً هي مرفوضة",
+            "de": "Operationen wegen eines aktuellen Schönheitsideales sind abzulehnen"
+          }
+        },
+        {
+          "id": 6,
+          "opinion": {
+            "ar": "الوجه الطبيعي يظهر شيئاً من شخصية الإنسان. يقال إن العيون هي مرآة الروح، وأعتقد أن وجهنا يعبر عن ما نحن عليه. عندما يتم التلاعب فيه بالجراحة، يتم إخفاء الشخصية ونصبح مجرد قناع أمامنا.",
+            "de": "Das natürliche Gesicht zeigt etwas vom Charakter der Person. Es heißt, die Augen sind der Spiegel der Seele und ich denke, unser Gesicht drückt aus, was für ein Mensch wir sind. Wenn man da rumoperiert, wird die Persönlichkeit versteckt und wir sehen eben nur noch eine Maske vor uns."
+          },
+          "correct_match": {
+            "ar": "الوجه الطبيعي يظهر شيئاً من شخصية الإنسان",
+            "de": "Das natürliche Gesicht zeigt etwas vom Charakter der Person"
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": {
+        "ar": "السكن / المنزل المثالي",
+        "de": "Wohnmini / Das ideale Zuhause"
+      },
+      "persons": [
+        {
+          "id": 1,
+          "opinion": {
+            "ar": "الناس بحاجة إلى التفكير. الشخص الذي يعمل في التصميم الجرافيكي. الكلمات المفتاحية: الجدران.",
+            "de": "Menschen brauchen zu denken. Die Person, die im Graphic Design arbeitet. Schlüsselwörter: die Wände."
+          },
+          "correct_match": {
+            "ar": "الناس بحاجة إلى التفكير والجدران مهمة في التصميم",
+            "de": "Menschen brauchen zu denken, die Wände sind wichtig im Design"
+          }
+        },
+        {
+          "id": 2,
+          "opinion": {
+            "ar": "حرية الشباب. أنا مع شراء منزل، لكن في بداية حياتي أحب أسافر وأذهب إلى السينما. الاستثمار، شراء منزل، سينما.",
+            "de": "Freiheit der Jugend. Ich bin für den Kauf eines Hauses, aber am Anfang meines Lebens reise ich gerne und gehe ins Kino. Investition, Haus kaufen, Kino."
+          },
+          "correct_match": {
+            "ar": "أنا مع شراء منزل لكن في البداية أحب السفر والسينما",
+            "de": "Ich bin für Hauskauf, aber am Anfang lieber Reisen und Kino"
+          }
+        },
+        {
+          "id": 3,
+          "opinion": {
+            "ar": "الامتلاك - سلوك الامتلاك قديم. يجب وضع أشياء جميلة في المنزل. الكلمات المفتاحية: أشياء جميلة، جيل متنقل، حلول.",
+            "de": "Besitzen - Besitzverhalten ist veraltet. Man sollte schöne Dinge ins Haus stellen. Schlüsselwörter: schöne Dinge, unterwegs zu Generation, Lösungen."
+          },
+          "correct_match": {
+            "ar": "سلوك الامتلاك قديم، يجب وضع أشياء جميلة في المنزل",
+            "de": "Besitzverhalten ist veraltet, man sollte schöne Dinge ins Haus stellen"
+          }
+        },
+        {
+          "id": 4,
+          "opinion": {
+            "ar": "البيوت الصغيرة تشكل تحدياً للعائلات التي لديها أطفال كثيرون. لا أفهم كيف يمكن للناس العيش في منزل صغير، خاصة الذين لديهم أطفال. ما يكفي من الرفاهية.",
+            "de": "Kleine Häuser stellen eine Herausforderung für Familien dar, die viele Kinder haben. Ich verstehe nicht, wie Menschen in einem kleinen Haus leben können, besonders diejenigen, die Kinder haben. Ausreichend Luxus."
+          },
+          "correct_match": {
+            "ar": "لا أفهم كيف يسكن الناس في بيت صغير خاصة الذين لديهم أطفال",
+            "de": "Ich verstehe nicht, wie Menschen in einem kleinen Haus leben können, besonders mit Kindern"
+          }
+        },
+        {
+          "id": 5,
+          "opinion": {
+            "ar": "الحياة بدون رفاهية. من تحدث عن المعاش، المتقاعدين. يفضل أن يعيش في منزل حيث يكون أكثر سعادة. ما يكفي من الرفاهية.",
+            "de": "Leben ohne Luxus. Derjenige, der über Rente, Rentner sprach. Er lebt lieber in einem Haus, wo er glücklicher ist. Ausreichend Luxus."
+          },
+          "correct_match": {
+            "ar": "يفضل العيش في منزل حيث يكون أكثر سعادة، حتى بدون رفاهية",
+            "de": "Lieber in einem Haus leben, wo man glücklicher ist, auch ohne Luxus"
+          }
+        },
+        {
+          "id": 6,
+          "opinion": {
+            "ar": "أماكن للأشياء الجميلة. الشخص الذي قال إن الناس الذين يتزوج أبناؤهم لديهم مكان كبير للأشياء الجميلة. يجب أن يلعب مع الأطفال. ما يكفي من الرفاهية.",
+            "de": "Plätze für die schönen Dinge. Die Person sagte, dass Menschen, deren Kinder heiraten, einen großen Platz für schöne Dinge haben. Man sollte mit Kindern spielen. Ausreichend Luxus."
+          },
+          "correct_match": {
+            "ar": "الناس الذين يتزوج أبناؤهم لديهم مكان كبير للأشياء الجميلة",
+            "de": "Menschen, deren Kinder heiraten, haben einen großen Platz für schöne Dinge"
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": {
+        "ar": "المثل الأعلى أو القدوة",
+        "de": "Idol oder Vorbild"
+      },
+      "persons": [
+        {
+          "id": 1,
+          "name": "Marako",
+          "opinion": {
+            "ar": "لا أحد كامل / لا أحد بدون أخطاء. لا يوجد إنسان كامل، ويجب أن يُرى كيف يدمج الناس الجانب المظلم من أنفسهم.",
+            "de": "Niemand ist perfekt / ist ohne Fehler. Kein Mensch ist perfekt, und es sollte gesehen werden, wie Menschen mit dem dunklen Aspekt ihrer selbst umgehen."
+          },
+          "correct_match": {
+            "ar": "لا أحد كامل / لا أحد بدون أخطاء",
+            "de": "Niemand ist perfekt / ist ohne Fehler"
+          }
+        },
+        {
+          "id": 2,
+          "name": "Daniel",
+          "opinion": {
+            "ar": "لدينا هوية للجميع. يجب على المرء أن يبقى واقعياً. نقاط الضعف قد تكون غير جميلة لكن يجب الاعتراف بها.",
+            "de": "Wir haben eine Identität für alle. Man muss real bleiben. Schwächen sind vielleicht unschön, aber man muss sie erkennen."
+          },
+          "correct_match": {
+            "ar": "يجب على المرء أن يبقى واقعياً ويعترف بنقاط ضعفه",
+            "de": "Man muss real bleiben und seine Schwächen erkennen"
+          }
+        },
+        {
+          "id": 3,
+          "name": "Tugba",
+          "opinion": {
+            "ar": "البيئة / المحيط المشترك يجمع. الشخص يقول إنه يجب على المرء أن يبحث عن شخص نشأ في نفس بيئته الاجتماعية ليكون قدوة له. النجاح المشترك.",
+            "de": "Umgebung / gemeinsames Umfeld verbindet. Die Person sagt, dass man sich jemanden suchen sollte, der im gleichen sozialen Umfeld aufgewachsen ist, um ein Vorbild zu haben. Gemeinsamer Erfolg."
+          },
+          "correct_match": {
+            "ar": "يجب أن تكون القدوة من نفس البيئة الاجتماعية",
+            "de": "Das Vorbild sollte aus dem gleichen sozialen Umfeld kommen"
+          }
+        },
+        {
+          "id": 4,
+          "name": "Merle",
+          "opinion": {
+            "ar": "الظروف – المال – الأمور المالية. شخص يقول إنه يجب على المرء أن يكون قدوة حسنة لنفسه، وأن يكون في نفس الظروف المالية.",
+            "de": "Verhältnisse – Geld – Finanzielles. Eine Person sagt, dass man mit gutem Beispiel vorangehen sollte, dass man in der gleichen finanziellen Situation ist."
+          },
+          "correct_match": {
+            "ar": "يجب أن تكون القدوة في نفس الظروف المالية",
+            "de": "Das Vorbild sollte in den gleichen finanziellen Verhältnissen sein"
+          }
+        },
+        {
+          "id": 5,
+          "name": "Lili",
+          "opinion": {
+            "ar": "يجب أن يكون للناس في مراحل الحياة المختلفة مثل أعلى مختلفة. الشخص الذي قال إنه يجب على الإنسان أن يتخذ القرار المناسب في مراحل الحياة المختلفة، وإلا سيبقى في نفس الوضع.",
+            "de": "Menschen in verschiedenen Lebensphasen sollten unterschiedliche Idole haben. Die Person sagte, dass man in verschiedenen Lebensphasen die richtige Entscheidung treffen sollte, sonst bleibt man in der gleichen Situation."
+          },
+          "correct_match": {
+            "ar": "في كل مرحلة عمرية يجب أن يكون قدوة مختلفة",
+            "de": "In jeder Lebensphase sollte man ein anderes Vorbild haben"
+          }
+        },
+        {
+          "id": 6,
+          "name": "Klara",
+          "opinion": {
+            "ar": "وظيفة / ليس لديه اهتمام بالمثل العليا. لا يمكن للإنسان أن يتحكم في ظروف حياته دائماً، ويجب أن يتكيف مع المواقف المختلفة.",
+            "de": "Funktion / hat keine Interesse an Idolen. Man kann nicht immer die Umstände seines Lebens kontrollieren und muss sich an verschiedene Situationen anpassen."
+          },
+          "correct_match": {
+            "ar": "ليس لديه اهتمام بالمثل العليا، بل يجب التكيف مع المواقف",
+            "de": "Hat kein Interesse an Idolen, man muss sich an Situationen anpassen"
+          }
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": {
+        "ar": "مجموعة سكنية مشتركة",
+        "de": "WG (Wohngemeinschaft)"
+      },
+      "persons": [
+        {
+          "id": 1,
+          "opinion": {
+            "ar": "الدخل المستقر والاعتماد على النفس. يجب على الشخص أن يكسب ماله بنفسه وأن يقف على قدميه. ومن المهم أن يسافر بأمواله الخاصة لاحقاً.",
+            "de": "Unabhängig und eigenes Einkommen. Man sollte sein Geld selbst verdienen und auf eigenen Beinen stehen. Es ist wichtig, später mit eigenem Geld zu reisen."
+          },
+          "correct_match": {
+            "ar": "الدخل المستقر والاعتماد على النفس",
+            "de": "Unabhängig und eigenes Einkommen"
+          }
+        },
+        {
+          "id": 2,
+          "opinion": {
+            "ar": "الاستعداد للمساعدة مقابل السكن. يجب على الشخص أن يعيش مع كبار السن ويقوم بالأعمال المنزلية لهم، وبذلك لا يدفع إيجاراً.",
+            "de": "Hilfsbereitschaft gegen Wohnen. Man sollte mit alten Menschen zusammenleben und den Haushalt für sie machen, damit man keine Miete zahlen muss."
+          },
+          "correct_match": {
+            "ar": "الاستعداد للمساعدة مقابل السكن",
+            "de": "Hilfsbereitschaft gegen Wohnen"
+          }
+        },
+        {
+          "id": 3,
+          "opinion": {
+            "ar": "العيش بمفردك يجعلك سعيداً. يجب أن يكون لكل شخص بيئته الخاصة، وهذا غير ممكن في مجموعة سكنية مشتركة.",
+            "de": "Alleinleben macht glücklich. Jeder sollte seine eigene private Umgebung haben, und das ist in einer WG nicht möglich."
+          },
+          "correct_match": {
+            "ar": "العيش بمفردك يجعلك سعيداً",
+            "de": "Alleinleben macht glücklich"
+          }
+        },
+        {
+          "id": 4,
+          "opinion": {
+            "ar": "مجموعة السكن المشترك ليست عائلة. إذا لم يكن لدى المرء مشكلة مع إخوته، فلماذا يجب عليه العيش في مجموعة سكنية مشتركة؟",
+            "de": "Eine Wohngemeinschaft ist keine Familie. Wenn man kein Problem mit seinen Geschwistern hat, warum sollte man dann in einer WG wohnen?"
+          },
+          "correct_match": {
+            "ar": "مجموعة السكن المشترك ليست عائلة",
+            "de": "Eine Wohngemeinschaft ist keine Familie"
+          }
+        },
+        {
+          "id": 5,
+          "opinion": {
+            "ar": "العيش بمفردك دون أن تشعر بالوحدة. يجب على الشخص أن يعيش في منزل بحيث يمكنه أن يكون وحيداً ويتحدث مع الآخرين متى أراد.",
+            "de": "Allein leben ohne einsam zu sein. Man sollte in einer Wohnung leben, in der man allein sein kann, aber auch mit anderen sprechen kann, wann man will."
+          },
+          "correct_match": {
+            "ar": "العيش بمفردك دون أن تشعر بالوحدة",
+            "de": "Allein leben ohne einsam zu sein"
+          }
+        },
+        {
+          "id": 6,
+          "opinion": {
+            "ar": "الدراسة أهم من شكل السكن. لماذا يمكن للمرء أن يعيش؟ يجب على الناس أن يعملوا بعد شهر مايو (في الأزمة).",
+            "de": "Studieren ist wichtiger als die Wohnform. Warum kann man leben? Die Menschen müssen nach Mai arbeiten (in der Krise)."
+          },
+          "correct_match": {
+            "ar": "الدراسة أهم من شكل السكن",
+            "de": "Studieren ist wichtiger als Wohnform"
+          }
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": {
+        "ar": "الإنجاز الرياضي / الدخل الخارق في الرياضة الاحترافية",
+        "de": "Sportleistung / super Verdienst im Profisport"
+      },
+      "persons": [
+        {
+          "id": 1,
+          "opinion": {
+            "ar": "يجب مكافأة الأداء. لتقديم أداء عالي المستوى، يجب على المرء أن يتدرب بجد، ويراقب وزنه دائماً، ولديه القليل من وقت الفراغ. من الواضح أن المرء يريد مقابل هذا الجهد.",
+            "de": "Leistung muss belohnt werden. Um Spitzenleistungen zu bringen, muss man hart trainieren, immer auf sein Gewicht achten, hat nur ganz wenig Freizeit. Klar, dass man für diesen Aufwand eine Gegenleistung will."
+          },
+          "correct_match": {
+            "ar": "يجب مكافأة الأداء",
+            "de": "Leistung muss belohnt werden"
+          }
+        },
+        {
+          "id": 2,
+          "opinion": {
+            "ar": "الرياضات تُقيّم بشكل مختلف. في الأساس لا يهمني ما يكسبه الرياضي المحترف. لكن ما أجده غير عادل هو أن لاعب الوثب العالي أو الكرة الطائرة يكسب أقل بكثير من نجم التنس أو الملاكم. الجميع يقدمون أداءً رائعاً.",
+            "de": "Sportarten werden unterschiedlich bewertet. Im Grunde ist mir egal, was ein Profisportler verdient. Was ich aber ungerecht finde, ist, dass zum Beispiel ein Hochspringer oder Volleyballer viel weniger verdient als ein Tennissstar oder Boxer. Alle zeigen doch tolle Leistungen."
+          },
+          "correct_match": {
+            "ar": "الرياضات تُقيّم بشكل مختلف",
+            "de": "Sportarten werden unterschiedlich bewertet"
+          }
+        },
+        {
+          "id": 3,
+          "opinion": {
+            "ar": "الرياضيون المحترفون يكسبون فقط لعدة سنوات. لا يجب أن ننسى أن مسيرة الرياضي المحترف محدودة بفترة قصيرة. من الذي يقدم أداءً عالياً في سن 35؟",
+            "de": "Profisportler verdienen nur wenige Jahre. Man darf nicht vergessen, dass die Karriere von Profis auf eine kurze Zeit beschränkt ist. Wer bringt denn noch mit 35 Jahren Spitzenleistungen?"
+          },
+          "correct_match": {
+            "ar": "الرياضيون المحترفون يكسبون فقط لعدة سنوات",
+            "de": "Profisportler verdienen nur wenige Jahre"
+          }
+        },
+        {
+          "id": 4,
+          "opinion": {
+            "ar": "العلاقة بين الأداء والدخل غير صحيحة. حسناً، اللاعب المحترف الجيد يجب أن يكسب أجراً جيداً. لكن هل يقدم لاعب كرة القدم حقاً أكثر بكثير من عامل البناء؟ 5 ملايين يورو مقابل 25 ألف يورو. لا أعرف!",
+            "de": "Das Verhältnis von Leistung und Verdienst stimmt nicht. Okay, ein guter Profi sollte auch gut bezahlt werden. Aber leistet ein Fußballer wirklich so viel mehr als ein Bauarbeiter? 5 Millionen Euro zu 25.000 Euro. Ich weiß ja nicht!"
+          },
+          "correct_match": {
+            "ar": "العلاقة بين الأداء والدخل غير صحيحة",
+            "de": "Das Verhältnis von Leistung und Verdienst stimmt nicht"
+          }
+        },
+        {
+          "id": 5,
+          "opinion": {
+            "ar": "الدخل المرتفع يؤدي إلى الغش. لأنه يمكن كسب الكثير في الرياضة الاحترافية، يتم الغش كثيراً هناك. سيكون المرء غبياً حقاً إذا كان صادقاً بينما يستخدم الجميع المنشطات.",
+            "de": "Höher Verdienst führt zum Betrug. Weil im Profisport so gut verdient werden kann, wird dort auch so viel betrogen. Man wäre ja echt blöd, ehrlich zu sein, wenn alle anderen zu Dopingmitteln greifen."
+          },
+          "correct_match": {
+            "ar": "الدخل المرتفع يؤدي إلى الغش",
+            "de": "Höher Verdienst führt zum Betrug"
+          }
+        },
+        {
+          "id": 6,
+          "opinion": {
+            "ar": "رياضة الهواة مهملة. عندما ننظر دائماً فقط إلى المحترفين الخارقين، ننسى بسهولة كم هو أكثر أهمية تعزيز الرياضة للجميع. المال الذي يحصل عليه رياضيو النخبة يجب استثماره بشكل أفضل في الصالات الرياضية وحمامات السباحة.",
+            "de": "Der Breitensport wird vernachlässigt. Wenn man immer nur auf die Super-Profis schaut, vergisst man leicht, wie viel wichtiger es wäre, den Sport für alle zu fördern. Das Geld, das Spitzensportler bekommen, sollte besser in Turnhallen und Schwimmbäder gesteckt werden."
+          },
+          "correct_match": {
+            "ar": "رياضة الهواة مهملة",
+            "de": "Der Breitensport wird vernachlässigt"
+          }
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": {
+        "ar": "ظروف العمل وإنتاجية الموظفين",
+        "de": "Arbeitsbedingungen und Mitarbeiterproduktivität"
+      },
+      "persons": [
+        {
+          "id": 1,
+          "opinion": {
+            "ar": "مقدار المرونة يعتمد على طبيعة العمل. من يعمل في مجال الإنتاج، فالأمر مختلف.",
+            "de": "Das Maß der Flexibilität hängt von der Tätigkeit ab. Wer im Produktionsbereich arbeitet, ist anders."
+          },
+          "correct_match": {
+            "ar": "مقدار المرونة يعتمد على طبيعة العمل",
+            "de": "Das Maß der Flexibilität hängt von der Tätigkeit ab"
+          }
+        },
+        {
+          "id": 2,
+          "opinion": {
+            "ar": "أوقات الحضور الثابتة في المكتب تتعارض مع العولمة والزملاء الدوليين.",
+            "de": "Feste Anwesenheitszeiten im Büro widersprechen der Globalisierung und internationalen Kollegen."
+          },
+          "correct_match": {
+            "ar": "أوقات الحضور الثابتة في المكتب تتعارض مع العولمة",
+            "de": "Feste Anwesenheitszeit im Büro widerspricht Globalisierung"
+          }
+        },
+        {
+          "id": 3,
+          "opinion": {
+            "ar": "الأمر يتعلق بالنتيجة، وليس بالجلوس في المكتب. ليس فقط الجلوس على المكتب.",
+            "de": "Es geht um das Resultat, nicht um die Anwesenheit im Büro. Nicht nur am Tisch sitzen."
+          },
+          "correct_match": {
+            "ar": "الأمر يتعلق بالنتيجة وليس بالحضور في المكتب",
+            "de": "Es geht um Resultat, nicht um Büro Anwesenheit"
+          }
+        },
+        {
+          "id": 4,
+          "opinion": {
+            "ar": "القوى العاملة الجيدة تريد نموذج عمل مرن. لجذب الأشخاص المؤهلين.",
+            "de": "Gute Arbeitskräfte wollen ein flexibles Arbeitsmodell. Um qualifizierte Leute zu gewinnen."
+          },
+          "correct_match": {
+            "ar": "القوى العاملة الجيدة تريد نموذج عمل مرن",
+            "de": "Gute Arbeitskräfte wollen ein flexibles Arbeitsmodell"
+          }
+        },
+        {
+          "id": 5,
+          "opinion": {
+            "ar": "سير العمل يتطلب أن تكون متاحاً في أي وقت وفي أي مكان.",
+            "de": "Der Betriebsablauf erfordert, dass man jederzeit und überall erreichbar sein muss."
+          },
+          "correct_match": {
+            "ar": "سير العمل يتطلب التوفر في أي وقت وفي أي مكان",
+            "de": "Der Betriebsablauf erfordert, jederzeit und überall erreichbar zu sein"
+          }
+        },
+        {
+          "id": 6,
+          "opinion": {
+            "ar": "العمل من المنزل يتطلب تخطيطاً جيداً وتنظيماً.",
+            "de": "Arbeit von zu Hause erfordert gute Planung und Organisation."
+          },
+          "correct_match": {
+            "ar": "العمل من المنزل يتطلب تخطيطاً جيداً",
+            "de": "Arbeit von zuhause, gute Planung"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,316 @@
+{
+  "topics": [
+    {
+      "id": 1,
+      "title": {
+        "ar": "المعارض في ألمانيا",
+        "de": "Messen in Deutschland"
+      },
+      "story": {
+        "ar": "كأم، العصر اللي نعيشه معاها بيكون عصرها الذهبي. للأسف، أخيراً بتتوفى. وبعدين زيارتك لها في المقابر كأنك زائر للمعارض الألمانية. وهذا عامل مهم يخليك تزورها دائماً.",
+        "de": "Als Mutter, die Zeit, die wir mit ihr leben, ist ihre Blütezeit. Leider stirbt sie endlich. Und dann ist dein Besuch auf dem Friedhof, als ob du ein Besucher der deutschen Messen wärst. Und das ist ein wichtiger Faktor, dass du sie immer besuchst."
+      },
+      "words_in_order": [
+        {
+          "position": 1,
+          "german": "Als Mutter",
+          "arabic": "كأم",
+          "context_ar": "كأم، العصر اللي نعيشه معاها...",
+          "context_de": "Als Mutter, die Zeit, die wir mit ihr leben..."
+        },
+        {
+          "position": 2,
+          "german": "Blütezeit",
+          "arabic": "عصرها الذهبي",
+          "context_ar": "بيكون عصرها الذهبي",
+          "context_de": "ist ihre Blütezeit"
+        },
+        {
+          "position": 3,
+          "german": "Endlich",
+          "arabic": "أخيراً",
+          "context_ar": "للأسف، أخيراً بتتوفى",
+          "context_de": "Leider stirbt sie endlich"
+        },
+        {
+          "position": 4,
+          "german": "Besucher",
+          "arabic": "زائر",
+          "context_ar": "زيارتك لها كأنك زائر",
+          "context_de": "als ob du ein Besucher wärst"
+        },
+        {
+          "position": 5,
+          "german": "Deutsche Messen",
+          "arabic": "المعارض الألمانية",
+          "context_ar": "للمعارض الألمانية",
+          "context_de": "der deutschen Messen"
+        },
+        {
+          "position": 6,
+          "german": "Faktor",
+          "arabic": "عامل مهم",
+          "context_ar": "وهذا عامل مهم يخليك تزورها",
+          "context_de": "das ist ein wichtiger Faktor, dass du sie besuchst"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": {
+        "ar": "الدراسة عبر الإنترنت",
+        "de": "Online studieren"
+      },
+      "story": {
+        "ar": "في امتحان الـ Abitur، أي سؤال يتم طرحه على المجموعات بحمس الطلاب إنهم يوصلوا لهدفهم الإضافي.",
+        "de": "In der Abiturprüfung begeistert jede Frage, die in den Gruppen gestellt wird, die Schüler, ihr zusätzliches Ziel zu erreichen."
+      },
+      "words_in_order": [
+        {
+          "position": 1,
+          "german": "Abitur",
+          "arabic": "شهادة الثانوية العامة",
+          "context_ar": "في امتحان الـ Abitur",
+          "context_de": "In der Abiturprüfung"
+        },
+        {
+          "position": 2,
+          "german": "Jede Frage",
+          "arabic": "أي سؤال",
+          "context_ar": "أي سؤال يتم طرحه",
+          "context_de": "jede Frage, die gestellt wird"
+        },
+        {
+          "position": 3,
+          "german": "Gruppenarbeit",
+          "arabic": "المجموعات",
+          "context_ar": "على المجموعات",
+          "context_de": "in den Gruppen"
+        },
+        {
+          "position": 4,
+          "german": "Begeistert",
+          "arabic": "بحمس",
+          "context_ar": "بحمس الطلاب",
+          "context_de": "begeistert die Schüler"
+        },
+        {
+          "position": 5,
+          "german": "Ziel",
+          "arabic": "هدفهم",
+          "context_ar": "إنهم يوصلوا لهدفهم",
+          "context_de": "ihr Ziel zu erreichen"
+        },
+        {
+          "position": 6,
+          "german": "Ausserdem",
+          "arabic": "الإضافي",
+          "context_ar": "هدفهم الإضافي",
+          "context_de": "ihr zusätzliches Ziel"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": {
+        "ar": "المنصات / الطلب والبيع عبر الإنترنت",
+        "de": "Plattform / Online bestellen und Verkauf"
+      },
+      "story": {
+        "ar": "لو في حاجة عملتها بنفسك، ممكن يفوتك حاجة نسبة منها، وده بيخليك متوتر. عشان تتخلص من التوتر ده، بتمارس هوايتك المفضلة، وتأكل أكل صحي، وتمشي في الريف وسط الطبيعة.",
+        "de": "Wenn du etwas selbst gemacht hast, könntest du etwas davon verpassen, und das macht dich hektisch. Um diesen Stress loszuwerden, machst du dein Lieblingshobby, isst gesundes Essen und gehst auf dem Land spazieren."
+      },
+      "words_in_order": [
+        {
+          "position": 1,
+          "german": "Selbst gemacht",
+          "arabic": "عملتها بنفسك",
+          "context_ar": "لو في حاجة عملتها بنفسك",
+          "context_de": "Wenn du etwas selbst gemacht hast"
+        },
+        {
+          "position": 2,
+          "german": "Verpassen",
+          "arabic": "يفوتك",
+          "context_ar": "ممكن يفوتك حاجة نسبة منها",
+          "context_de": "könntest du etwas davon verpassen"
+        },
+        {
+          "position": 3,
+          "german": "Hektisch",
+          "arabic": "متوتر",
+          "context_ar": "وده بيخليك متوتر",
+          "context_de": "und das macht dich hektisch"
+        },
+        {
+          "position": 4,
+          "german": "Hobby",
+          "arabic": "هوايتك المفضلة",
+          "context_ar": "بتمارس هوايتك المفضلة",
+          "context_de": "machst du dein Lieblingshobby"
+        },
+        {
+          "position": 5,
+          "german": "Gesundes Essen",
+          "arabic": "أكل صحي",
+          "context_ar": "وتأكل أكل صحي",
+          "context_de": "isst gesundes Essen"
+        },
+        {
+          "position": 6,
+          "german": "Land",
+          "arabic": "الريف",
+          "context_ar": "وتمشي في الريف وسط الطبيعة",
+          "context_de": "und gehst auf dem Land spazieren"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": {
+        "ar": "التعليم والموهبة / لا فرص للموهبة",
+        "de": "Bildung und Talent / Keine Chancen für Talent"
+      },
+      "story": {
+        "ar": "تطوير المواهب الخاصة يتعطل بسبب الإجبار على تحقيق معدل درجات جيد. بعض المواضيع الأخرى لا تهمهم على الإطلاق. لكن ذلك لم يزعجه على الإطلاق. المعدل الموحد هو الذي يبقى في المقدمة. بعض العلماء يشاركونه رأيه. سبب آخر لهذا التطور هم أيضاً أصحاب العمل.",
+        "de": "Die Entwicklung spezieller Begabungen wird durch den Zwang zu einem guten Notendurchschnitt behindert. Andere Themen dagegen interessieren sie überhaupt nicht. Doch die störten ihn überhaupt nicht. Der standardisierte Durchschnitt steht also im Vordergrund. Einige Wissenschaftler teilen seine Ansichten. Ein Grund für diese Entwicklung sollen auch die Arbeitgeber sein."
+      },
+      "words_in_order": [
+        {
+          "position": 1,
+          "german": "Noch die Entwicklung spezieller Begabungen wird nämlich durch den Zwang zu einem guten Notendurchschnitt behindert.",
+          "arabic": "تطوير المواهب الخاصة يتعطل بسبب الإجبار على تحقيق معدل درجات جيد",
+          "code": "10_c"
+        },
+        {
+          "position": 2,
+          "german": "Andere Themen dagegen interessieren sie überhaupt nicht.",
+          "arabic": "بعض المواضيع الأخرى لا تهمهم على الإطلاق",
+          "code": "11_d"
+        },
+        {
+          "position": 3,
+          "german": "Doch die störten ihn überhaupt nicht.",
+          "arabic": "لكن ذلك لم يزعجه على الإطلاق",
+          "code": "12_h"
+        },
+        {
+          "position": 4,
+          "german": "Der standardisierte Durchschnitt steht also im Vordergrund.",
+          "arabic": "المعدل الموحد هو الذي يبقى في المقدمة",
+          "code": "13_f"
+        },
+        {
+          "position": 5,
+          "german": "Einige Wissenschaftler teilen seine Ansichten.",
+          "arabic": "بعض العلماء يشاركونه رأيه",
+          "code": "14_a"
+        },
+        {
+          "position": 6,
+          "german": "Ein Grund für diese Entwicklung sollen auch die Arbeitgeber sein.",
+          "arabic": "سبب آخر لهذا التطور هم أيضاً أصحاب العمل",
+          "code": "15_e"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": {
+        "ar": "الأعمار المختلفة تعمل معاً",
+        "de": "Unterschiedliche Alter arbeiten zusammen"
+      },
+      "story": {
+        "ar": "الرأي مهم جداً في العمل. قد يحدث صراع بين الأجيال المختلفة. لكن المنظور الجيد يساعد على فهم الآخرين. عدم الإنتاجية تأتي عندما لا يكون هناك تواصل. الدخل (الراتب) يجب أن يكون عادلاً للجميع. من الضروري معاملة كل مجموعة بنفس الطريقة.",
+        "de": "Die Ansicht ist sehr wichtig bei der Arbeit. Es kann einen Konflikt zwischen verschiedenen Generationen geben. Aber eine gute Perspektive hilft, andere zu verstehen. Unproduktivität entsteht, wenn es keine Kommunikation gibt. Das Einkommen (Gehalt) sollte für alle fair sein. Es ist notwendig, jede Gruppe gleich zu behandeln."
+      },
+      "words_in_order": [
+        {
+          "position": 1,
+          "german": "Ansicht",
+          "arabic": "الرأي",
+          "context_ar": "الرأي مهم جداً في العمل"
+        },
+        {
+          "position": 2,
+          "german": "Konflikt",
+          "arabic": "صراع",
+          "context_ar": "قد يحدث صراع بين الأجيال المختلفة"
+        },
+        {
+          "position": 3,
+          "german": "Perspektive",
+          "arabic": "المنظور",
+          "context_ar": "لكن المنظور الجيد يساعد على فهم الآخرين"
+        },
+        {
+          "position": 4,
+          "german": "Unproduktivität",
+          "arabic": "عدم الإنتاجية",
+          "context_ar": "عدم الإنتاجية تأتي عندما لا يكون هناك تواصل"
+        },
+        {
+          "position": 5,
+          "german": "Einkommen",
+          "arabic": "الدخل / الراتب",
+          "context_ar": "الدخل (الراتب) يجب أن يكون عادلاً للجميع"
+        },
+        {
+          "position": 6,
+          "german": "Es muss alle Gruppe gleich behandeln",
+          "arabic": "يجب معاملة كل مجموعة بنفس الطريقة",
+          "context_ar": "من الضروري معاملة كل مجموعة بنفس الطريقة"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": {
+        "ar": "المشاركة في الحياة",
+        "de": "Teilen im Leben"
+      },
+      "story": {
+        "ar": "أخيراً، أدركت أهمية المشاركة. سواء كنت في الحافلة أو مترو الأنفاق، يمكنك مقابلة أشخاص غرباء. لماذا لا تشاركهم حديثاً بسيطاً؟ أحياناً تتحمل مسؤولية صغيرة. يعني هذا أن الحياة تصبح أفضل بالمشاركة في الأمور الصغيرة.",
+        "de": "Schließlich erkannte ich die Bedeutung des Teilens. Ob im Bus oder in der U-Bahn, kannst du fremde Menschen treffen. Warum teilst du nicht ein einfaches Gespräch mit ihnen? Manchmal trägst du eine kleine Verantwortung. Das heißt, das Leben wird durch das Teilen kleiner Dinge besser."
+      },
+      "words_in_order": [
+        {
+          "position": 1,
+          "german": "schließlich",
+          "arabic": "أخيراً",
+          "context_ar": "أخيراً، أدركت أهمية المشاركة"
+        },
+        {
+          "position": 2,
+          "german": "Bus / U-Bahn",
+          "arabic": "الحافلة / مترو الأنفاق",
+          "context_ar": "سواء كنت في الحافلة أو مترو الأنفاق"
+        },
+        {
+          "position": 3,
+          "german": "fremde Menschen",
+          "arabic": "أشخاص غرباء",
+          "context_ar": "يمكنك مقابلة أشخاص غرباء"
+        },
+        {
+          "position": 4,
+          "german": "Warum",
+          "arabic": "لماذا",
+          "context_ar": "لماذا لا تشاركهم حديثاً بسيطاً؟"
+        },
+        {
+          "position": 5,
+          "german": "tragen / getragen",
+          "arabic": "تتحمل / مسؤولية",
+          "context_ar": "أحياناً تتحمل مسؤولية صغيرة"
+        },
+        {
+          "position": 6,
+          "german": "heißt in kleinen",
+          "arabic": "يعني في الأمور الصغيرة",
+          "context_ar": "يعني هذا أن الحياة تصبح أفضل بالمشاركة في الأمور الصغيرة"
+        }
+      ]
+    }
+  ]
+}

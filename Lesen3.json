@@ -1,0 +1,579 @@
+{
+  "topics": [
+    {
+      "id": 1,
+      "title": {
+        "ar": "برامج دراسة التمريض",
+        "de": "Pflegestudiengänge"
+      },
+      "story": {
+        "ar": "لزيادة الاهتمام بمهنة التمريض، يجب توفير ظروف عمل أفضل. القرارات يجب أن تُتخذ من قبل المؤسسات المعنية. دراسة الطب والإدارة تفتح مجالاً واسعاً من فرص العمل في مهنة التمريض. البكالوريوس والخبرة العملية هما أساس النجاح في مهنة التمريض. المهنة تقدم فرصاً مهنية إبداعية. الأهم هو أن مساعدة الآخرين تجلب السعادة.",
+        "de": "Um das Interesse am Pflegeberuf zu erhöhen, müssen bessere Arbeitsbedingungen geschaffen werden. Die Entscheidungen sollten von den Einrichtungen getroffen werden. Medizin und Management Studium eröffnet eine Vielzahl von Arbeitsmöglichkeiten im Pflegeberuf. Bachelor und Arbeitserfahrung sind die Grundlage für den Erfolg im Pflegeberuf. Der Beruf bietet kreative Karrierechancen. Am wichtigsten ist die Freude daran, Menschen zu helfen."
+      },
+      "questions": [
+        {
+          "position": 1,
+          "question": {
+            "ar": "ماذا تفعل ظروف العمل الأفضل؟",
+            "de": "... bessere Arbeitsbedingungen ..."
+          },
+          "correct_answer": {
+            "ar": "زيادة الاهتمام",
+            "de": "Interesse erhöhen"
+          },
+          "distractors": [
+            { "ar": "تخفيض الراتب", "de": "Gehalt senken" },
+            { "ar": "تمديد الإجازة", "de": "Urlaub verlängern" },
+            { "ar": "تقليل ساعات العمل", "de": "Arbeitszeit reduzieren" },
+            { "ar": "تسريح الموظفين", "de": "Personal entlassen" }
+          ]
+        },
+        {
+          "position": 2,
+          "question": {
+            "ar": "من يجب أن يتخذ القرارات؟",
+            "de": "..."
+          },
+          "correct_answer": {
+            "ar": "تتخذ من قبل المؤسسة",
+            "de": "von der Einrichtung gemacht werden"
+          },
+          "distractors": [
+            { "ar": "يتجاهلها الموظفون", "de": "von den Mitarbeitern ignoriert werden" },
+            { "ar": "تحظرها الحكومة", "de": "von der Regierung verboten werden" },
+            { "ar": "يقررها المرضى", "de": "von den Patienten entschieden werden" },
+            { "ar": "ينتقدها الأطباء", "de": "von den Ärzten kritisiert werden" }
+          ]
+        },
+        {
+          "position": 3,
+          "question": {
+            "ar": "ماذا تفتح دراسة الطب والإدارة؟",
+            "de": "... Medizin und Management ..."
+          },
+          "correct_answer": {
+            "ar": "مجموعة متنوعة من فرص العمل",
+            "de": "Vielzahl von Arbeitsmöglichkeiten"
+          },
+          "distractors": [
+            { "ar": "فرص عمل قليلة", "de": "Wenige Jobchancen" },
+            { "ar": "لا آفاق مستقبلية", "de": "Keine Zukunftsperspektive" },
+            { "ar": "راتب منخفض", "de": "Niedriges Gehalt" },
+            { "ar": "ساعات عمل سيئة", "de": "Schlechte Arbeitszeiten" }
+          ]
+        },
+        {
+          "position": 4,
+          "question": {
+            "ar": "ما هي المهنة التي يتحدث عنها النص؟",
+            "de": "... Bachelor und Arbeitserfahrung ..."
+          },
+          "correct_answer": {
+            "ar": "مهنة التمريض",
+            "de": "Pflegeberuf"
+          },
+          "distractors": [
+            { "ar": "الهندسة", "de": "Ingenieurwesen" },
+            { "ar": "القانون", "de": "Rechtswissenschaft" },
+            { "ar": "نظم المعلومات الإدارية", "de": "Wirtschaftsinformatik" },
+            { "ar": "هندسة الميكانيك", "de": "Maschinenbau" }
+          ]
+        },
+        {
+          "position": 5,
+          "question": {
+            "ar": "ماذا تقدم المهنة؟",
+            "de": "... Karriere ..."
+          },
+          "correct_answer": {
+            "ar": "تقدم فرصاً مهنية إبداعية",
+            "de": "Gibt kreative berufliche Chancen"
+          },
+          "distractors": [
+            { "ar": "مملة ورتيبة", "de": "Ist langweilig und eintönig" },
+            { "ar": "لا تقدم فرص ترقية", "de": "Bietet keine Aufstiegsmöglichkeiten" },
+            { "ar": "مناسبة للرجال فقط", "de": "Ist nur für Männer geeignet" },
+            { "ar": "ليس لها مستقبل", "de": "Hat keine Zukunft" }
+          ]
+        },
+        {
+          "position": 6,
+          "question": {
+            "ar": "ما هو الأهم في مهنة التمريض؟",
+            "de": "..."
+          },
+          "correct_answer": {
+            "ar": "فرحة مساعدة الآخرين",
+            "de": "Freude von Hilfsmenschen"
+          },
+          "distractors": [
+            { "ar": "راتب مرتفع", "de": "Hohes Gehalt" },
+            { "ar": "إجازة طويلة", "de": "Viel Urlaub" },
+            { "ar": "مكان عمل هادئ", "de": "Ruhiger Arbeitsplatz" },
+            { "ar": "بدون مسؤولية", "de": "Keine Verantwortung" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": {
+        "ar": "الحرمان الاجتماعي / التمييز",
+        "de": "Benachteiligung / Soziale Benachteiligung macht krank"
+      },
+      "story": {
+        "ar": "السبب الحاسم للأمراض المتكررة لدى المحرومين اجتماعياً هو دورهم المنبوذ اجتماعياً. الفئات الأضعف اجتماعياً يعانون من التوتر لأن عملهم لا يحظى بالتقدير. الشعور بكونك مختلفاً يؤدي إلى تقييد الحياة الاجتماعية بشكل كبير. يُعتقد أن الأطفال المدعومين يكتشفون ما بداخلهم. في مشروع Worms، يتم تشجيع أنشطة الأطفال. العروض الحالية للرعاية الصحية يستخدمها بشكل أساسي الفئات الأكثر حظاً اجتماعياً.",
+        "de": "Der entscheidende Grund für die häufigen Erkrankungen sozial Benachteiligter ist die soziale Außenseiterrolle. Sozial schwächer Gestellte haben Stress, weil es an Anerkennung für ihre Tätigkeit fehlt. Das Gefühl, anders zu sein, hat zur Folge, dass das soziale Leben sehr eingeschränkt wird. Man meint, dass geförderte Kinder entdecken, was in ihnen steckt. In dem Wormser Projekt werden Aktivitäten von Kindern gefördert. Die bisherigen Angebote zur Gesundheitsvorsorge nutzen überwiegend die sozial besser Gestellten."
+      },
+      "questions": [
+        {
+          "position": 1,
+          "question": {
+            "ar": "ما هو السبب الرئيسي للأمراض المتكررة لدى المحرومين اجتماعياً؟",
+            "de": "Der entscheidende Grund für die häufigen Erkrankungen sozial Benachteiligter ..."
+          },
+          "correct_answer": {
+            "ar": "هو الدور المنبوذ اجتماعياً",
+            "de": "ist die soziale Außenseiterrolle"
+          },
+          "distractors": [
+            { "ar": "هو سوء التغذية", "de": "ist die schlechte Ernährung" },
+            { "ar": "هو قلة الرياضة", "de": "ist der fehlende Sport" },
+            { "ar": "هو الاستعداد الوراثي", "de": "ist die genetische Veranlagung" },
+            { "ar": "هو قلة النوم", "de": "ist der fehlende Schlaf" }
+          ]
+        },
+        {
+          "position": 2,
+          "question": {
+            "ar": "لماذا تعاني الفئات الأضعف اجتماعياً من التوتر؟",
+            "de": "Sozial schwächer Gestellte haben Stress, weil ..."
+          },
+          "correct_answer": {
+            "ar": "ينقصهم التقدير لعملهم",
+            "de": "es an Anerkennung für ihre Tätigkeit fehlt"
+          },
+          "distractors": [
+            { "ar": "يجب أن يعملوا كثيراً", "de": "sie zu viel arbeiten müssen" },
+            { "ar": "ليس لديهم مال", "de": "sie kein Geld haben" },
+            { "ar": "ليس لديهم أصدقاء", "de": "sie keine Freunde haben" },
+            { "ar": "ليس لديهم سكن", "de": "sie keine Wohnung haben" }
+          ]
+        },
+        {
+          "position": 3,
+          "question": {
+            "ar": "ما هي نتيجة الشعور بالاختلاف؟",
+            "de": "Das Gefühl, anders zu sein, hat zur Folge, dass ..."
+          },
+          "correct_answer": {
+            "ar": "تقييد الحياة الاجتماعية بشكل كبير",
+            "de": "das soziale Leben sehr eingeschränkt wird"
+          },
+          "distractors": [
+            { "ar": "يزيد النجاح", "de": "man mehr Erfolg hat" },
+            { "ar": "تصبح أكثر شعبية", "de": "man beliebter wird" },
+            { "ar": "تكسب مالاً أكثر", "de": "man mehr Geld verdient" },
+            { "ar": "تصبح أكثر سعادة", "de": "man glücklicher wird" }
+          ]
+        },
+        {
+          "position": 4,
+          "question": {
+            "ar": "ماذا يفعل الأطفال المدعومون؟",
+            "de": "Man meint, dass geförderte Kinder ..."
+          },
+          "correct_answer": {
+            "ar": "يكتشفون ما بداخلهم",
+            "de": "entdecken, was in ihnen steckt"
+          },
+          "distractors": [
+            { "ar": "يصبحون كسالى", "de": "fauler werden" },
+            { "ar": "يتعلمون أقل", "de": "weniger lernen" },
+            { "ar": "ينعزلون", "de": "sich isolieren" },
+            { "ar": "ليس لديهم مستقبل", "de": "keine Zukunft haben" }
+          ]
+        },
+        {
+          "position": 5,
+          "question": {
+            "ar": "ماذا يحدث في مشروع Worms؟",
+            "de": "In dem Wormser Projekt ..."
+          },
+          "correct_answer": {
+            "ar": "يتم تشجيع أنشطة الأطفال",
+            "de": "werden Aktivitäten von Kindern gefördert"
+          },
+          "distractors": [
+            { "ar": "يتم إهمال الأطفال", "de": "werden Kinder vernachlässigt" },
+            { "ar": "يتم معاقبة الأطفال", "de": "werden Kinder bestraft" },
+            { "ar": "يتم تجاهل الأطفال", "de": "werden Kinder ignoriert" },
+            { "ar": "يتم استغلال الأطفال", "de": "werden Kinder ausgebeutet" }
+          ]
+        },
+        {
+          "position": 6,
+          "question": {
+            "ar": "من يستخدم عروض الرعاية الصحية الحالية؟",
+            "de": "Die bisherigen Angebote zur Gesundheitsvorsorge ..."
+          },
+          "correct_answer": {
+            "ar": "يستخدمها بشكل أساسي الفئات الأكثر حظاً اجتماعياً",
+            "de": "nutzen überwiegend die sozial besser Gestellten"
+          },
+          "distractors": [
+            { "ar": "يستخدمها المرضى فقط", "de": "nutzen nur die Kranken" },
+            { "ar": "يستخدمها كبار السن فقط", "de": "nutzen nur die Alten" },
+            { "ar": "يستخدمها الأطفال فقط", "de": "nutzen nur die Kinder" },
+            { "ar": "يستخدمها العاطلون عن العمل فقط", "de": "nutzen nur die Arbeitslosen" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": {
+        "ar": "الجميع تحت سقف واحد",
+        "de": "Alle unter Dach"
+      },
+      "story": {
+        "ar": "فكرة الجيران بين الكبار والصغار. المستقبل لديه هدوء ووقت. من الممكن أن يحب المرء ذلك. نسبة السعر مناسبة. أشكال السكن المختلفة حسب الرغبة. الإمكانات تبقى.",
+        "de": "Die Idee von Nachbarn zwischen Alt und Jung. Die Zukunft hat Ruhe und Zeit. Man kann mögen, dass es sein kann. Das Preis-Leistungs-Verhältnis ist angemessen. Unterschiedliche Wohnformen nach Wunsch. Das Potenzial bleibt."
+      },
+      "questions": [
+        {
+          "position": 1,
+          "question": {
+            "ar": "من هم الأشخاص الذين يجمعون بين الكبار والصغار؟",
+            "de": "Idee von Alter und Jünger?"
+          },
+          "correct_answer": {
+            "ar": "الجيران",
+            "de": "Nachbarn"
+          },
+          "distractors": [
+            { "ar": "أصدقاء", "de": "Freunde" },
+            { "ar": "زملاء", "de": "Kollegen" },
+            { "ar": "أقارب", "de": "Verwandte" },
+            { "ar": "معلمين", "de": "Lehrer" }
+          ]
+        },
+        {
+          "position": 2,
+          "question": {
+            "ar": "من يملك الهدوء والوقت؟",
+            "de": "Ruhe und Zeit?"
+          },
+          "correct_answer": {
+            "ar": "المستقبل لديه",
+            "de": "Zukunft hat"
+          },
+          "distractors": [
+            { "ar": "الماضي كان لديه", "de": "Vergangenheit hatte" },
+            { "ar": "الحاضر ينقصه", "de": "Gegenwart fehlt" },
+            { "ar": "الأطفال ينقصهم", "de": "Kindern fehlt" },
+            { "ar": "الكبار ينقصهم", "de": "Alten fehlt" }
+          ]
+        },
+        {
+          "position": 3,
+          "question": {
+            "ar": "ماذا يمكن أن يكون؟",
+            "de": "... mag, dass?"
+          },
+          "correct_answer": {
+            "ar": "يمكن أن يكون",
+            "de": "sein kann"
+          },
+          "distractors": [
+            { "ar": "لا يمكن أن يكون", "de": "nicht sein darf" },
+            { "ar": "لن يكون أبداً", "de": "nie sein wird" },
+            { "ar": "نادراً ما يكون", "de": "selten ist" },
+            { "ar": "مستحيل", "de": "unmöglich ist" }
+          ]
+        },
+        {
+          "position": 4,
+          "question": {
+            "ar": "ما هي العلاقة بين السعر والتكاليف؟",
+            "de": "Preis und Kosten"
+          },
+          "correct_answer": {
+            "ar": "العلاقة / النسبة",
+            "de": "Verhältnis"
+          },
+          "distractors": [
+            { "ar": "غير مهم", "de": "ist egal" },
+            { "ar": "مرتفع جداً", "de": "ist zu hoch" },
+            { "ar": "غير معروف", "de": "ist unbekannt" },
+            { "ar": "ثانوي", "de": "ist zweitrangig" }
+          ]
+        },
+        {
+          "position": 5,
+          "question": {
+            "ar": "كيف تكون أشكال السكن المختلفة؟",
+            "de": "Unterschiedliche Wohnformen"
+          },
+          "correct_answer": {
+            "ar": "حسب الرغبة",
+            "de": "nach Wunsch"
+          },
+          "distractors": [
+            { "ar": "بالإجبار", "de": "nach Zwang" },
+            { "ar": "للأغنياء فقط", "de": "nur für Reiche" },
+            { "ar": "للشباب فقط", "de": "nur für Junge" },
+            { "ar": "بدون اختيار", "de": "ohne Auswahl" }
+          ]
+        },
+        {
+          "position": 6,
+          "question": {
+            "ar": "ماذا يمكن أن تفعل الإمكانات؟",
+            "de": "Potenzial"
+          },
+          "correct_answer": {
+            "ar": "تبقى",
+            "de": "bleiben"
+          },
+          "distractors": [
+            { "ar": "تختفي", "de": "verschwinden" },
+            { "ar": "تخسر", "de": "verlieren" },
+            { "ar": "تقل", "de": "abnehmen" },
+            { "ar": "تنتهي", "de": "enden" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": {
+        "ar": "تأثير الضوء على الهرمونات",
+        "de": "Lichteffekt auf Hormone"
+      },
+      "story": {
+        "ar": "مقارنة بين الدول تشير إلى أهمية السطوع من أجل الشعور بالرفاهية. إضاءة الليل في المدن الكبرى تخل بتوازن الهرمونات. يشرح المقال أن الميلاتونين والسيروتونين مرتبطان ببعضهما البعض. معظم الأطباء يعتقدون أن التغذية السليمة تحتوي على ما يكفي من السيروتونين. البقاء في الهواء الطلق يزيد من مقاومة الجسم. المساعدة الطبية ضرورية عندما يكون الشعور بالرفاهية مضطرباً لفترة طويلة.",
+        "de": "Der Ländervergleich verweist auf die Bedeutung von Helligkeit für das Wohlbefinden. Die nächtliche Beleuchtung der Großstädte bringt den Hormonhaushalt durcheinander. Der Artikel erklärt, dass Melatonin und Serotonin in einer Wechselbeziehung zueinander stehen. Die meisten Ärzte meinen, dass eine vernünftige Ernährung ausreichend Serotonin enthält. Ein Aufenthalt im Freien erhöht die Abwehrkraft. Ärztliche Hilfe ist erforderlich, wenn das Wohlbefinden für einen längeren Zeitraum gestört ist."
+      },
+      "questions": [
+        {
+          "position": 1,
+          "question": {
+            "ar": "إلى ماذا تشير مقارنة الدول؟",
+            "de": "Der Ländervergleich verweist auf ..."
+          },
+          "correct_answer": {
+            "ar": "أهمية السطوع من أجل الشعور بالرفاهية",
+            "de": "die Bedeutung von Helligkeit für das Wohlbefinden"
+          },
+          "distractors": [
+            { "ar": "عيوب الظلام", "de": "die Nachteile von Dunkelheit" },
+            { "ar": "مخاطر الضوء", "de": "die Gefahren von Licht" },
+            { "ar": "دور الضوضاء", "de": "die Rolle von Lärm" },
+            { "ar": "تأثير درجة الحرارة", "de": "die Wirkung von Temperatur" }
+          ]
+        },
+        {
+          "position": 2,
+          "question": {
+            "ar": "ماذا تفعل إضاءة الليل في المدن الكبرى؟",
+            "de": "Die nächtliche Beleuchtung der Großstädte ..."
+          },
+          "correct_answer": {
+            "ar": "تخل بتوازن الهرمونات",
+            "de": "bringt den Hormonhaushalt durcheinander"
+          },
+          "distractors": [
+            { "ar": "تحسن النوم", "de": "verbessert den Schlaf" },
+            { "ar": "تقلل التوتر", "de": "reduziert Stress" },
+            { "ar": "تزيد الإنتاجية", "de": "steigert die Produktivität" },
+            { "ar": "تعزز الاسترخاء", "de": "fördert die Entspannung" }
+          ]
+        },
+        {
+          "position": 3,
+          "question": {
+            "ar": "ما هي العلاقة بين الميلاتونين والسيروتونين؟",
+            "de": "Der Artikel erklärt, dass Melatonin und Serotonin ..."
+          },
+          "correct_answer": {
+            "ar": "مرتبطان ببعضهما البعض",
+            "de": "in einer Wechselbeziehung zueinander stehen"
+          },
+          "distractors": [
+            { "ar": "مستقلان عن بعضهما", "de": "unabhängig voneinander sind" },
+            { "ar": "يدمر كل منهما الآخر", "de": "sich gegenseitig zerstören" },
+            { "ar": "لهما وظائف متطابقة", "de": "identische Funktionen haben" },
+            { "ar": "يوجدان فقط في الدماغ", "de": "nur im Gehirn vorkommen" }
+          ]
+        },
+        {
+          "position": 4,
+          "question": {
+            "ar": "ماذا تحتوي التغذية السليمة وفقاً للأطباء؟",
+            "de": "Die meisten Ärzte meinen, dass eine vernünftige Ernährung ..."
+          },
+          "correct_answer": {
+            "ar": "تحتوي على ما يكفي من السيروتونين",
+            "de": "ausreichend Serotonin enthält"
+          },
+          "distractors": [
+            { "ar": "لا تحتوي على هرمونات", "de": "keine Hormone enthält" },
+            { "ar": "تنتج الميلاتونين فقط", "de": "nur Melatonin produziert" },
+            { "ar": "غير صحية", "de": "ist ungesund" },
+            { "ar": "تحل محل الأدوية", "de": "ersetzt Medikamente" }
+          ]
+        },
+        {
+          "position": 5,
+          "question": {
+            "ar": "ماذا يفعل البقاء في الهواء الطلق؟",
+            "de": "Ein Aufenthalt im Freien ..."
+          },
+          "correct_answer": {
+            "ar": "يزيد من مقاومة الجسم",
+            "de": "erhöht die Abwehrkraft"
+          },
+          "distractors": [
+            { "ar": "يضعف جهاز المناعة", "de": "schwächt das Immunsystem" },
+            { "ar": "يسبب المرض", "de": "macht krank" },
+            { "ar": "يسبب التوتر", "de": "verursacht Stress" },
+            { "ar": "يؤدي إلى التعب", "de": "führt zu Müdigkeit" }
+          ]
+        },
+        {
+          "position": 6,
+          "question": {
+            "ar": "متى تكون المساعدة الطبية ضرورية؟",
+            "de": "Ärztliche Hilfe ist erforderlich, wenn ..."
+          },
+          "correct_answer": {
+            "ar": "عندما يكون الشعور بالرفاهية مضطرباً لفترة طويلة",
+            "de": "das Wohlbefinden für einen längeren Zeitraum gestört ist"
+          },
+          "distractors": [
+            { "ar": "عندما يصاب المرء بالصداع مرة واحدة", "de": "man einmal Kopfschmerzen hat" },
+            { "ar": "عندما يكون المرء متعباً", "de": "man müde ist" },
+            { "ar": "عندما ينام المرء قليلاً", "de": "man wenig schläft" },
+            { "ar": "عندما يكون المرء متوتراً", "de": "man gestresst ist" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": {
+        "ar": "التحكم الرقمي الذاتي / تطبيق الساعة الذكية",
+        "de": "Digitale Selbstkontrolle / Smartwatch-App"
+      },
+      "story": {
+        "ar": "الدراسات تصف العديد من مستخدمي التطبيقات بأنهم مستخدمون ناقدون. أحد المستخدمين يرى أن القياس يجعله يدرك ما هو جيد له. الأطباء يصفون القياس الذاتي عبر التطبيقات بأنه تطور للسلوك السابق. جانب مثير للاهتمام في استخدام التطبيقات هو أن التدابير الوقائية يتم تنفيذها بشكل أفضل. مستخدم التطبيق يجب أن يعرف ماذا يحدث للمعلومات التي يدخلها. يخلص المقال إلى أن الإنسان يجب أن يثق بمشاعر جسده.",
+        "de": "Untersuchungen bezeichnen viele Nutzer der Apps als kritische Anwender. Ein Anwender meint, dass er durch die Messung erkennt, was gut für ihn ist. Die Selbstvermessung durch Apps bezeichnen Mediziner als Fortentwicklung bisherigen Verhaltens. Ein interessanter Aspekt bei der Anwendung von Apps ist, dass versorgende Maßnahmen besser umgesetzt werden. Anwender einer App sollten wissen, was mit den von ihnen eingegebenen Informationen passiert. Der Artikel kommt zu dem Schluss, dass man dem eigenen Körpergefühl vertrauen soll."
+      },
+      "questions": [
+        {
+          "position": 1,
+          "question": {
+            "ar": "كيف تصف الدراسات العديد من مستخدمي التطبيقات؟",
+            "de": "Untersuchungen bezeichnen viele Nutzer der Apps als ..."
+          },
+          "correct_answer": {
+            "ar": "مستخدمون ناقدون",
+            "de": "kritische Anwender"
+          },
+          "distractors": [
+            { "ar": "عملاء غير راضين", "de": "unzufriedene Kunden" },
+            { "ar": "مرضى مدمنون", "de": "abhängige Patienten" },
+            { "ar": "مستخدمون جاهلون", "de": "unwissende Nutzer" },
+            { "ar": "مستخدمون كسالى", "de": "faule Benutzer" }
+          ]
+        },
+        {
+          "position": 2,
+          "question": {
+            "ar": "ماذا يدرك المستخدم من خلال القياس؟",
+            "de": "Ein Anwender meint, dass er durch die Messung ..."
+          },
+          "correct_answer": {
+            "ar": "يدرك ما هو جيد له",
+            "de": "erkennt, was gut für ihn ist"
+          },
+          "distractors": [
+            { "ar": "يعرف كم يزن", "de": "weiß, wie viel er wiegt" },
+            { "ar": "يرى كم خطوة يمشي", "de": "sieht, wie viele Schritte er geht" },
+            { "ar": "يقيس كم ينام", "de": "misst, wie lange er schläft" },
+            { "ar": "يراقب ماذا يأكل", "de": "kontrolliert, was er isst" }
+          ]
+        },
+        {
+          "position": 3,
+          "question": {
+            "ar": "كيف يصف الأطباء القياس الذاتي عبر التطبيقات؟",
+            "de": "Die Selbstvermessung durch Apps bezeichnen Mediziner als ..."
+          },
+          "correct_answer": {
+            "ar": "تطور للسلوك السابق",
+            "de": "Fortentwicklung bisherigen Verhaltens"
+          },
+          "distractors": [
+            { "ar": "خطر على الصحة", "de": "Gefahr für die Gesundheit" },
+            { "ar": "إضاعة للوقت", "de": "Verschwendung von Zeit" },
+            { "ar": "موضة عابرة", "de": "modischer Trend" },
+            { "ar": "بديل عن زيارة الطبيب", "de": "Ersatz für Arztbesuche" }
+          ]
+        },
+        {
+          "position": 4,
+          "question": {
+            "ar": "ما هو الجانب المثير للاهتمام في استخدام التطبيقات؟",
+            "de": "Ein interessanter Aspekt bei der Anwendung von Apps ist, dass ..."
+          },
+          "correct_answer": {
+            "ar": "يتم تنفيذ التدابير الوقائية بشكل أفضل",
+            "de": "versorgende Maßnahmen besser umgesetzt werden"
+          },
+          "distractors": [
+            { "ar": "جميع المستخدمين راضون", "de": "alle Nutzer zufrieden sind" },
+            { "ar": "التطبيقات مجانية", "de": "die Apps kostenlos sind" },
+            { "ar": "لا تظهر آثار جانبية", "de": "keine Nebenwirkungen auftreten" },
+            { "ar": "يمكن للجميع استخدام التطبيق", "de": "jeder die App nutzen kann" }
+          ]
+        },
+        {
+          "position": 5,
+          "question": {
+            "ar": "ماذا يجب أن يعرف مستخدم التطبيق؟",
+            "de": "Anwender einer App sollten wissen, ..."
+          },
+          "correct_answer": {
+            "ar": "ماذا يحدث للمعلومات التي يدخلها",
+            "de": "was mit den von ihnen eingegebenen Informationen passiert"
+          },
+          "distractors": [
+            { "ar": "كيف تم برمجة التطبيق", "de": "wie die App programmiert ist" },
+            { "ar": "من طور التطبيق", "de": "wer die App entwickelt hat" },
+            { "ar": "كم يكلف التطبيق", "de": "wie viel die App kostet" },
+            { "ar": "كم من الوقت يعمل التطبيق", "de": "wie lange die App läuft" }
+          ]
+        },
+        {
+          "position": 6,
+          "question": {
+            "ar": "ما هي خلاصة المقال؟",
+            "de": "Der Artikel kommt zu dem Schluss, dass ..."
+          },
+          "correct_answer": {
+            "ar": "يجب أن يثق الإنسان بمشاعر جسده",
+            "de": "man dem eigenen Körpergefühl vertrauen soll"
+          },
+          "distractors": [
+            { "ar": "يجب أن يثق فقط بالتطبيقات", "de": "man nur auf Apps vertrauen soll" },
+            { "ar": "لا يحتاج الإنسان إلى أطباء", "de": "man Ärzte nicht braucht" },
+            { "ar": "يجب أن يقيس الإنسان دائماً", "de": "man immer messen soll" },
+            { "ar": "يجب أن يتجنب الإنسان التكنولوجيا", "de": "man Technologie meiden soll" }
+          ]
+        }
+      ]
+    }
+  ]
+}
