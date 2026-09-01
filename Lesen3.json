@@ -116,6 +116,235 @@
       ]
     },
     {
+  "id": 6,
+  "title": {
+    "ar": "حدائق المدن الجديدة",
+    "de": "Neue Gartenstädte"
+  },
+  "story": {
+    "ar": "وجود الحدائق والمساحات الخضراء في المدن يمنح الناس شعوراً بالهدوء والراحة. السكان يفضلون شراء منتجات عالية الجودة. لكن هناك تحديات، فإما أن تكون هذه المشاريع ناجحة أو تسير ببطء شديد. الناس في وسط المدينة كانوا يفتقدون المساحات الخضراء، لذلك أصبح إنشاء الحدائق ضرورة. حتى المساحة الصغيرة تكفي لإنشاء حديقة جميلة. بعض المناطق قد تتعرض للضغط وقد تضطر للتخلي عن بعض المساحات.",
+    "de": "Die Existenz von Parks und Grünflächen in Städten vermittelt den Menschen Ruhe und Entspannung. Die Bewohner bevorzugen es, hochwertige Produkte zu kaufen. Es gibt jedoch Herausforderungen: Entweder sind diese Projekte erfolgreich oder sie laufen nur langsam voran. Die Menschen in der Innenstadt vermissten das Grün, daher ist die Schaffung von Gärten eine Notwendigkeit geworden. Selbst eine kleine Fläche reicht aus, um einen schönen Garten zu schaffen. Einige Gebiete könnten unter Druck geraten und müssten möglicherweise Flächen aufgeben."
+  },
+  "questions": [
+    {
+      "position": 1,
+      "question": {
+        "ar": "ماذا تقدم الحدائق والمساحات الخضراء للناس؟",
+        "de": "Was vermitteln Parks und Grünflächen den Menschen?"
+      },
+      "correct_answer": {
+        "ar": "الهدوء والراحة",
+        "de": "Ruhe und Entspannung"
+      },
+      "distractors": [
+        { "ar": "الضجيج والتوتر", "de": "Lärm und Stress" },
+        { "ar": "الفوضى والازدحام", "de": "Chaos und Überfüllung" },
+        { "ar": "الملل والروتين", "de": "Langeweile und Routine" },
+        { "ar": "الخوف والقلق", "de": "Angst und Sorge" }
+      ]
+    },
+    {
+      "position": 2,
+      "question": {
+        "ar": "أي نوع من المنتجات يفضّل السكان شراءها؟",
+        "de": "Welche Art von Produkten bevorzugen die Bewohner zu kaufen?"
+      },
+      "correct_answer": {
+        "ar": "منتجات عالية الجودة",
+        "de": "hochwertige Produkte"
+      },
+      "distractors": [
+        { "ar": "منتجات رخيصة", "de": "billige Produkte" },
+        { "ar": "منتجات مستعملة", "de": "gebrauchte Produkte" },
+        { "ar": "منتجات منتهية الصلاحية", "de": "abgelaufene Produkte" },
+        { "ar": "منتجات مقلدة", "de": "gefälschte Produkte" }
+      ]
+    },
+    {
+      "position": 3,
+      "question": {
+        "ar": "ماذا يحدث لهذه المشاريع في بعض الأحيان؟",
+        "de": "Was passiert mit diesen Projekten manchmal?"
+      },
+      "correct_answer": {
+        "ar": "إما أن تكون ناجحة أو تسير ببطء شديد",
+        "de": "Entweder sie sind erfolgreich oder laufen nur langsam voran"
+      },
+      "distractors": [
+        { "ar": "دائماً تفشل", "de": "Scheitern immer" },
+        { "ar": "دائماً تنجح بسرعة", "de": "Sind immer schnell erfolgreich" },
+        { "ar": "تُلغى فوراً", "de": "Werden sofort abgesagt" },
+        { "ar": "لا تهم أحداً", "de": "Interessieren niemanden" }
+      ]
+    },
+    {
+      "position": 4,
+      "question": {
+        "ar": "لماذا أصبح إنشاء الحدائق ضرورة في وسط المدينة؟",
+        "de": "Warum wurde die Schaffung von Gärten in der Innenstadt zur Notwendigkeit?"
+      },
+      "correct_answer": {
+        "ar": "لأن الناس في وسط المدينة كانوا يفتقدون المساحات الخضراء",
+        "de": "Weil die Menschen in der Innenstadt das Grün vermissten"
+      },
+      "distractors": [
+        { "ar": "لأن الحكومة أمرت بذلك", "de": "Weil die Regierung es angeordnet hat" },
+        { "ar": "لأن الأغنياء طلبوا ذلك", "de": "Weil die Reichen es verlangt haben" },
+        { "ar": "لأن السياحة تحتاج ذلك", "de": "Weil der Tourismus das braucht" },
+        { "ar": "لأن المطر غزير هناك", "de": "Weil es dort viel regnet" }
+      ]
+    },
+    {
+      "position": 5,
+      "question": {
+        "ar": "ما هي المساحة المطلوبة لإنشاء حديقة؟",
+        "de": "Welche Fläche wird benötigt, um einen Garten zu schaffen?"
+      },
+      "correct_answer": {
+        "ar": "مساحة صغيرة تكفي",
+        "de": "Eine kleine Fläche reicht aus"
+      },
+      "distractors": [
+        { "ar": "مساحة كبيرة جداً", "de": "Eine sehr grosse Fläche" },
+        { "ar": "مساحة متوسطة فقط", "de": "Nur eine mittelgrosse Fläche" },
+        { "ar": "لا حاجة لمساحة", "de": "Es wird keine Fläche benötigt" },
+        { "ar": "مساحة لا تقل عن كيلومتر", "de": "Mindestens ein Kilometer Fläche" }
+      ]
+    },
+    {
+      "position": 6,
+      "question": {
+        "ar": "ما هو التحدي الذي قد تواجهه بعض المناطق؟",
+        "de": "Was ist eine Herausforderung, der einige Gebiete gegenüberstehen könnten?"
+      },
+      "correct_answer": {
+        "ar": "قد تضطر للتخلي عن بعض المساحات",
+        "de": "Könnten möglicherweise Flächen aufgeben müssen"
+      },
+      "distractors": [
+        { "ar": "قد تكسب مساحات جديدة", "de": "Könnten neue Flächen gewinnen" },
+        { "ar": "قد تحصل على دعم كبير", "de": "Könnten grosse Unterstützung bekommen" },
+        { "ar": "قد تزداد المساحات الخضراء", "de": "Könnten mehr Grünflächen bekommen" },
+        { "ar": "قد تُمنح جوائز", "de": "Könnten Preise erhalten" }
+      ]
+    }
+  ]
+},{
+  "id": 7,
+  "title": {
+    "ar": "المقالة الصحفية",
+    "de": "Zeitungsartikel"
+  },
+  "story": {
+    "ar": "قررت أن أقرأ مقالة صحفية شاملة، ولقيت فيها معلومات قابلة للتعلم. حاولت أن أستوعب المعلومات بتركيز عالٍ، ونجحت في تخزينها في دماغي. كانت المقالة تغطي موضوعاً مهماً، ووجدت أن المعلومات أصبحت محفوظة بشكل جيد في ذاكرتي.",
+    "de": "Ich beschloss, einen umfassenden Zeitungsartikel zu lesen und fand darin Informationen, die erlernbar waren. Ich versuchte, die Informationen mit hoher Konzentration aufzunehmen und schaffte es, sie in meinem Gehirn zu speichern. Der Artikel behandelte ein wichtiges Thema und ich stellte fest, dass die Informationen gut in meinem Gedächtnis gespeichert waren."
+  },
+  "questions": [
+    {
+      "position": 1,
+      "question": {
+        "ar": "ماذا قررت أن تقرأ؟",
+        "de": "Was beschloss ich zu lesen?"
+      },
+      "correct_answer": {
+        "ar": "مقالة صحفية شاملة",
+        "de": "Einen umfassenden Zeitungsartikel"
+      },
+      "distractors": [
+        { "ar": "رواية طويلة", "de": "Einen langen Roman" },
+        { "ar": "قصيدة شعرية", "de": "Ein Gedicht" },
+        { "ar": "كتاب طبخ", "de": "Ein Kochbuch" },
+        { "ar": "مجلة أزياء", "de": "Ein Mode-Magazin" }
+      ]
+    },
+    {
+      "position": 2,
+      "question": {
+        "ar": "كيف وُصفت المعلومات في المقالة؟",
+        "de": "Wie wurden die Informationen im Artikel beschrieben?"
+      },
+      "correct_answer": {
+        "ar": "قابلة للتعلم",
+        "de": "Erlernbar"
+      },
+      "distractors": [
+        { "ar": "صعبة جداً", "de": "Sehr schwierig" },
+        { "ar": "مملة", "de": "Langweilig" },
+        { "ar": "غير مفيدة", "de": "Nutzlos" },
+        { "ar": "قديمة", "de": "Veraltet" }
+      ]
+    },
+    {
+      "position": 3,
+      "question": {
+        "ar": "ماذا فعلت بالمعلومات التي قرأتها؟",
+        "de": "Was habe ich mit den gelesenen Informationen gemacht?"
+      },
+      "correct_answer": {
+        "ar": "استوعبتها بتركيز",
+        "de": "Ich habe sie mit Konzentration aufgenommen"
+      },
+      "distractors": [
+        { "ar": "تجاهلتها", "de": "Ich habe sie ignoriert" },
+        { "ar": "نسيتها بسرعة", "de": "Ich habe sie schnell vergessen" },
+        { "ar": "شككت فيها", "de": "Ich habe sie bezweifelt" },
+        { "ar": "رفضتها", "de": "Ich habe sie abgelehnt" }
+      ]
+    },
+    {
+      "position": 4,
+      "question": {
+        "ar": "ما هو مستوى التركيز الذي استخدمته؟",
+        "de": "Welches Konzentrationsniveau habe ich verwendet?"
+      },
+      "correct_answer": {
+        "ar": "مستوى تركيز عالٍ",
+        "de": "Ein hohes Konzentrationsniveau"
+      },
+      "distractors": [
+        { "ar": "مستوى تركيز منخفض", "de": "Ein niedriges Konzentrationsniveau" },
+        { "ar": "بدون تركيز", "de": "Ohne Konzentration" },
+        { "ar": "تركيز متوسط", "de": "Ein mittleres Konzentrationsniveau" },
+        { "ar": "تركيز ضعيف جداً", "de": "Ein sehr schwaches Konzentrationsniveau" }
+      ]
+    },
+    {
+      "position": 5,
+      "question": {
+        "ar": "أين أصبحت المعلومات مخزنة؟",
+        "de": "Wo wurden die Informationen gespeichert?"
+      },
+      "correct_answer": {
+        "ar": "في دماغي / مخزنة في الذاكرة",
+        "de": "In meinem Gehirn / Im Gedächtnis gespeichert"
+      },
+      "distractors": [
+        { "ar": "في الهاتف", "de": "Im Handy" },
+        { "ar": "في الكمبيوتر", "de": "Im Computer" },
+        { "ar": "في المفكرة", "de": "Im Notizbuch" },
+        { "ar": "في المكتبة", "de": "In der Bibliothek" }
+      ]
+    },
+    {
+      "position": 6,
+      "question": {
+        "ar": "ماذا حدث للمعلومات بعد قراءة المقالة؟",
+        "de": "Was geschah mit den Informationen nach dem Lesen des Artikels?"
+      },
+      "correct_answer": {
+        "ar": "أصبحت محفوظة بشكل جيد",
+        "de": "Sie waren gut gespeichert"
+      },
+      "distractors": [
+        { "ar": "تطايرت من ذاكرتي", "de": "Sie sind aus meinem Gedächtnis verschwunden" },
+        { "ar": "تحولت إلى أحلام", "de": "Sie haben sich in Träume verwandelt" },
+        { "ar": "اختلطت عليّ", "de": "Sie haben mich verwirrt" },
+        { "ar": "أصبحت بلا معنى", "de": "Sie wurden bedeutungslos" }
+      ]
+    }
+  ]
+},
+    {
       "id": 2,
       "title": {
         "ar": "الحرمان الاجتماعي / التمييز",
@@ -230,6 +459,83 @@
         }
       ]
     },
+    {
+  "id": 4,
+  "title": {
+    "ar": "القيلولة مفيدة للصحة!",
+    "de": "Mittagsschlaf ist gesund!"
+  },
+  "story": {
+    "ar": "في مجتمع اليوم القائم على الأداء، يُنظر إلى الرغبة في النوم أثناء الظهر بشكل سلبي. يعتمد معظم الموظفين على القهوة لمكافحة انخفاض الطاقة في منتصف النهار. ومع ذلك، تؤثر الإيقاعية الحيوية بشكل ملحوظ على الجسم والنفس في فترة الظهر، مما يؤدي إلى انخفاض التركيز وزيادة التعب. النشاط البدني لمدة عشر دقائق في الهواء الطلق هو بديل فعّال للقيلولة.",
+    "de": "In der heutigen Leistungsgesellschaft wird das Bedürfnis, sich mittags hinzulegen, negativ gesehen. Die meisten Berufstätigen bekämpfen das Mittagstief lieber mit Kaffee. Tatsächlich beeinflusst der Biorhythmus Körper und Psyche mittags stark, was zu nachlassender Aufmerksamkeit und zunehmender Müdigkeit führt. Zehn Minuten Gymnastik an der frischen Luft sind eine wirksame Alternative zum Mittagsschlaf."
+  },
+  "questions": [
+    {
+      "position": 1,
+      "question": {
+        "ar": "ماذا يحدث للتركيز في فترة الظهر؟",
+        "de": "Der Biorhythmus und..."
+      },
+      "correct_answer": {
+        "ar": "يقل التركيز",
+        "de": "reduziert die Konzentration"
+      },
+      "distractors": [
+        { "ar": "يزيد التركيز", "de": "steigert die Konzentration" },
+        { "ar": "لا يتغير التركيز", "de": "verändert die Konzentration nicht" },
+        { "ar": "يزيد النشاط الذهني", "de": "steigert die geistige Aktivität" }
+      ]
+    },
+    {
+      "position": 2,
+      "question": {
+        "ar": "ماذا يمكن للقيلولة أن تفعل للذاكرة؟",
+        "de": "Laut einer Studie kann der Mittagsschlaf..."
+      },
+      "correct_answer": {
+        "ar": "تحسين القدرة على التذكر",
+        "de": "die Erinnerungsfähigkeit verbessern"
+      },
+      "distractors": [
+        { "ar": "تقليل الشهية", "de": "den Appetit reduzieren" },
+        { "ar": "تعزيز المزاج السلبي", "de": "die negative Einstellung verstärken" },
+        { "ar": "لا تؤثر على الذاكرة", "de": "die Erinnerungsfähigkeit nicht beeinflussen" }
+      ]
+    },
+    {
+      "position": 3,
+      "question": {
+        "ar": "لماذا ينبغي على الشركات الألمانية إدخال القيلولة؟",
+        "de": "Deutsche Unternehmen sollten den Mittagsschlaf einführen, um..."
+      },
+      "correct_answer": {
+        "ar": "تحسين مناخ العمل وزيادة الكفاءة",
+        "de": "das Arbeitsklima zu verbessern und die Leistungsfähigkeit zu steigern"
+      },
+      "distractors": [
+        { "ar": "توفير المال", "de": "Geld zu sparen" },
+        { "ar": "تقليل عدد الموظفين", "de": "die Anzahl der Mitarbeiter zu reduzieren" },
+        { "ar": "زيادة ساعات العمل", "de": "die Arbeitszeit zu verlängern" }
+      ]
+    },
+    {
+      "position": 4,
+      "question": {
+        "ar": "لماذا يجب على من ينام قليلاً ليلاً أن ينام أثناء النهار؟",
+        "de": "Wer nachts wenig schläft, sollte tagsüber schlafen, um..."
+      },
+      "correct_answer": {
+        "ar": "تعويض الآثار السلبية لقلة النوم",
+        "de": "negative Effekte zu kompensieren"
+      },
+      "distractors": [
+        { "ar": "زيادة القدرة الرياضية", "de": "die sportliche Leistung zu verbessern" },
+        { "ar": "تطبيع الهرمونات", "de": "die Hormone zu normalisieren" },
+        { "ar": "تقليل الوزن", "de": "das Gewicht zu reduzieren" }
+      ]
+    }
+  ]
+},
     {
       "id": 3,
       "title": {

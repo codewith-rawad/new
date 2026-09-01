@@ -35,6 +35,40 @@
     ]
   },
   {
+  "id": 5,
+  "title": {
+    "ar": "منزل العطلات",
+    "de": "Ferienhaus"
+  },
+  "story": {
+    "ar": "يتضمن قسم منزل العطلات معلومات حول طرق الدفع، شروط الإلغاء، ومتطلبات التأمين.",
+    "de": "Der Abschnitt Ferienhaus enthält Informationen zu Zahlungsmöglichkeiten, Stornierungsbedingungen und Kaution."
+  },
+  "words_in_order": [
+    {
+      "position": 1,
+      "german": "Bezahlungsmöglichkeit",
+      "arabic": "طريقة الدفع",
+      "context_ar": "طريقة الدفع",
+      "context_de": "Bezahlungsmöglichkeit"
+    },
+    {
+      "position": 2,
+      "german": "Stornierung order Zutrifft",
+      "arabic": "و عشان تعمل الغاء",
+      "context_ar": "و عشان تعمل الغاء",
+      "context_de": "Stornierung order Zutrifft"
+    },
+    {
+      "position": 3,
+      "german": "Kaution",
+      "arabic": "هتدفع تأمين قبلها الاول",
+      "context_ar": "هتدفع تأمين قبلها الاول",
+      "context_de": "Kaution"
+    }
+  ]
+},
+  {
     "id": 3,
     "title": {
       "ar": "لائحة استخدام المكتبة",

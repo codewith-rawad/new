@@ -56,6 +56,164 @@
       ]
     },
     {
+  "id": 3,
+  "title": {
+    "ar": "مساحات العمل المشتركة",
+    "de": "Geteilter Büroraum: Co-Working-Spaces"
+  },
+  "story": {
+    "ar": "مساحات العمل المشتركة هي أماكن عمل يؤجرها أشخاص من مختلف المجالات المهنية. غالبًا ما يعمل فيها المستقلون الذين يحتاجون فقط إلى حاسوب محمول واتصال بالإنترنت. يفضلون العمل في بيئة مهنية بأسعار معقولة بدلاً من العمل من المنزل. يتم تأجير المكاتب حسب الحاجة، ويستمتع المستخدمون بفوائد المجتمع مثل الإلهام المتبادل ومشاركة البنية التحتية.",
+    "de": "Co-Working-Spaces sind Arbeitsräume, die von Menschen aus verschiedenen Berufsfeldern gemietet werden. Oft arbeiten dort Freiberufler, die nur einen Laptop und Internetverbindung benötigen. Sie arbeiten lieber in einer professionellen Umgebung zu bezahlbaren Preisen als von zu Hause aus. Die Arbeitsplätze werden je nach Bedarf vermietet, und die Nutzer genießen die Vorteile der Gemeinschaft wie gegenseitige Inspiration und gemeinsame Infrastrukturnutzung."
+  },
+  "words_in_order": [
+    {
+      "position": 1,
+      "german": "Freiberufler",
+      "arabic": "المستقلون",
+      "context_ar": "غالبًا ما يعمل فيها المستقلون",
+      "context_de": "Oft arbeiten dort Freiberufler"
+    },
+    {
+      "position": 2,
+      "german": "Arbeitsplätze",
+      "arabic": "أماكن العمل",
+      "context_ar": "يتم تأجير أماكن العمل حسب الحاجة",
+      "context_de": "In großen Büroräumen werden je nach Bedarf Arbeitsplätze vermietet"
+    },
+    {
+      "position": 3,
+      "german": "Metropolen",
+      "arabic": "المدن الكبرى",
+      "context_ar": "ليس فقط في المدن الكبرى يتم توسيعها باستمرار",
+      "context_de": "Nicht nur in den Metropolen wird es ständig ausgebaut"
+    },
+    {
+      "position": 4,
+      "german": "Infrastruktur",
+      "arabic": "البنية التحتية",
+      "context_ar": "من المزايا الأخرى المشاركة في البنية التحتية",
+      "context_de": "Ein weiterer Vorteil ist die gemeinsame Nutzung der Infrastruktur"
+    },
+    {
+      "position": 5,
+      "german": "Vorteile",
+      "arabic": "المزايا",
+      "context_ar": "المزايا التي تقدمها المشاركة تستحق المال",
+      "context_de": "Doch die Vorteile, die die Gemeinschaft bringt, sind ihnen das Geld wert"
+    }
+  ]
+},
+    {
+  "id": 4,
+  "title": {
+    "ar": "التعارف والحب عن طريق الإنترنت",
+    "de": "Kennenlernen und Liebe über das Internet"
+  },
+  "story": {
+    "ar": "في الماضي، كان التعارف عن طريق الإنترنت شيئاً نادراً، لكن حالياً انتشر أكثر وأصبح هناك قبول أكبر. الناس تتأمل أن تلتقي الشريك المناسب، لأن الجميع يؤمن بالحب ويدفع في سبيله المال. هذا الشيء شائع حسب الإحصائيات، حيث أن 1 من كل 5 علاقات تكون عن طريق الإنترنت. ولكن المشاركة في هذه المنتديات تكلف معلومات شخصية مثل الهويات والآراء السياسية وغيرها، حتى يعرف الناس عنك صورة نمطية. ورغم الإنترنت، الناس تتمنى تتعرف على الشريك في الواقع، مشان تقيم بعض أفضل.",
+    "de": "Früher war das Kennenlernen über das Internet etwas Seltenes, aber heute hat es sich verbreitet und wird mehr akzeptiert. Die Menschen hoffen, den passenden Partner zu treffen, weil alle an die Liebe glauben und dafür Geld ausgeben. Dies ist laut Statistiken weit verbreitet, denn 1 von 5 Beziehungen entsteht über das Internet. Aber die Teilnahme an diesen Foren kostet persönliche Informationen wie Identitäten, politische Meinungen und anderes, damit die Leute ein Klischee von dir bekommen. Trotz des Internets wünschen sich die Menschen, den Partner im echten Leben kennenzulernen, um sich besser einschätzen zu können."
+  },
+  "words_in_order": [
+    {
+      "position": 1,
+      "german": "Heute",
+      "arabic": "حالياً / اليوم",
+      "context_ar": "حالياً انتشر أكثر وأصبح في قبول",
+      "context_de": "Heute hat es sich verbreitet und wird mehr akzeptiert"
+    },
+    {
+      "position": 2,
+      "german": "Hoffen",
+      "arabic": "تتأمل / تأمل",
+      "context_ar": "الناس بتتأمل إنو تلتقي الشريك المناسب",
+      "context_de": "Die Menschen hoffen, den passenden Partner zu treffen"
+    },
+    {
+      "position": 3,
+      "german": "Statistik",
+      "arabic": "الإحصائيات",
+      "context_ar": "هالشي شائع بتثبيت الإحصائيات، 1 من كل 5 علاقات عن طريق الإنترنت",
+      "context_de": "Dies ist laut Statistiken weit verbreitet, 1 von 5 Beziehungen entsteht über das Internet"
+    },
+    {
+      "position": 4,
+      "german": "Kosten",
+      "arabic": "تكلف / معلومات شخصية",
+      "context_ar": "المشاركة بهالمنتديات تكلف معلومات شخصية مثل الهويات والآراء السياسية",
+      "context_de": "Die Teilnahme an diesen Foren kostet persönliche Informationen wie Identitäten und politische Meinungen"
+    },
+    {
+      "position": 5,
+      "german": "trotz Internet",
+      "arabic": "رغم الإنترنت",
+      "context_ar": "مع هيك رغم الإنترنت الناس تتمنى تتعرف عالواقع",
+      "context_de": "Trotz des Internets wünschen sich die Menschen, sich im echten Leben kennenzulernen"
+    },
+    {
+      "position": 6,
+      "german": "im echten Leben",
+      "arabic": "على الواقع",
+      "context_ar": "الناس تتمنى تتعرف عالواقع مشان تقيم بعض أفضل",
+      "context_de": "die Menschen wünschen sich, sich im echten Leben kennenzulernen, um sich besser einzuschätzen"
+    }
+  ]
+},
+{
+  "id": 5,
+  "title": {
+    "ar": "العلاقات الرومانسية والتركيز على الجوهر",
+    "de": "Romantische Beziehungen und Fokus auf das Wesentliche"
+  },
+  "story": {
+    "ar": "في العلاقات الرومانسية، يجب أن تركز على الأمور العميقة، وليس على الأمور السطحية في العلاقة. عندما تقدم لشريكك، قدم له بيديك رومانسية حقيقية وصادقة. ابحث عن شخصية فريدة من نوعها، وفي بيئة مناسبة، تجد فيها مميزات تجعل العلاقة ناجحة ودائمة.",
+    "de": "In romantischen Beziehungen sollte man sich auf die tiefgründigen Dinge konzentrieren und nicht auf die Oberflächlichkeit in der Beziehung. Wenn du deinem Partner etwas gibst, gib ihm mit deinen Händen Romantik, die echt und aufrichtig ist. Suche nach einer einzigartigen Persönlichkeit, und in einer geeigneten Umgebung findest du Merkmale, die die Beziehung erfolgreich und dauerhaft machen."
+  },
+  "words_in_order": [
+    {
+      "position": 1,
+      "german": "konzentrieren",
+      "arabic": "ركز",
+      "context_ar": "في العلاقات يجب أن تركز على الأمور العميقة",
+      "context_de": "In Beziehungen sollte man sich auf die tiefgründigen Dinge konzentrieren"
+    },
+    {
+      "position": 2,
+      "german": "Oberflächlichkeit",
+      "arabic": "الأمور السطحية في العلاقة",
+      "context_ar": "لا تنظر إلى الأمور السطحية في العلاقة",
+      "context_de": "man sollte nicht auf die Oberflächlichkeit in der Beziehung achten"
+    },
+    {
+      "position": 3,
+      "german": "romantischen",
+      "arabic": "رومانسية",
+      "context_ar": "قدم له بيديك رومانسية حقيقية",
+      "context_de": "gib ihm mit deinen Händen echte Romantik"
+    },
+    {
+      "position": 4,
+      "german": "einzigartigen",
+      "arabic": "فريدة من نوعها",
+      "context_ar": "ابحث عن شخصية فريدة من نوعها",
+      "context_de": "suche nach einer einzigartigen Persönlichkeit"
+    },
+    {
+      "position": 5,
+      "german": "Umgebung",
+      "arabic": "بيئة",
+      "context_ar": "وفي بيئة مناسبة تزدهر العلاقة",
+      "context_de": "und in einer geeigneten Umgebung gedeiht die Beziehung"
+    },
+    {
+      "position": 6,
+      "german": "Merkmale",
+      "arabic": "مميزات",
+      "context_ar": "تجد فيها مميزات تجعل العلاقة ناجحة",
+      "context_de": "findest du Merkmale, die die Beziehung erfolgreich machen"
+    }
+  ]
+},
+    {
       "id": 2,
       "title": {
         "ar": "الدراسة عبر الإنترنت",

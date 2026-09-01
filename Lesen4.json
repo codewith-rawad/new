@@ -76,6 +76,222 @@
       ]
     },
     {
+  "id": 11,
+  "title": {
+    "ar": "السفر في مجموعة أم بمفردك - الجزء الرابع",
+    "de": "Reisen in der Gruppe oder allein - Teil 4"
+  },
+  "persons": [
+    {
+      "id": 23,
+      "opinion": {
+        "ar": "الرحلة المنظمة تفتقر إلى العفوية. أحب المفاجآت ولا أحب التخطيط المسبق. عندما أرى مجموعة من السياح، أبتعد عنهم لأنني أفضل الاستكشاف بمفردي دون قيود.",
+        "de": "Die organisierte Reise fehlt an Spontaneität. Er liebt Überraschungen und keine vorherige Planung. Wenn er nur eine Gruppe von Reisenden oder Touristen sieht, entfernt er sich von ihnen."
+      },
+      "correct_match": {
+        "ar": "الرحلة المنظمة تفتقر إلى العفوية",
+        "de": "Die organisierte Reise fehlt an Spontaneität"
+      }
+    },
+    {
+      "id": 24,
+      "opinion": {
+        "ar": "الرحلة الفردية تحتاج إلى الكثير من التنظيم. التنظيم الفردي صعب لأنك تحتاج إلى حجز التذاكر، وتأمين السكن وغير ذلك. مع المجموعة توفر على نفسك الكثير من الجهد.",
+        "de": "Die individuelle Reise braucht viel Organisation. Individuell zu organisieren ist schwierig, weil man Tickets buchen, Unterkunft sichern usw. muss. Mit einer Gruppe spart man sich Mühe."
+      },
+      "correct_match": {
+        "ar": "الرحلة الفردية تحتاج إلى الكثير من التنظيم",
+        "de": "Die individuelle Reise braucht viel Organisation"
+      }
+    },
+    {
+      "id": 25,
+      "opinion": {
+        "ar": "السفر يتيح لك الاختلاط بالسكان المحليين. عندما تسافر بمفردك، تختلط مع السكان المحليين، بينما في المجموعة لا يحدث ذلك غالباً. هذه فرصة رائعة لفهم الثقافات المختلفة.",
+        "de": "Reisen ermöglicht es, sich mit Einheimischen zu mischen. Wenn man alleine reist, mischt man sich mit den Einheimischen, während in der Gruppe das oft nicht passiert."
+      },
+      "correct_match": {
+        "ar": "السفر يتيح الاختلاط بالسكان المحليين",
+        "de": "Reisen ermöglicht es, sich mit Einheimischen zu mischen"
+      }
+    },
+    {
+      "id": 26,
+      "opinion": {
+        "ar": "التخطيط للرحلة يعتمد على المكان. لا يهم إذا سافرت بمفردك أم في مجموعة، الأهم هو الهدف والمكان الذي تزوره. كل وجهة لها طابعها الخاص وتتطلب تخطيطاً مختلفاً.",
+        "de": "Die Reiseplanung hängt vom Ort ab. Es spielt keine Rolle, ob man alleine oder in der Gruppe reist, das Wichtigste ist das Ziel und der Ort der Reise."
+      },
+      "correct_match": {
+        "ar": "التخطيط للرحلة يعتمد على المكان",
+        "de": "Die Reiseplanung hängt vom Ort ab"
+      }
+    },
+    {
+      "id": 27,
+      "opinion": {
+        "ar": "السفر الجماعي يخفف التكاليف. الأهم هو التكاليف، وكيف يمكنني تقسيم نفقاتي؟ مع المجموعة يمكن توفير المزيد من المال. مشاركة التكاليف تجعل السفر أقل كلفة.",
+        "de": "Gruppenreisen verringern die Kosten. Das Wichtigste sind die Kosten, und wie kann ich meine Ausgaben teilen? Mit der Gruppe ist es möglich, mehr zu sparen."
+      },
+      "correct_match": {
+        "ar": "السفر الجماعي يخفف التكاليف",
+        "de": "Gruppenreisen verringern die Kosten"
+      }
+    },
+    {
+      "id": 28,
+      "opinion": {
+        "ar": "السفر يتيح لنا تعلم أشياء جديدة وتكوين معارف جديدة. من خلال المغامرات يمكنني تكوين صداقات، والتعرف على أشخاص جدد، وأجمع من خلال ذلك تجارب مختلفة ومتنوعة. في المجموعة يمكننا تعلم أشياء جديدة وتكوين معارف جديدة.",
+        "de": "Reisen lassen uns neue Dinge kennenlernen und neue Kontakte knüpfen. Durch Abenteuer kann ich Bekanntschaften machen, Leute kennenlernen, und ich sammle dadurch verschiedene Erfahrungen. In der Gruppe können wir neue Dinge kennenlernen und neue Kontakte knüpfen."
+      },
+      "correct_match": {
+        "ar": "السفر يتيح تعلم أشياء جديدة وتكوين معارف",
+        "de": "Reisen lassen uns neue Dinge kennenlernen und neue Kontakte knüpfen"
+      }
+    },
+    {
+      "id": 29,
+      "opinion": {
+        "ar": "هذا الأمر يغير مجموعة من العملاء. في الماضي، كان الشيء الوحيد المثير في هذا الأمر هو المخاطرة. لكن هل لا يزال الشباب اليوم يهتمون بذلك؟ الأجيال الجديدة تغيرت اهتماماتها ولم تعد ترى المخاطرة بنفس الطريقة التي كان ينظر بها الأجيال السابقة.",
+        "de": "Es verändert eine Gruppe von Kunden. Früher war das einzige Interessante darin das Risiko. Kümmern sich junge Leute heute noch darum? Die neuen Generationen haben andere Interessen und sehen das Risiko nicht mehr so wie frühere Generationen."
+      },
+      "correct_match": {
+        "ar": "تغيير مجموعة العملاء",
+        "de": "Veränderung einer Kundengruppe"
+      }
+    }
+  ]
+},
+    {
+  "id": 8,
+  "title": {
+    "ar": "آراء حول التدريب المستمر - الجزء الرابع",
+    "de": "Meinungen zur Weiterbildung - Teil 4"
+  },
+  "persons": [
+    {
+      "id": 1,
+      "name": "Maximman",
+      "opinion": {
+        "ar": "أرى أن التدريب المستمر أحياناً يكون مثيراً للجدل. الكثير من الدورات لا تقدم قيمة حقيقية، بل هي مجرد كلام كثير دون فائدة عملية. يجب أن نكون حذرين من هذه العروض التي تبدو جذابة ولكنها سطحية.",
+        "de": "Ich sehe, dass Weiterbildung manchmal polemisch sein kann. Viele Kurse bieten keinen echten Wert, sondern sind nur viel Gerede ohne praktischen Nutzen. Wir sollten vorsichtig sein bei diesen Angeboten, die attraktiv aussehen, aber oberflächlich sind."
+      },
+      "correct_match": {
+        "ar": "التدريب المستمر مثير للجدل",
+        "de": "Weiterbildung ist polemisch"
+      }
+    },
+    {
+      "id": 2,
+      "name": "Johann",
+      "opinion": {
+        "ar": "أعتقد أن التقييم الصحيح للتدريب المستمر مهم جداً. يجب على كل شخص أن يقيّم الدورات التي يحضرها بدقة، لأن بعضها قد لا يكون مفيداً كما يبدو. التقييم الموضوعي يساعد في اختيار الأفضل.",
+        "de": "Ich glaube, dass die richtige Einschätzung der Weiterbildung sehr wichtig ist. Jeder sollte die Kurse, die er besucht, genau bewerten, denn einige könnten nicht so nützlich sein, wie sie scheinen. Eine objektive Einschätzung hilft, die besten auszuwählen."
+      },
+      "correct_match": {
+        "ar": "التقييم الصحيح للتدريب المستمر مهم",
+        "de": "Die richtige Einschätzung der Weiterbildung ist wichtig"
+      }
+    },
+    {
+      "id": 3,
+      "name": "Friedrich",
+      "opinion": {
+        "ar": "التدريب المستمر يمكن أن يكون مسلياً وممتعاً إذا تم تقديمه بطريقة جذابة. الدورات التفاعلية التي تحتوي على أنشطة جماعية وألعاب تعليمية تكون أكثر فائدة لأنها تجعل التعلم تجربة ممتعة.",
+        "de": "Weiterbildung kann unterhaltsam sein, wenn sie auf attraktive Weise präsentiert wird. Interaktive Kurse mit Gruppenaktivitäten und Lernspielen sind nützlicher, weil sie das Lernen zu einem unterhaltsamen Erlebnis machen."
+      },
+      "correct_match": {
+        "ar": "التدريب المستمر يمكن أن يكون مسلياً",
+        "de": "Weiterbildung kann unterhaltsam sein"
+      }
+    },
+    {
+      "id": 4,
+      "name": "Sebastian",
+      "opinion": {
+        "ar": "التدريب المستمر يجب أن يغير أنماط السلوك، وليس فقط تقديم المعلومات. عندما يتعلم الشخص مهارات جديدة، يجب أن تنعكس هذه المهارات في طريقة عمله وتفاعله مع الآخرين. التغيير الحقيقي يحدث عندما تتحول المعرفة إلى سلوك عملي.",
+        "de": "Weiterbildung sollte Handlungsmuster verändern, nicht nur Informationen liefern. Wenn jemand neue Fähigkeiten lernt, sollten sich diese Fähigkeiten in seiner Arbeitsweise und Interaktion mit anderen widerspiegeln. Echte Veränderung geschieht, wenn Wissen in praktisches Handeln umgesetzt wird."
+      },
+      "correct_match": {
+        "ar": "التدريب المستمر يغير أنماط السلوك",
+        "de": "Weiterbildung verändert Handlungsmuster"
+      }
+    },
+    {
+      "id": 5,
+      "name": "Annika",
+      "opinion": {
+        "ar": "التدريب المستمر ليس مجرد موضة عابرة، بل هو استثمار قيم في المستقبل. يجب ألا ننظر إليه كشيء أنيق نفعله لمواكبة الآخرين، بل كضرورة حقيقية للتطور والنمو المهني. الجودة أهم من الكمية.",
+        "de": "Weiterbildung ist nicht nur ein vorübergehender Trend, sondern eine wertvolle Investition in die Zukunft. Wir sollten es nicht als etwas betrachten, das wir tun, um mit anderen mitzuhalten, sondern als echte Notwendigkeit für berufliche Entwicklung und Wachstum. Qualität ist wichtiger als Quantität."
+      },
+      "correct_match": {
+        "ar": "التدريب المستمر استثمار قيم",
+        "de": "Weiterbildung ist eine wertvolle Investition"
+      }
+    },
+    {
+      "id": 6,
+      "name": "Greta",
+      "opinion": {
+        "ar": "التدريب المستمر يتطلب مستوى معيناً من الفهم والقدرة على الاستيعاب. ليس كل الناس لديهم نفس القدرة على فهم المواد التدريبية، لذلك يجب تصميم الدورات بما يناسب مختلف المستويات. الفهم العميق أهم من الحفظ السطحي.",
+        "de": "Weiterbildung erfordert ein bestimmtes Mass an Verständnis und Aufnahmefähigkeit. Nicht alle Menschen haben die gleiche Fähigkeit, Trainingsinhalte zu verstehen, daher sollten Kurse für verschiedene Niveaus konzipiert werden. Tiefes Verständnis ist wichtiger als oberflächliches Auswendiglernen."
+      },
+      "correct_match": {
+        "ar": "التدريب المستمر يتطلب فهماً عميقاً",
+        "de": "Weiterbildung erfordert ein bestimmtes Verständnis"
+      }
+    }
+  ]
+},
+{
+  "id": 5,
+  "title": {
+    "ar": "نظام الحصص للنساء في العمل",
+    "de": "Quote für Frauen im Beruf"
+  },
+  "story": {
+    "ar": "تدور المناقشة حول نظام الحصص الذي يساعد النساء على التقدم في السلم الوظيفي. هناك آراء مختلفة: البعض يعتقد أن النساء الكفؤات لا يحتجن إلى نظام حصص، بينما يرى آخرون أن النظام ضروري كحل انتقالي. هناك من يقول إن الحصص تفيد الرجال أيضاً على المدى الطويل، ومن يقترح أن تكون الحصص إلزامية في القطاع العام واختيارية في الصناعة. كما يرى البعض أن الفئات المهمشة هي المستفيد الأكبر من هذا النظام.",
+    "de": "Die Diskussion dreht sich um die Quote, die Frauen hilft, die Karriereleiter hochzuklettern. Es gibt verschiedene Meinungen: Manche glauben, dass kompetente Frauen keine Quote brauchen, während andere die Quote als notwendige Übergangslösung sehen. Einige sagen, dass die Quote langfristig auch Männern hilft, und andere schlagen vor, die Quote in öffentlichen Einrichtungen obligatorisch und in der Industrie fakultativ zu machen. Auch wird darauf hingewiesen, dass benachteiligte Gruppen am meisten von diesem System profitieren."
+  },
+  "statements": [
+    {
+      "position": 1,
+      "german": "Mithilfe der Quote klettern Frauen die Karriereleiter hoch.",
+      "arabic": "بمساعدة نظام الحصص، تتقدم النساء في السلم الوظيفي.",
+      "letter": "f"
+    },
+    {
+      "position": 2,
+      "german": "Kompetente Frauen brauchen keine Quote.",
+      "arabic": "النساء الكفؤات لا يحتجن إلى نظام الحصص.",
+      "letter": "d"
+    },
+    {
+      "position": 3,
+      "german": "Die Quote muss sein – als Übergangslösung.",
+      "arabic": "يجب أن يكون هناك نظام حصص – كحل انتقالي.",
+      "letter": "c"
+    },
+    {
+      "position": 4,
+      "german": "Langfristig hilft die Quote auch den Männern.",
+      "arabic": "على المدى الطويل، تفيد الحصص أيضا الرجال.",
+      "letter": "g"
+    },
+    {
+      "position": 5,
+      "german": "In öffentlichen Einrichtungen obligatorisch, in der Industrie fakultativ.",
+      "arabic": "الزامي في المؤسسات العامة، واختياري في الصناعة.",
+      "letter": "b"
+    },
+    {
+      "position": 6,
+      "german": "Die Benachteiligten profitieren am meisten.",
+      "arabic": "المظلومين هم الأكثر استفادة.",
+      "letter": "e"
+    }
+  ]
+},
+    {
       "id": 2,
       "title": {
         "ar": "عمليات التجميل",

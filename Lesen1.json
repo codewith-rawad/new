@@ -182,6 +182,550 @@
       ]
     },
     {
+  "id": 2,
+  "title": {
+    "ar": "النظام الغذائي والوعي البيئي",
+    "de": "Ernährung und Umweltbewusstsein"
+  },
+  "persons": [
+    {
+      "id": "Vincent",
+      "arabic_text": "شخص توقف عن أكل اللحوم بعد مشاهدة وثائقي عن تربية الماشية المكثفة. يحترم الحيوانات ككائنات حية، ويهتم بتأثير المنتجات الحيوانية على تغير المناخ وإزالة الغابات، ويعتقد أن النظام الغذائي الخالي من اللحوم أكثر صحة. لكنه يواجه صعوبة في المطاعم بسبب قلة الخيارات النباتية في المطبخ الألماني.",
+      "german_text": "Eine Person, die nach dem Ansehen einer Dokumentation über Massentierhaltung kein Fleisch mehr isst. Er respektiert Tiere als Lebewesen, kümmert sich um die Auswirkungen tierischer Produkte auf den Klimawandel und die Abholzung von Regenwäldern und glaubt, dass eine fleischlose Ernährung gesünder ist. Er hat jedoch Schwierigkeiten in Restaurants wegen des begrenzten vegetarischen Angebots in der deutschen Küche.",
+      "keywords": {
+        "ar": ["الكائنات الحية", "تغير المناخ", "النظام الغذائي الخالي من اللحوم", "المطبخ الألماني"],
+        "de": ["Lebewesen", "Klimawandel", "fleischlose Ernährung", "deutsche Küche"]
+      },
+      "questions": [
+        {
+          "ar": "من يجد أن خيارات الطعام النباتي محدودة في المطاعم؟",
+          "de": "Wer findet, dass vegetarische Speisenauswahl in Restaurants begrenzt ist?",
+          "variations": {
+            "ar": [
+              "من يشعر بالملل من تكرار الأطباق النباتية في المطاعم؟",
+              "من يواجه صعوبة في إيجاد أطباق نباتية في المطبخ الألماني؟",
+              "من يعاني من قلة الخيارات النباتية عند تناول الطعام خارج المنزل؟"
+            ],
+            "de": [
+              "Wer findet die vegetarische Auswahl in Restaurants eingeschränkt?",
+              "Wer hat Schwierigkeiten mit der begrenzten Pflanzenkost in der deutschen Küche?",
+              "Wer bemängelt das geringe Angebot an vegetarischen Gerichten?"
+            ]
+          }
+        },
+        {
+          "ar": "من يربط بين استهلاك المنتجات الحيوانية وتغير المناخ؟",
+          "de": "Wer verbindet den Konsum tierischer Produkte mit dem Klimawandel?",
+          "variations": {
+            "ar": [
+              "من يرى أن المنتجات الحيوانية تساهم في الاحتباس الحراري؟",
+              "من يهتم بتأثير اللحوم على البيئة؟",
+              "من يشير إلى دور الميثان في تغير المناخ؟"
+            ],
+            "de": [
+              "Wer sieht einen Zusammenhang zwischen tierischen Produkten und dem Klimawandel?",
+              "Wer macht tierische Produkte für die Erderwärmung verantwortlich?",
+              "Wer thematisiert den Methanausstoß von Kühen?"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "Carlota",
+      "arabic_text": "طالبة تشعر بالملل من الحساسيات الغذائية المتزايدة بين أصدقائها (مثل اللاكتوز والغلوتين)، وتشتري من الأسواق الرخيصة لتوفير المال. لا تهتم كثيرًا بالمنتجات العضوية، وتعتبر أن أمها تضيع وقتها في التسوق من عدة أماكن.",
+      "german_text": "Eine Studentin, die sich über die zunehmenden Lebensmittelunverträglichkeiten (wie Laktose und Gluten) bei Freunden ärgert. Sie kauft bei Discountern ein, um Geld zu sparen, legt keinen großen Wert auf Bio-Produkte und findet, dass ihre Mutter ihre Zeit mit Einkäufen an verschiedenen Orten verschwendet.",
+      "keywords": {
+        "ar": ["الطالبة", "الحساسيات الغذائية", "الأسواق الرخيصة", "المنتجات العضوية"],
+        "de": ["Studentin", "Lebensmittelunverträglichkeiten", "Discounter", "Bio-Produkte"]
+      },
+      "questions": [
+        {
+          "ar": "من تعتبر أن تنوع الحساسيات الغذائية لدى الأصدقاء أمر مرهق؟",
+          "de": "Wer findet die vielen Lebensmittelunverträglichkeiten bei Freunden anstrengend?",
+          "variations": {
+            "ar": [
+              "من تشعر بالضيق من كثرة الطلبات الغذائية الخاصة بين الأصدقاء؟",
+              "من تنتقد تزايد حالات اللاكتوز والغلوتين في محيطها؟",
+              "من ترى أن الحساسيات الغذائية تجعل الطهي معقدًا؟"
+            ],
+            "de": [
+              "Wer empfindet die vielen Nahrungsmittelunverträglichkeiten als belastend?",
+              "Wer ist genervt von laktose- und glutenfreien Ernährungstrends?",
+              "Wer findet die Vielfalt an Lebensmittelallergien anstrengend?"
+            ]
+          }
+        },
+        {
+          "ar": "من تفضل التسوق في المتاجر الرخيصة لتوفير المال؟",
+          "de": "Wer kauft lieber bei Discountern ein, um Geld zu sparen?",
+          "variations": {
+            "ar": [
+              "من تشتري من الأسواق الاقتصادية بسبب وضعها المالي؟",
+              "من تعتبر الأسعار المنخفضة أولوية عند شراء الطعام؟",
+              "من تختار المتاجر الرخيصة لتغطية نفقاتها؟"
+            ],
+            "de": [
+              "Wer bevorzugt Discounter aus finanziellen Gründen?",
+              "Wer kauft beim günstigsten Anbieter ein?",
+              "Wer spart beim  ebensmitteleinkauf?"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+},
+    {
+  "id": 2,
+  "title": {
+    "ar": "التنقل إلى العمل / Der Arbeitsweg",
+    "de": "Der Arbeitsweg / Pendeln"
+  },
+  "persons": [
+    {
+      "id": "A",
+      "name": "Alex",
+      "arabic_text": "شخص اسمه أليكس، كان يسكن بعيداً عن العمل ثلاث ساعات، وكان منزعجاً لأن وقت الطريق يمر دون أن ينجز شيئاً حقيقياً. كان أحياناً يقضيه بقراءة المجلة أو سماع الراديو أو أشياء مختلفة. بعد ذلك انتقل إلى مكان أقرب، فصار مشواره قصيراً لدرجة أنه أحياناً يرجع مشياً على البيت، وأيضاً صار عنده وقت إضافي لممارسة الرياضة.",
+      "german_text": "Eine Person namens Alex wohnte drei Stunden vom Arbeitsort entfernt und ärgerte sich, dass die Fahrzeit vergeht, ohne etwas Sinnvolles zu tun. Manchmal verbrachte er sie mit Lesen, Radiohören oder anderen Dingen. Dann zog er an einen näheren Ort, sodass sein Arbeitsweg kurz wurde, sodass er manchmal zu Fuss nach Hause gehen konnte und auch mehr Zeit für Sport hatte.",
+      "keywords": {
+        "ar": ["انتقل إلى سكن أقرب", "مشواره قصير", "يمشي على البيت"],
+        "de": ["Er zog näher an den Arbeitsort", "kurzer Arbeitsweg", "zu Fuss nach Hause"]
+      },
+      "questions": [
+        {
+          "ar": "من الذي يتحمل وقت الانتظار في الطريق؟",
+          "de": "Wer nimmt Erwartungszeit hin?",
+          "variations": {
+            "ar": [
+              "من يقبل بقضاء وقت طويل في الطريق؟",
+              "من لا يمانع في انتظار المواصلات؟",
+              "من يتحمل وقت التنقل الطويل؟"
+            ],
+            "de": [
+              "Wer akzeptiert lange Fahrzeiten?",
+              "Wer nimmt Wartezeiten in Kauf?",
+              "Für wen ist langer Arbeitsweg akzeptabel?"
+            ]
+          }
+        },
+        {
+          "ar": "من انتقل إلى سكن أقرب مقارنة بمكان عمله السابق؟",
+          "de": "Wer ist im Vergleich zu seinem letzten Arbeitsort näher gezogen?",
+          "variations": {
+            "ar": [
+              "من غيّر سكنه ليصبح أقرب للعمل؟",
+              "من انتقل إلى مكان أقرب من عمله القديم؟",
+              "من أصبح مشواره أقصر بعد الانتقال؟"
+            ],
+            "de": [
+              "Wer ist im Vergleich zu seinem vorherigen Arbeitsplatz umgezogen?",
+              "Wer wohnt jetzt näher an der Arbeit?",
+              "Bei wem wurde der Arbeitsweg kürzer?"
+            ]
+          }
+        },
+        {
+          "ar": "من يستطيع الاستغناء عن وسائل النقل؟",
+          "de": "Wer kann auf Verkehrsmittel verzichten?",
+          "variations": {
+            "ar": [
+              "من يمكنه المشي إلى العمل؟",
+              "من لا يحتاج سيارة أو مواصلات؟",
+              "من يذهب مشياً إلى عمله؟"
+            ],
+            "de": [
+              "Wer kann auf öffentliche Verkehrsmittel verzichten?",
+              "Wer geht zu Fuss zur Arbeit?",
+              "Wer braucht kein Fahrzeug für den Arbeitsweg?"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "name": "Jasmin",
+      "arabic_text": "ياسمين بنت تكره الازدحام لكنها تقضي يومياً حوالي نصف ساعة في السيارة للوصول إلى العمل. مع ذلك فهي شخص يحب الاستيقاظ باكراً وقضاء وقت بمفردها في سيارتها الخاصة. لكنها مع ذلك تكره وسائل النقل العامة والازدحام. صحيح أنها تحب دعم البيئة لكنها في سبيل ذلك لن تستعمل الدراجة لأنها ستكلفها الكثير من الوقت، ويمكنها في سبيل ذلك القيام بنشاطات أخرى.",
+      "german_text": "Jasmin hasst Staus, aber sie verbringt täglich etwa eine halbe Stunde mit dem Auto zur Arbeit. Trotzdem mag sie es, früh aufzustehen und Zeit allein in ihrem eigenen Auto zu verbringen. Sie hasst jedoch öffentliche Verkehrsmittel und Staus. Sie unterstützt zwar den Umweltschutz, aber sie würde dafür nicht das Fahrrad nehmen, weil es zu viel Zeit kosten würde; stattdessen kann sie andere Aktivitäten machen.",
+      "keywords": {
+        "ar": ["تقضي نصف ساعة بالسيارة", "تكره الازدحام", "تحب الاستيقاظ باكراً"],
+        "de": ["eine halbe Stunde mit dem Auto", "hasst Staus", "steht gerne früh auf"]
+      },
+      "questions": [
+        {
+          "ar": "من تحب الهدوء والخصوصية في طريق العمل؟",
+          "de": "Wer schätzt die Ruhe und Privatsphäre auf dem Arbeitsweg?",
+          "variations": {
+            "ar": [
+              "من تفضل قضاء وقت بمفردها في السيارة؟",
+              "الهدوء في الطريق مهم لمين؟",
+              "من تحب الاستيقاظ باكراً وقضاء وقت خاص؟"
+            ],
+            "de": [
+              "Wer geniesst die Ruhe auf dem Arbeitsweg?",
+              "Für wen ist Privatsphäre im Auto wichtig?",
+              "Wer mag es, früh aufzustehen und allein zu sein?"
+            ]
+          }
+        },
+        {
+          "ar": "من تفضل السيارة الخاصة على وسائل النقل العامة؟",
+          "de": "Wer bevorzugt das eigene Auto gegenüber öffentlichen Verkehrsmitteln?",
+          "variations": {
+            "ar": [
+              "من لا تحب المواصلات العامة؟",
+              "السيارة الخاصة أفضل لمين؟",
+              "من تكره الازدحام والمواصلات العامة؟"
+            ],
+            "de": [
+              "Wer mag keine öffentlichen Verkehrsmittel?",
+              "Für wen ist das eigene Auto die beste Wahl?",
+              "Wer hasst Staus und Öffis?"
+            ]
+          }
+        },
+        {
+          "ar": "من لا تستخدم الدراجة رغم حبها للبيئة؟",
+          "de": "Wer nutzt das Fahrrad nicht, obwohl sie die Umwelt unterstützt?",
+          "variations": {
+            "ar": [
+              "من ترفض الدراجة الهوائية رغم اهتمامها بالبيئة؟",
+              "الدراجة مش خيار لمين؟",
+              "من تفضل نشاطات أخرى بدلاً من ركوب الدراجة؟"
+            ],
+            "de": [
+              "Wer verzichtet auf das Fahrrad trotz Umweltbewusstsein?",
+              "Für wen ist Fahrradfahren keine Option?",
+              "Wer macht lieber andere Aktivitäten als Radfahren?"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "name": "Ivan",
+      "arabic_text": "إيفان شخص يذهب إلى العمل يومياً بسيارته، ولكنه أدرك المخاطر البيئية الناتجة عن ذلك، فقرر استخدام الدراجة الهوائية وقال أنها توفر المال أيضاً، وطلب واحدة من الإنترنت مع خوذة وهو عم يستنى توصل.",
+      "german_text": "Ivan fährt täglich mit dem Auto zur Arbeit, aber er hat die Umweltrisiken erkannt und beschloss, stattdessen Fahrrad zu fahren. Er sagte, dass es auch Geld spart, und bestellte ein Fahrrad mit Helm im Internet und wartet auf die Lieferung.",
+      "keywords": {
+        "ar": ["أدرك المخاطر البيئية", "قرر استخدام الدراجة", "توفر المال"],
+        "de": ["erkannte die Umweltrisiken", "entschied sich fürs Fahrrad", "spart Geld"]
+      },
+      "questions": [
+        {
+          "ar": "من اتخذ قراراً بيئياً في طريقة تنقله؟",
+          "de": "Wer hat eine umweltbezogene Entscheidung für seinen Arbeitsweg getroffen?",
+          "variations": {
+            "ar": [
+              "من قرر استخدام الدراجة حفاظاً على البيئة؟",
+              "من أدرك المخاطر البيئية للسيارة؟",
+              "من غيّر وسيلة نقله لأسباب بيئية؟"
+            ],
+            "de": [
+              "Wer traf eine Umweltentscheidung für den Arbeitsweg?",
+              "Wer wechselte aus Umweltgründen zum Fahrrad?",
+              "Für wen waren die Umweltrisiken ausschlaggebend?"
+            ]
+          }
+        },
+        {
+          "ar": "من يهتم بتوفير المال في تنقله؟",
+          "de": "Wer legt Wert auf die Kosten beim Pendeln?",
+          "variations": {
+            "ar": [
+              "من يرى أن الدراجة توفر المال؟",
+              "التوفير المالي مهم لمين؟",
+              "من يبحث عن وسيلة نقل اقتصادية؟"
+            ],
+            "de": [
+              "Für wen sind die Kosten beim Arbeitsweg wichtig?",
+              "Wer findet Fahrradfahren günstiger?",
+              "Wer möchte Geld sparen beim Pendeln?"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "D",
+      "name": "Bettina",
+      "arabic_text": "البنت الأخيرة تذهب إلى العمل يومياً عن طريق وسائل النقل العامة، ومع أنها تستغرق الكثير من الوقت لكنها تحبها لأنها تكره الازدحام الناتج عن السيارات الخاصة. كما أنها لا تفضل استخدام الدراجة الهوائية لأنها أيضاً تستغرق الكثير من الوقت. تحب استثمار وقتها على طريق العمل بالقيام بأشياء مفيدة مثل مراسلة الأصدقاء والرد على الإيميلات وقراءة المجلات. ولكن بالمقابل لا يتبقى لها الكثير من الوقت مساءً للقيام بالنشاطات التي تحبها مثل ممارسة الرياضة والمشي والاستمتاع بالهواء النقي.",
+      "german_text": "Die letzte Person fährt täglich mit öffentlichen Verkehrsmitteln zur Arbeit. Obwohl das viel Zeit in Anspruch nimmt, mag sie es, weil sie den Stau durch private Autos hasst. Sie bevorzugt auch nicht das Fahrrad, weil das ebenfalls zu viel Zeit kostet. Sie investiert ihre Zeit auf dem Arbeitsweg gerne in nützliche Dinge wie Nachrichten an Freunde schreiben, E-Mails beantworten und Zeitschriften lesen. Aber dafür hat sie abends nicht mehr viel Zeit für ihre Hobbys wie Sport, Spazierengehen und frische Luft.",
+      "keywords": {
+        "ar": ["وسائل النقل العامة", "تكره الازدحام", "تستثمر وقتها في الطريق"],
+        "de": ["öffentliche Verkehrsmittel", "hasst Staus", "investiert die Fahrzeit sinnvoll"]
+      },
+      "questions": [
+        {
+          "ar": "من تفضل وسائل النقل العامة رغم طول الوقت؟",
+          "de": "Wer bevorzugt öffentliche Verkehrsmittel trotz der langen Zeit?",
+          "variations": {
+            "ar": [
+              "من تختار المواصلات العامة على السيارة الخاصة؟",
+              "من تحب وسائل النقل العامة رغم أنها تستغرق وقتاً؟",
+              "من تكره ازدحام السيارات الخاصة؟"
+            ],
+            "de": [
+              "Wer nimmt lieber Öffis trotz langer Fahrzeit?",
+              "Für wen sind öffentliche Verkehrsmittel die erste Wahl?",
+              "Wer hasst Staus und fährt deshalb mit Öffis?"
+            ]
+          }
+        },
+        {
+          "ar": "من تنجز مهامها أثناء طريق العمل؟",
+          "de": "Wer erledigt Aufgaben auf dem Arbeitsweg?",
+          "variations": {
+            "ar": [
+              "من تستغل وقت الطريق في مراسلة الأصدقاء والإيميلات؟",
+              "من تقرأ المجلات في المواصلات؟",
+              "من تستثمر وقت التنقل بأشياء مفيدة؟"
+            ],
+            "de": [
+              "Wer nutzt die Fahrzeit für E-Mails und Nachrichten?",
+              "Wer liest Zeitschriften auf dem Arbeitsweg?",
+              "Wer investiert die Pendelzeit sinnvoll?"
+            ]
+          }
+        },
+        {
+          "ar": "من لا يتبقى لها وقت كافٍ لممارسة الرياضة مساءً؟",
+          "de": "Wer hat kaum Zeit für Sportaktivitäten am Abend?",
+          "variations": {
+            "ar": [
+              "من تشتكي من قلة الوقت للرياضة في المساء؟",
+              "من لا تستطيع ممارسة الرياضة بسبب وقت التنقل الطويل؟",
+              "الوقت للرياضة مش متوفر لمين؟"
+            ],
+            "de": [
+              "Wer hat abends wenig Zeit für Fitness?",
+              "Bei wem bleibt keine Zeit für Sport?",
+              "Wer kann wegen des langen Arbeitswegs nicht trainieren?"
+            ]
+          }
+        },
+        {
+          "ar": "من ترى أن الدراجة الهوائية لها عيوب؟",
+          "de": "Wer sieht beim Fahrrad einen Nachteil?",
+          "variations": {
+            "ar": [
+              "من لا تفضل الدراجة لأنها تستغرق وقتاً طويلاً؟",
+              "من تعتبر الدراجة غير عملية بالنسبة لها؟",
+              "من ترفض الدراجة الهوائية كوسيلة تنقل؟"
+            ],
+            "de": [
+              "Wer findet das Fahrrad nachteilig?",
+              "Für wen ist Fahrradfahren zu zeitaufwendig?",
+              "Wer sieht im Fahrrad einen Nachteil?"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+},{
+  "id": 3,
+  "title": {
+    "ar": "أنماط التنقل والتفضيلات الشخصية / Pendelverhalten und persönliche Vorlieben",
+    "de": "Pendelverhalten und persönliche Vorlieben"
+  },
+  "persons": [
+    {
+      "id": "A",
+      "name": "Lara",
+      "arabic_text": "لارا شخصية منظمة وتحب إنجاز المهام. هي تفضل استخدام الدراجة الهوائية كوسيلة للتنقل إلى العمل، لأنها تريد تنفيذ فكرة استخدام العجلة في حياتها اليومية.",
+      "german_text": "Lara ist eine organisierte Person und erledigt gerne Aufgaben. Sie bevorzugt das Fahrrad als Verkehrsmittel zur Arbeit, weil sie die Idee des Radfahrens in ihrem Alltag umsetzen möchte.",
+      "keywords": {
+        "ar": ["منظمة", "تنجز المهام", "الدراجة الهوائية", "فكرة العجلة"],
+        "de": ["organisiert", "erledigt Aufgaben", "Fahrrad", "Idee des Radfahrens"]
+      },
+      "questions": [
+        {
+          "ar": "من تفضل الدراجة الهوائية كوسيلة للتنقل؟",
+          "de": "Wer bevorzugt das Fahrrad als Verkehrsmittel?",
+          "variations": {
+            "ar": [
+              "من تحب ركوب الدراجة في طريقها للعمل؟",
+              "الدراجة الهوائية خيار من؟",
+              "من تريد تنفيذ فكرة استخدام العجلة؟"
+            ],
+            "de": [
+              "Wer fährt gerne Fahrrad zur Arbeit?",
+              "Für wen ist das Fahrrad das bevorzugte Verkehrsmittel?",
+              "Wer möchte die Idee des Radfahrens umsetzen?"
+            ]
+          }
+        },
+        {
+          "ar": "من تنجز مهامها بشكل منظم؟",
+          "de": "Wer erledigt ihre Aufgaben organisiert?",
+          "variations": {
+            "ar": [
+              "من شخصيتها منظمة وتحب الإنجاز؟",
+              "من تنجز أعمالها بانتظام؟",
+              "التنظيم والإنجاز صفات من؟"
+            ],
+            "de": [
+              "Wer ist organisiert und erledigt Aufgaben?",
+              "Für wen ist Organisation wichtig?",
+              "Wer arbeitet strukturiert?"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "name": "Evan",
+      "arabic_text": "إيفان شخص يحب تحسين وتطوير الأمور. هو يهتم بتجنب الازدحام المروري ويبحث عن طرق مثلى للوصول إلى العمل بأسرع وقت ممكن، دون الوقوع في الزحام.",
+      "german_text": "Evan ist eine Person, die Dinge optimiert und verbessert. Er legt Wert darauf, Staus zu vermeiden und sucht nach optimalen Wegen, um so schnell wie möglich zur Arbeit zu gelangen, ohne im Stau zu stecken.",
+      "keywords": {
+        "ar": ["يحسن الأمور", "يُطوِّر", "يتجنب الازدحام", "يبحث عن طرق مثلى"],
+        "de": ["optimiert", "verbessert", "vermeidet Stau", "sucht optimale Wege"]
+      },
+      "questions": [
+        {
+          "ar": "من يحاول تحسين وتطوير طريقة تنقله؟",
+          "de": "Wer versucht, seinen Arbeitsweg zu optimieren?",
+          "variations": {
+            "ar": [
+              "من يبحث عن طرق أفضل للوصول للعمل؟",
+              "من يهتم بتجنب الزحام المروري؟",
+              "التطوير والتحسين صفات من؟"
+            ],
+            "de": [
+              "Wer optimiert seinen Arbeitsweg?",
+              "Für wen ist Stauvermeidung wichtig?",
+              "Wer sucht nach besseren Wegen zur Arbeit?"
+            ]
+          }
+        },
+        {
+          "ar": "من يهرب من الازدحام المروري؟",
+          "de": "Wer vermeidet Staus?",
+          "variations": {
+            "ar": [
+              "من لا يحب الوقوع في الزحام؟",
+              "الازدحام مشكلة لمين؟",
+              "من يخطط لتفادي الاختناقات المرورية؟"
+            ],
+            "de": [
+              "Wer mag keine Staus?",
+              "Für wen sind Staus ein Problem?",
+              "Wer plant seinen Weg um Staus zu vermeiden?"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "name": "Alexander",
+      "arabic_text": "ألكسندر شخص رياضي جداً، يحب الجري كل يوم وسط الغابة. هو لا يستطيع الاستغناء عن البيئة الطبيعية، فهي جزء أساسي من حياته. يهتم بالرياضة والطبيعة ويبحث عن وسائل تنقل تحافظ على البيئة.",
+      "german_text": "Alexander ist sehr sportlich, er läuft jeden Tag mitten im Wald. Er kann nicht auf die Umwelt verzichten, sie ist ein wesentlicher Teil seines Lebens. Er legt Wert auf Sport und Natur und sucht nach umweltfreundlichen Verkehrsmitteln.",
+      "keywords": {
+        "ar": ["رياضي", "يجري في الغابة", "لا يستغني عن البيئة", "يهتم بالطبيعة"],
+        "de": ["sportlich", "läuft im Wald", "kann nicht auf Umwelt verzichten", "Natur"]
+      },
+      "questions": [
+        {
+          "ar": "من هو الشخص الرياضي الذي يمارس الجري يومياً؟",
+          "de": "Wer ist die sportliche Person, die täglich läuft?",
+          "variations": {
+            "ar": [
+              "من يركض كل يوم في الغابة؟",
+              "الرياضة والجري جزء من حياة من؟",
+              "من يحب ممارسة الرياضة في الطبيعة؟"
+            ],
+            "de": [
+              "Wer läuft jeden Tag im Wald?",
+              "Für wen sind Sport und Natur wichtig?",
+              "Wer ist sehr sportlich und läuft täglich?"
+            ]
+          }
+        },
+        {
+          "ar": "من لا يستطيع الاستغناء عن البيئة الطبيعية؟",
+          "de": "Wer kann auf die Umwelt nicht verzichten?",
+          "variations": {
+            "ar": [
+              "من يهتم بالبيئة ولا يمكنه العيش بدونها؟",
+              "الطبيعة جزء أساسي من حياة من؟",
+              "من لا يتخلى عن البيئة أبداً؟"
+            ],
+            "de": [
+              "Für wen ist die Umwelt unverzichtbar?",
+              "Wer kann nicht ohne Natur leben?",
+              "Wer legt grossen Wert auf die Umwelt?"
+            ]
+          }
+        },
+        {
+          "ar": "من يبحث عن وسائل نقل صديقة للبيئة؟",
+          "de": "Wer sucht nach umweltfreundlichen Verkehrsmitteln?",
+          "variations": {
+            "ar": [
+              "من يهتم بالحفاظ على البيئة في تنقله؟",
+              "البيئة مهمة لمين في اختيار وسيلة النقل؟",
+              "من يفضل المواصلات التي لا تضر بالطبيعة؟"
+            ],
+            "de": [
+              "Wer legt Wert auf umweltfreundliche Mobilität?",
+              "Für wen ist Umweltschutz beim Pendeln wichtig?",
+              "Wer sucht nach nachhaltigen Verkehrsmitteln?"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "D",
+      "name": "Jasmin",
+      "arabic_text": "ياسمين تعتبر الهدوء شيئاً مهماً جداً في حياتها. الهدوء يلعب دوراً كبيراً ورئيسياً بالنسبة لها، وهي تبحث دائماً عن أجواء هادئة في تنقلها وحياتها اليومية. هي شخصية راسية وهادئة.",
+      "german_text": "Jasmin betrachtet Ruhe als etwas sehr Wichtiges in ihrem Leben. Ruhe spielt eine grosse und zentrale Rolle für sie, und sie sucht ständig nach ruhigen Atmosphären in ihrem Pendelverhalten und Alltag. Sie ist eine ruhige und gelassene Person.",
+      "keywords": {
+        "ar": ["الهدوء", "دور كبير", "شخصية راسية", "حياة هادئة"],
+        "de": ["Ruhe", "grosse Rolle", "ruhige Persönlichkeit", "gelassen"]
+      },
+      "questions": [
+        {
+          "ar": "من يعتبر الهدوء شيئاً مهماً جداً في حياتها؟",
+          "de": "Für wen spielt Ruhe eine sehr wichtige Rolle im Leben?",
+          "variations": {
+            "ar": [
+              "الهدوء يلعب دور كبير عند من؟",
+              "من تبحث دائماً عن الأجواء الهادئة؟",
+              "من شخصيتها راسية وهادئة؟"
+            ],
+            "de": [
+              "Für wen ist Ruhe im Leben zentral?",
+              "Wer sucht ständig nach ruhiger Atmosphäre?",
+              "Wer ist eine ruhige und gelassene Person?"
+            ]
+          }
+        },
+        {
+          "ar": "من تفضل الهدوء في طريقها إلى العمل؟",
+          "de": "Wer bevorzugt Ruhe auf dem Arbeitsweg?",
+          "variations": {
+            "ar": [
+              "من تحب أن يكون طريق العمل هادئاً؟",
+              "الهدوء في التنقل مهم لمين؟",
+              "من لا تتحمل الضوضاء في الطريق؟"
+            ],
+            "de": [
+              "Wer schätzt Ruhe beim Pendeln?",
+              "Für wen ist ein ruhiger Arbeitsweg wichtig?",
+              "Wer mag keinen Lärm auf dem Arbeitsweg?"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+},
+    {
       "id": 2,
       "title": {
         "ar": "الهواية: الجمع / التجميع",
